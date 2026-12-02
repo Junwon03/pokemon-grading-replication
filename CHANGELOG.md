@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Aligned the README, citation metadata and repository settings with the updated manuscript title and research question.
+- Added an English fee-coverage Figure 1, renumbered the drawdown plot as Figure 2 and designated the matched comparison as supplementary.
+- Updated the data availability and AI use disclosures.
+
 ## v1.0.0 — 2026-12-01
 
 - Added Junwon Lee’s author information, an English repository landing page, and scoped MIT and CC BY 4.0 licenses.

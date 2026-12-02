@@ -1,10 +1,10 @@
-# Third-Party Grading and Asymmetric Fee Coverage in the Pokémon Card Resale Market
+# Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market
 
 **Replication Package**
 
 [![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-244a73)](CHANGELOG.md)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-376f9f)](documentation/REPRODUCE.md)
-[![Open Research Materials](https://img.shields.io/badge/research_materials-open-347a67)](DATA_AVAILABILITY.md)
+[![Data Availability](https://img.shields.io/badge/data-availability-347a67)](DATA_AVAILABILITY.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-526270)](LICENSES/MIT.txt)
 [![Materials: CC BY 4.0](https://img.shields.io/badge/materials-CC_BY_4.0-526270)](LICENSES/CC-BY-4.0.txt)
 
@@ -13,9 +13,9 @@ Undergraduate Student, Dankook University, Republic of Korea · [ORCID](https://
 
 ## Overview
 
-Does the posted cost of grading help explain the resale prices of already graded collectibles? This study links historical US Professional Sports Authenticator (PSA) fees to Pokémon card price indicators for ungraded, PSA 9 and PSA 10 cards. The benchmark is the ungraded (Raw) price indicator plus the official fee for a service at the same point in time. The study compares fee coverage across grades and follows displayed prices for 28 days after they decline toward the benchmark.
+To what extent does the cost benchmark for newly graded Pokémon cards remain economically relevant in the resale market for already graded cards? This study combines historical US Professional Sports Authenticator (PSA) fees with price indicators for ungraded, PSA 9 and PSA 10 cards. The benchmark is the contemporaneous ungraded (Raw) price indicator plus the official fee for the relevant service. The study compares the share of PSA 9 and PSA 10 card-months in which the graded price indicator reaches that benchmark and describes 28-day price paths after declines toward it.
 
-The data show a substantial difference in fee coverage across grades and varied price paths after approach. The comparative event design lacked sufficient support, leaving the official benchmark's independent downside-prediction value unestimated.
+Fee coverage differed substantially by grade, and the subsequent price paths varied across approach events. The comparative event design had insufficient support to estimate whether the official benchmark adds information about downside risk beyond that in similar price declines.
 
 ## Dataset at a glance
 
@@ -50,13 +50,17 @@ The break-even probability is a threshold implied by the observed grade prices a
 
 ## Research figures
 
-![Figure 1. Counts of 28-day maximum additional drawdown events in three bins for PSA 9 and PSA 10.](figures/figure_1_drawdown_bins.png)
+![Figure 1. Fee coverage in the same 1,982 card-months. PSA 9 was below the benchmark in 82.29% of observations and PSA 10 in 5.15%.](figures/figure_1_fee_coverage.png)
 
-*Figure 1. Additional declines in displayed prices after 276 benchmark-approach events. The bins summarize the observed events by grade.* [Figure input table](results/approach_events/event_heterogeneity/drawdown_distribution.csv)
+*Figure 1. Fee coverage by grade in the Strict Value Bulk common sample of 170 cards and 1,982 card-months. The benchmark is the Raw price indicator plus the applicable official grading fee.* [Figure input table](results/heterogeneity/c_final/manuscript_table.csv)
+
+![Figure 2. Shares of approach events in three bins of maximum additional 28-day drawdown, by grade, with event counts.](figures/figure_2_drawdown_bins.png)
+
+*Figure 2. Additional declines in displayed prices after 276 benchmark-approach events. The bars describe the observed events by grade.* [Figure input table](results/approach_events/event_heterogeneity/drawdown_distribution.csv)
 
 ![Matched English–Japanese fee non-coverage contrasts with 95% pair-block percentile intervals.](figures/paired_grade_coverage_contrasts.png)
 
-*Exploratory matched comparison. The paired estimates use the same month and fee for each English–Japanese comparison.* [Estimates and intervals](results/heterogeneity/c_final/paired_coverage.csv) · [C analysis in English](documentation/C_FOLLOWUP_GUIDE.md)
+*Supplementary figure. Exploratory matched comparison. The paired estimates use the same month and fee for each English–Japanese comparison.* [Estimates and intervals](results/heterogeneity/c_final/paired_coverage.csv) · [C analysis in English](documentation/C_FOLLOWUP_GUIDE.md)
 
 ## Repository structure
 
@@ -83,7 +87,7 @@ The release contains the research code, protocols, the coded PSA fee history and
 
 ## Reproduction
 
-From the repository root, use Python 3.12. The first command checks saved findings, Python syntax, links, shard integrity and SHA-256. The second checks the preserved classifier with invented inputs. The last exports saved Table S26 and Figure 1 inputs to a new directory.
+From the repository root, use Python 3.12. The first command checks saved findings, Python syntax, links, shard integrity and SHA-256. The second checks the preserved classifier with invented inputs. The last exports saved Table S26 and drawdown-bin inputs to a new directory.
 
 ~~~sh
 python3 -B validation/check_release.py
@@ -98,7 +102,7 @@ These checks run on public files and do not use provider data. The [execution gu
 
 ## Citation
 
-Lee, J. *Third-Party Grading and Asymmetric Fee Coverage in the Pokémon Card Resale Market: Replication Materials* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
+Lee, J. *Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market: Replication Materials* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
 
 ## License and acknowledgments
 
@@ -108,4 +112,4 @@ Junwon Lee thanks PokeDATA for permitting data collection for research and Danie
 
 ## AI use disclosure
 
-OpenAI GPT-6.1 Sol, GPT-6.2 Sol, and Codex were used to assist with data collection for this study.
+OpenAI GPT-6.1 Sol, GPT-6.2 Sol, and Codex assisted with data extraction and preprocessing, analytical code development and review, statistical analysis and verification, and language editing of the Korean manuscript. The author takes responsibility for the research and the manuscript.

@@ -3,7 +3,7 @@
 | Setting | Value |
 | --- | --- |
 | Repository name | `pokemon-grading-replication` |
-| Description | Replication materials for Third-Party Grading and Asymmetric Fee Coverage in the Pokémon Card Resale Market. |
+| Description | Replication materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market. |
 | Release tag | `v1.0.0` |
 | Author | Junwon Lee (이준원), Independent Researcher |
 | Affiliation | Undergraduate Student, Dankook University, Republic of Korea |

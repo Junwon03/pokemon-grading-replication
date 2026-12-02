@@ -29,14 +29,14 @@ The smoke test imports only the historical break-even module's function definiti
 
 ## English README figures
 
-The two [README figures](../figures/) can be drawn directly from the saved drawdown bin counts and the saved paired estimates and intervals. The English redraw uses no provider inputs and performs no statistical estimation. The original Korean graphics are retained in the study's archived release.
+The three [README figures](../figures/) use saved results on fee coverage, drawdown bins, and the matched English–Japanese comparison. The figure script uses aggregate tables and performs no statistical estimation. The study archive retains the original Korean graphics.
 
 ~~~sh
 python -m pip install matplotlib==3.10.8
 python -B code/tables_figures/render_readme_figures.py --out local_output/english_figures
 ~~~
 
-See the [figure script](../code/tables_figures/render_readme_figures.py) for the two input table paths.
+See the [figure script](../code/tables_figures/render_readme_figures.py) for the three input table paths. The public table export retains the legacy drawdown input filename `figure1_bins.csv` for compatibility. The README now displays that plot as Figure 2.
 
 ## Path templates for authorized inputs
 

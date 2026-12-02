@@ -15,6 +15,7 @@ from matplotlib.ticker import PercentFormatter
 
 
 ROOT = Path(__file__).resolve().parents[2]
+COVERAGE = 'results/heterogeneity/c_final/manuscript_table.csv'
 DRAWDOWN = 'results/approach_events/event_heterogeneity/drawdown_distribution.csv'
 PAIRED = 'results/heterogeneity/c_final/paired_coverage.csv'
 
@@ -22,6 +23,52 @@ PAIRED = 'results/heterogeneity/c_final/paired_coverage.csv'
 def read_results(path):
     with (ROOT / path).open(encoding='utf-8-sig', newline='') as file:
         return list(csv.DictReader(file))
+
+
+
+def fee_coverage_figure(out):
+    overall, = [row for row in read_results(COVERAGE)
+                if row['panel'] == 'A' and row['group'] == '전체']
+    labels = ('Below benchmark', 'At or above benchmark')
+    colors = ('#24475E', '#DDE7ED')
+    fig, ax = plt.subplots(figsize=(9.4, 3.4))
+    fig.subplots_adjust(left=.13, right=.96, bottom=.23, top=.74)
+    grades = (10, 9)
+    for position, grade in enumerate(grades):
+        below = float(overall[f'obs_psa{grade}'])
+        if not 0 <= below <= 100:
+            raise ValueError(f'Invalid fee non-coverage share for PSA {grade}.')
+        left = 0
+        for share, color, inside_color in zip((below, 100 - below), colors,
+                                              ('white', '#172731'), strict=True):
+            ax.barh(position, share, left=left, height=.48, color=color,
+                    edgecolor='white', linewidth=1.2)
+            center = left + share / 2
+            label = f'{share:.2f}%'
+            if share < 9:
+                ax.annotate(label, xy=(center, position + .24),
+                            xytext=(6, 9), textcoords='offset points',
+                            ha='center', va='bottom', fontsize=11, color='#172731',
+                            arrowprops={'arrowstyle': '-', 'color': '#778892',
+                                        'shrinkA': 2, 'shrinkB': 1})
+            else:
+                ax.text(center, position, label, ha='center', va='center',
+                        fontsize=11, color=inside_color)
+            left += share
+    ax.set_yticks((0, 1), [f'PSA {grade}' for grade in grades], fontsize=11)
+    ax.tick_params(axis='y', length=0, pad=10)
+    ax.set_ylim(-.50, 1.55)
+    ax.set_xlim(0, 100)
+    ax.set_xticks((0, 25, 50, 75, 100))
+    ax.xaxis.set_major_formatter(PercentFormatter(100, decimals=0))
+    ax.set_xlabel('Share of common card-months', fontsize=11, labelpad=8)
+    ax.spines[['top', 'left', 'right']].set_visible(False)
+    ax.spines['bottom'].set_color('#778892')
+    fig.legend([Patch(facecolor=color) for color in colors], labels, ncols=2,
+               frameon=False, loc='upper center', bbox_to_anchor=(.545, .94),
+               fontsize=11)
+    fig.savefig(out / 'figure_1_fee_coverage.png', dpi=240, facecolor='white')
+    plt.close(fig)
 
 
 def drawdown_figure(out):
@@ -58,7 +105,7 @@ def drawdown_figure(out):
     fig.legend([Patch(facecolor=color) for color in colors], labels, ncols=3, frameon=False,
                title='Maximum additional drawdown within 28 days', title_fontsize=10.5, fontsize=10.5,
                loc='upper center', bbox_to_anchor=(.565, .974))
-    fig.savefig(out / 'figure_1_drawdown_bins.png', dpi=240, facecolor='white')
+    fig.savefig(out / 'figure_2_drawdown_bins.png', dpi=240, facecolor='white')
     plt.close(fig)
 
 
@@ -113,9 +160,10 @@ def paired_figure(out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--out', type=Path, required=True, help='New output directory for the two PNGs.')
+    parser.add_argument('--out', type=Path, required=True, help='New output directory for the three PNGs.')
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=False)
+    fee_coverage_figure(args.out)
     drawdown_figure(args.out)
     paired_figure(args.out)
 

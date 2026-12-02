@@ -4,4 +4,4 @@ Run `python3 -B validation/check_release.py` from this directory's repository ro
 
 The release check ignores Git metadata, Python caches, and the documented local environment or output directories. Other unexpected files cause an error. Git attributes preserve the archived bytes, including CSV line endings and UTF-8 BOMs. Keep private inputs outside the checkout when running public validation.
 
-The synthetic break-even check and public Table S26 and Figure 1 exports are documented in the [reproduction guide](../documentation/REPRODUCE.md). They do not retrieve or use restricted provider inputs. See the [GitHub workflow](../.github/workflows/validate.yml) for the automated public checks.
+The synthetic break-even check and public Table S26 and drawdown-bin exports are documented in the [reproduction guide](../documentation/REPRODUCE.md). They do not retrieve or use restricted provider inputs. See the [GitHub workflow](../.github/workflows/validate.yml) for the automated public checks.

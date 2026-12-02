@@ -27,7 +27,7 @@ jobs:
         run: python -m pip install -r environments/c_requirements.txt
       - name: Run synthetic example
         run: python -B examples/smoke_test.py
-      - name: Export Table S26 and Figure 1 inputs
+      - name: Export Table S26 and drawdown-bin inputs
         run: python -B code/tables_figures/export_public_tables.py --out local_output/public_tables
       - name: Verify repository state after the runs
         run: python -B validation/check_release.py
