@@ -105,3 +105,7 @@ Lee, J. *Third-Party Grading and Asymmetric Fee Coverage in the Pokémon Card Re
 Research-owned code is available under MIT. Research materials for which Junwon Lee holds the rights are available under CC BY 4.0. Provider material and other third-party rights remain subject to their own terms. [License scope](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 Junwon Lee thanks PokeDATA for permitting data collection for research and Daniel Fliessbach of CollectHolo for providing the population history for the external comparison.
+
+## AI use disclosure
+
+OpenAI GPT-6.1 Sol, GPT-6.2 Sol, and Codex were used to assist with data collection for this study.
