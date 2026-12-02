@@ -1,0 +1,20 @@
+variable,group,cards,card_months,months,row_minimum_descriptive
+Language,EN,79,911,13,True
+Language,JP,91,1071,13,True
+Category,General,148,1795,13,True
+Category,Promo,22,187,13,True
+Language_category,EN General,68,829,13,True
+Language_category,EN Promo,11,82,13,False
+Language_category,JP General,80,966,13,True
+Language_category,JP Promo,11,105,13,False
+Era,2010_2019,2,26,13,False
+Era,2020_later,6,78,13,False
+Era,before_2010,8,84,13,False
+Era,unknown,154,1794,13,True
+Raw_band,<25,131,1468,13,True
+Raw_band,25–<100,67,406,13,True
+Raw_band,100–<250,19,100,13,False
+Raw_band,250+,5,8,5,False
+official_fee_usd,19.99,169,1270,8,True
+official_fee_usd,21.99,153,301,2,True
+official_fee_usd,24.99,148,411,3,True

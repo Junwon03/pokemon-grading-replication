@@ -1,0 +1,5 @@
+case_input,raw_price,official_fee_usd,grade_price_9,grade_price_10
+short_then_cover,10,20,20,50
+already_covers,10,20,32,50
+both_short,10,20,20,28
+price_reversal,10,20,35,28

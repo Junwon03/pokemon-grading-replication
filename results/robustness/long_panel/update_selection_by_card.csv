@@ -1,0 +1,601 @@
+Sample_ID,price_series,base_vol_n,updated_dates_n,update_vol_min5_n,update_vol_min10_n,PSA_Spec_ID,Category,Language,Pair_ID,Card_Title,Set,PokeDATA_URL
+EN-001,raw,444,243,243,236,1785857,General,EN,PAIR-011,Chansey ex 96,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Chansey+ex+96
+JP-001,raw,59,12,9,4,2121724,General,JP,PAIR-011,Chansey ex 1st Edition Holofoil 036,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Chansey+ex+1st+Edition+Holofoil+036
+EN-002,raw,413,240,240,232,1785876,General,EN,PAIR-012,Electabuzz ex 97,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Electabuzz+ex+97
+JP-002,raw,62,12,9,1,2121721,General,JP,PAIR-012,Electabuzz ex 1st Edition Holofoil 023,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Electabuzz+ex+1st+Edition+Holofoil+023
+EN-003,raw,460,278,278,267,623659,General,EN,PAIR-013,Hitmonchan ex 98,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Hitmonchan+ex+98
+JP-003,raw,71,15,15,7,2121723,General,JP,PAIR-013,Hitmonchan ex 1st Edition Holofoil 030,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Hitmonchan+ex+1st+Edition+Holofoil+030
+EN-004,raw,571,396,396,396,623660,General,EN,PAIR-016,Mewtwo ex 101,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Mewtwo+ex+101
+JP-004,raw,177,54,51,23,2008962,General,JP,PAIR-016,Mewtwo ex 1st Edition Holofoil 026,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Mewtwo+ex+1st+Edition+Holofoil+026
+EN-005,raw,397,244,244,240,880082,General,EN,PAIR-018,Sneasel ex 103,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Sneasel+ex+103
+JP-005,raw,77,12,10,5,2122962,General,JP,PAIR-018,Sneasel ex 1st Edition Holofoil 046,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Sneasel+ex+1st+Edition+Holofoil+046
+EN-006,raw,466,239,239,224,1781321,General,EN,PAIR-019,Aerodactyl ex 94,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aerodactyl+ex+94
+JP-006,raw,51,0,0,0,2133479,General,JP,PAIR-019,Aerodactyl ex 1st Edition Holofoil 055,Magma vs Aqua: Two Ambitions,https://www.pokedata.io/card/Magma+vs+Aqua%3A+Two+Ambitions/Aerodactyl+ex+1st+Edition+Holofoil+055
+EN-007,raw,419,180,180,150,1826577,General,EN,PAIR-020,Aggron ex 95,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aggron+ex+95
+JP-007,raw,37,9,5,0,2133467,General,JP,PAIR-020,Aggron ex 1st Edition Holofoil 046,Miracle of the Desert,https://www.pokedata.io/card/Miracle+of+the+Desert/Aggron+ex+1st+Edition+Holofoil+046
+EN-008,raw,35,3,2,0,1911826,General,EN,PAIR-028,Shaymin EX 5,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Shaymin+EX+5
+JP-008,raw,7,0,0,0,1886342,General,JP,PAIR-028,Shaymin EX 1st Edition Holofoil 005,Psycho Drive,https://www.pokedata.io/card/Psycho+Drive/Shaymin+EX+1st+Edition+Holofoil+005
+EN-009,raw,43,9,9,4,1848771,General,EN,PAIR-029,Reshiram EX 22,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Reshiram+EX+22
+JP-009,raw,26,1,0,0,2607408,General,JP,PAIR-029,Reshiram-EX 004,Reshiram-EX Battle Strength Deck,https://www.pokedata.io/card/Reshiram-EX+Battle+Strength+Deck/Reshiram-EX+004
+EN-010,raw,544,99,75,49,544028,General,EN,PAIR-031,Charizard Holo 4,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Charizard+Holo+4
+JP-010,raw,466,364,364,364,544118,General,JP,PAIR-031,Charizard 006,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Charizard+006
+EN-011,raw,538,79,57,15,544024,General,EN,PAIR-032,Blastoise Holo 2,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Blastoise+Holo+2
+JP-011,raw,435,350,350,350,544119,General,JP,PAIR-032,Blastoise 009,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Blastoise+009
+EN-012,raw,517,65,44,11,544050,General,EN,PAIR-033,Venusaur Holo 15,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Venusaur+Holo+15
+JP-012,raw,430,300,300,300,544116,General,JP,PAIR-033,Venusaur 003,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Venusaur+003
+EN-013,raw,547,102,84,35,745575,General,EN,PAIR-034,Pikachu Yellow Cheeks 58,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Pikachu+Yellow+Cheeks+58
+JP-013,raw,393,304,304,304,1878023,General,JP,PAIR-034,Pikachu 025,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Pikachu+025
+EN-014,raw,601,370,370,363,544179,General,EN,PAIR-035,Snorlax Holo 11,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Snorlax+Holo+11
+JP-014,raw,407,311,311,311,544390,General,JP,PAIR-035,Snorlax 143,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Snorlax+143
+EN-015,raw,589,324,322,319,544182,General,EN,PAIR-036,Vaporeon Holo 12,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Vaporeon+Holo+12
+JP-015,raw,393,263,263,263,544387,General,JP,PAIR-036,Vaporeon 134,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Vaporeon+134
+EN-016,raw,601,487,486,486,901641,General,EN,PAIR-037,Eevee 51,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Eevee+51
+JP-016,raw,255,126,126,118,2052675,General,JP,PAIR-037,Eevee 133,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Eevee+133
+EN-017,raw,613,362,362,357,543978,General,EN,PAIR-038,Dragonite Holo 4,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Dragonite+Holo+4
+JP-017,raw,423,191,184,157,544233,General,JP,PAIR-038,Dragonite 149,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Dragonite+149
+EN-018,raw,626,402,402,394,543980,General,EN,PAIR-039,Gengar Holo 5,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Gengar+Holo+5
+JP-018,raw,437,212,202,189,544227,General,JP,PAIR-039,Gengar 094,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Gengar+094
+EN-019,raw,585,303,303,297,543990,General,EN,PAIR-040,Lapras Holo 10,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Lapras+Holo+10
+JP-019,raw,364,154,141,121,1861551,General,JP,PAIR-040,Lapras 131,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Lapras+131
+EN-020,raw,465,367,367,367,2383425,General,EN,PAIR-041,Espeon GX 61,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Espeon+GX+61
+JP-020,raw,133,8,0,0,2378165,General,JP,PAIR-041,Espeon GX 024,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Espeon+GX+024
+EN-021,raw,592,511,511,511,2383433,General,EN,PAIR-042,Umbreon GX 80,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Umbreon+GX+80
+JP-021,raw,289,37,15,2,2370946,General,JP,PAIR-042,Umbreon GX 037,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Umbreon+GX+037
+EN-022,raw,375,275,275,273,2420704,General,EN,PAIR-043,Sylveon GX 92,Guardians Rising,https://www.pokedata.io/card/Guardians+Rising/Sylveon+GX+92
+JP-022,raw,72,0,0,0,2387982,General,JP,PAIR-043,Sylveon-GX 040,Strength Expansion Pack Sun & Moon,https://www.pokedata.io/card/Strength+Expansion+Pack+Sun+%26+Moon/Sylveon-GX+040
+EN-023,raw,216,137,137,133,2451869,General,EN,PAIR-044,Gardevoir GX 93,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Gardevoir+GX+93
+JP-023,raw,29,1,0,0,2450597,General,JP,PAIR-044,Gardevoir GX 038,Light Consuming Darkness,https://www.pokedata.io/card/Light+Consuming+Darkness/Gardevoir+GX+038
+EN-024,raw,464,354,354,354,2471205,General,EN,PAIR-045,Mewtwo GX 39,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Mewtwo+GX+39
+JP-024,raw,113,9,1,0,2451990,General,JP,PAIR-045,Mewtwo GX 040,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Mewtwo+GX+040
+EN-025,raw,581,494,494,494,2449921,General,EN,PAIR-046,Charizard GX 20,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Charizard+GX+20
+JP-025,raw,234,16,4,0,2445893,General,JP,PAIR-046,Charizard GX 011,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Charizard+GX+011
+EN-026,raw,283,165,165,165,2449971,General,EN,PAIR-047,Ho-Oh GX 21,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Ho-Oh+GX+21
+JP-026,raw,80,3,0,0,2445890,General,JP,PAIR-047,Ho-Oh GX 012,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Ho-Oh+GX+012
+EN-027,raw,385,249,249,249,2504857,General,EN,PAIR-048,Gyarados GX 18,Crimson Invasion,https://www.pokedata.io/card/Crimson+Invasion/Gyarados+GX+18
+JP-027,raw,107,6,0,0,2498833,General,JP,PAIR-048,Gyarados GX 008,Transdimensional Beast,https://www.pokedata.io/card/Transdimensional+Beast/Gyarados+GX+008
+EN-028,raw,245,149,149,145,2474237,General,EN,PAIR-049,Raichu GX 29,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Raichu+GX+29
+JP-028,raw,57,1,0,0,2453118,General,JP,PAIR-049,Raichu GX 030,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Raichu+GX+030
+EN-029,raw,280,115,114,91,2647292,General,EN,PAIR-050,Dragonite GX 37,Dragon Majesty,https://www.pokedata.io/card/Dragon+Majesty/Dragonite+GX+37
+JP-029,raw,122,11,4,0,2593997,General,JP,PAIR-050,Dragonite GX 028,Dragon Storm,https://www.pokedata.io/card/Dragon+Storm/Dragonite+GX+028
+EN-030,raw,200,121,121,116,2382962,General,EN,PAIR-051,Solgaleo GX 89,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Solgaleo+GX+89
+JP-030,raw,22,1,0,0,2376491,General,JP,PAIR-051,Solgaleo GX 040,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Solgaleo+GX+040
+EN-031,raw,229,123,121,119,2383429,General,EN,PAIR-052,Lunala GX 66,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Lunala+GX+66
+JP-031,raw,31,2,0,0,2378673,General,JP,PAIR-052,Lunala GX 028,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Lunala+GX+028
+EN-032,raw,183,64,61,60,2884332,General,EN,PAIR-054,Celebi V 001,Sword & Shield,https://www.pokedata.io/card/Sword+%26+Shield/Celebi+V+001
+JP-032,raw,8,2,2,2,2914189,General,JP,PAIR-054,Celebi V 001,V Starter Set (Grass),https://www.pokedata.io/card/V+Starter+Set+(Grass)/Celebi+V+001
+EN-033,raw,574,542,542,542,3526774,General,EN,PAIR-055,Charizard V 019,Darkness Ablaze,https://www.pokedata.io/card/Darkness+Ablaze/Charizard+V+019
+JP-033,raw,93,23,18,7,3253982,General,JP,PAIR-055,Charizard V 001,VMAX Starter Set (Charizard),https://www.pokedata.io/card/VMAX+Starter+Set+(Charizard)/Charizard+V+001
+EN-034,raw,464,378,378,377,3902275,General,EN,PAIR-056,Pikachu V 043,Vivid Voltage,https://www.pokedata.io/card/Vivid+Voltage/Pikachu+V+043
+JP-034,raw,184,37,36,18,3892294,General,JP,PAIR-056,Pikachu V 030,Astonishing Volt Tackle,https://www.pokedata.io/card/Astonishing+Volt+Tackle/Pikachu+V+030
+EN-035,raw,253,222,222,222,5682820,General,EN,PAIR-057,Leafeon V 007,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Leafeon+V+007
+JP-035,raw,108,38,37,26,5192088,General,JP,PAIR-057,Leafeon V 002,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Leafeon+V+002
+EN-036,raw,470,436,436,436,5682973,General,EN,PAIR-058,Umbreon V 094,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+V+094
+JP-036,raw,304,162,162,151,5192135,General,JP,PAIR-058,Umbreon V 047,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+V+047
+EN-037,raw,291,245,245,245,5682938,General,EN,PAIR-059,Sylveon V 074,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Sylveon+V+074
+JP-037,raw,164,63,61,55,5192128,General,JP,PAIR-059,Sylveon V 040,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Sylveon+V+040
+EN-038,raw,298,258,258,258,5683002,General,EN,PAIR-060,Rayquaza V 110,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Rayquaza+V+110
+JP-038,raw,109,17,15,2,5513500,General,JP,PAIR-060,Rayquaza V 046,Blue Sky Stream,https://www.pokedata.io/card/Blue+Sky+Stream/Rayquaza+V+046
+EN-039,raw,414,387,387,387,6049252,General,EN,PAIR-062,Mew V 113,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Mew+V+113
+JP-039,raw,144,38,36,23,5826481,General,JP,PAIR-062,Mew V 039,Fusion Arts,https://www.pokedata.io/card/Fusion+Arts/Mew+V+039
+EN-040,raw,484,467,467,467,6049296,General,EN,PAIR-063,Gengar V 156,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Gengar+V+156
+JP-040,raw,313,87,78,48,5166882,General,JP,PAIR-063,Gengar V 001,Gengar VMAX High-Class Deck,https://www.pokedata.io/card/Gengar+VMAX+High-Class+Deck/Gengar+V+001
+EN-041,raw,438,438,438,438,7726178,General,EN,PAIR-066,Lugia V 138,Silver Tempest,https://www.pokedata.io/card/Silver+Tempest/Lugia+V+138
+JP-041,raw,360,210,210,205,7642864,General,JP,PAIR-066,Lugia V 079,Paradigm Trigger,https://www.pokedata.io/card/Paradigm+Trigger/Lugia+V+079
+EN-042,raw,399,391,391,391,9292511,General,EN,PAIR-073,Charizard ex 125,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Charizard+ex+125
+JP-042,raw,310,167,167,167,9209666,General,JP,PAIR-073,Charizard ex 066,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Charizard+ex+066
+EN-043,raw,380,378,378,378,9602830,General,EN,PAIR-074,Blastoise ex 009,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Blastoise+ex+009
+JP-043,raw,256,143,143,143,8939251,General,JP,PAIR-074,Blastoise ex 009,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Blastoise+ex+009
+EN-044,raw,199,179,179,179,9602886,General,EN,PAIR-075,Alakazam ex 065,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Alakazam+ex+065
+JP-044,raw,115,47,44,34,8939326,General,JP,PAIR-075,Alakazam ex 065,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Alakazam+ex+065
+EN-045,raw,402,400,400,400,9602976,General,EN,PAIR-077,Mew ex 151,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Mew+ex+151
+JP-045,raw,325,249,249,249,8939418,General,JP,PAIR-077,Mew ex 151,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Mew+ex+151
+EN-046,raw,277,261,261,261,8433979,General,EN,PAIR-080,Tarountula 199,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Tarountula+199
+JP-046,raw,291,186,186,180,8219154,General,JP,PAIR-080,Tarountula 079,Violet ex,https://www.pokedata.io/card/Violet+ex/Tarountula+079
+EN-047,raw,424,420,420,420,8433984,General,EN,PAIR-081,Slowpoke 204,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Slowpoke+204
+JP-047,raw,409,314,314,311,8219157,General,JP,PAIR-081,Slowpoke 082,Violet ex,https://www.pokedata.io/card/Violet+ex/Slowpoke+082
+EN-048,raw,438,437,437,437,8433990,General,EN,PAIR-082,Drowzee 210,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Drowzee+210
+JP-048,raw,426,363,363,361,8219161,General,JP,PAIR-082,Drowzee 086,Violet ex,https://www.pokedata.io/card/Violet+ex/Drowzee+086
+EN-049,raw,433,431,431,431,8433991,General,EN,PAIR-083,Ralts 211,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Ralts+211
+JP-049,raw,393,197,197,188,8219465,General,JP,PAIR-083,Ralts 083,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Ralts+083
+EN-050,raw,419,418,418,418,8433992,General,EN,PAIR-084,Kirlia 212,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Kirlia+212
+JP-050,raw,386,185,185,178,8219470,General,JP,PAIR-084,Kirlia 084,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Kirlia+084
+EN-051,raw,466,464,464,464,8858060,General,EN,PAIR-085,Magikarp 203,Paldea Evolved,https://www.pokedata.io/card/Paldea+Evolved/Magikarp+203
+JP-051,raw,466,402,402,402,8422222,General,JP,PAIR-085,Magikarp 080,Triplet Beat,https://www.pokedata.io/card/Triplet+Beat/Magikarp+080
+EN-052,raw,455,452,452,450,9292282,General,EN,PAIR-088,Ninetales 199,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Ninetales+199
+JP-052,raw,434,384,384,384,9209634,General,JP,PAIR-088,Ninetales 110,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Ninetales+110
+EN-053,raw,411,409,409,409,9292290,General,EN,PAIR-089,Pidgey 207,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Pidgey+207
+JP-053,raw,342,256,256,256,9209651,General,JP,PAIR-089,Pidgey 118,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Pidgey+118
+EN-054,raw,472,469,469,469,9602999,General,EN,PAIR-090,Pikachu 173,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Pikachu+173
+JP-054,raw,469,449,449,449,8966939,General,JP,PAIR-090,Pikachu 173,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Pikachu+173
+EN-055,raw,382,382,382,382,10600872,General,EN,PAIR-091,Gastly 177,Temporal Forces,https://www.pokedata.io/card/Temporal+Forces/Gastly+177
+JP-055,raw,446,403,403,403,10348507,General,JP,PAIR-091,Gastly 080,Wild Force,https://www.pokedata.io/card/Wild+Force/Gastly+080
+EN-056,raw,397,397,397,397,11061158,General,EN,PAIR-092,Eevee 188,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Eevee+188
+JP-056,raw,425,377,377,377,10648023,General,JP,PAIR-092,Eevee 078,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Eevee+078
+EN-057,raw,256,240,240,240,8152708,General,EN,PAIR-093,Hisuian Voltorb GG01,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Hisuian+Voltorb+GG01
+JP-057,raw,314,200,200,196,7922264,General,JP,PAIR-093,Hisuian Voltorb 173,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Hisuian+Voltorb+173
+EN-058,raw,295,276,276,276,8152710,General,EN,PAIR-094,Kricketune GG02,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Kricketune+GG02
+JP-058,raw,321,214,214,213,7922266,General,JP,PAIR-094,Kricketune 174,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Kricketune+174
+EN-059,raw,469,467,467,467,8152723,General,EN,PAIR-095,Mew GG10,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mew+GG10
+JP-059,raw,463,414,414,414,7922278,General,JP,PAIR-095,Mew 183,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mew+183
+EN-060,raw,314,290,290,290,8152713,General,EN,PAIR-096,Oricorio GG04,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Oricorio+GG04
+JP-060,raw,325,217,217,210,7922268,General,JP,PAIR-096,Oricorio 176,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Oricorio+176
+EN-061,raw,412,407,407,407,8152714,General,EN,PAIR-097,Lapras GG05,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Lapras+GG05
+JP-061,raw,374,299,299,299,7922270,General,JP,PAIR-097,Lapras 177,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Lapras+177
+EN-062,raw,349,340,340,340,8152715,General,EN,PAIR-098,Manaphy GG06,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Manaphy+GG06
+JP-062,raw,327,225,225,225,7922271,General,JP,PAIR-098,Manaphy 178,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Manaphy+178
+EN-063,raw,399,393,393,393,8152717,General,EN,PAIR-099,Keldeo GG07,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Keldeo+GG07
+JP-063,raw,362,283,283,283,7922273,General,JP,PAIR-099,Keldeo 179,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Keldeo+179
+EN-064,raw,520,512,512,512,6451933,General,EN,PAIR-100,Flareon TG01,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Flareon+TG01
+JP-064,raw,439,215,211,206,6270493,General,JP,PAIR-100,Flareon 188,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Flareon+188
+EN-065,raw,512,505,505,505,6451934,General,EN,PAIR-101,Vaporeon TG02,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Vaporeon+TG02
+JP-065,raw,440,217,214,204,6270492,General,JP,PAIR-101,Vaporeon 189,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Vaporeon+189
+EN-066,raw,308,287,287,287,6451935,General,EN,PAIR-102,Octillery TG03,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Octillery+TG03
+JP-066,raw,249,120,120,109,6270490,General,JP,PAIR-102,Octillery 191,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Octillery+191
+EN-067,raw,500,491,491,491,6451937,General,EN,PAIR-103,Jolteon TG04,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Jolteon+TG04
+JP-067,raw,441,246,246,241,6270488,General,JP,PAIR-103,Jolteon 193,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Jolteon+193
+EN-068,raw,495,486,486,486,6451938,General,EN,PAIR-104,Zekrom TG05,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Zekrom+TG05
+JP-068,raw,438,257,257,255,6192665,General,JP,PAIR-104,Zekrom 195,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Zekrom+195
+EN-069,raw,267,243,243,243,6451939,General,EN,PAIR-105,Dusknoir TG06,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Dusknoir+TG06
+JP-069,raw,288,111,108,89,6192667,General,JP,PAIR-105,Dusknoir 198,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Dusknoir+198
+EN-070,raw,422,414,414,414,8434024,General,EN,PAIR-107,Miraidon ex 244,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Miraidon+ex+244
+JP-070,raw,408,95,86,33,8219004,General,JP,PAIR-107,Miraidon ex 102,Violet ex,https://www.pokedata.io/card/Violet+ex/Miraidon+ex+102
+EN-071,raw,449,447,447,447,8434025,General,EN,PAIR-108,Gardevoir ex 245,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Gardevoir+ex+245
+JP-071,raw,433,124,120,37,8219068,General,JP,PAIR-108,Gardevoir ex 101,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Gardevoir+ex+101
+EN-072,raw,367,358,358,358,8434026,General,EN,PAIR-109,Great Tusk ex 246,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Great+Tusk+ex+246
+JP-072,raw,139,30,26,8,8219069,General,JP,PAIR-109,Great Tusk ex 102,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Great+Tusk+ex+102
+EN-073,raw,413,404,404,404,8434027,General,EN,PAIR-110,Koraidon ex 247,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Koraidon+ex+247
+JP-073,raw,355,77,60,20,8219014,General,JP,PAIR-110,Koraidon ex 103,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Koraidon+ex+103
+EN-074,raw,287,264,264,264,8434028,General,EN,PAIR-111,Iron Treads ex 248,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Iron+Treads+ex+248
+JP-074,raw,123,32,28,13,8219176,General,JP,PAIR-111,Iron Treads ex 103,Violet ex,https://www.pokedata.io/card/Violet+ex/Iron+Treads+ex+103
+EN-075,raw,457,454,454,454,8152762,General,EN,PAIR-112,Leafeon VSTAR GG35,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Leafeon+VSTAR+GG35
+JP-075,raw,449,321,321,321,7917338,General,JP,PAIR-112,Leafeon VSTAR 210,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Leafeon+VSTAR+210
+EN-076,raw,467,465,465,465,8152765,General,EN,PAIR-113,Entei V GG36,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Entei+V+GG36
+JP-076,raw,440,285,285,285,7922318,General,JP,PAIR-113,Entei V 213,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Entei+V+213
+EN-077,raw,459,456,456,456,8152769,General,EN,PAIR-114,Suicune V GG38,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Suicune+V+GG38
+JP-077,raw,444,267,267,267,7916679,General,JP,PAIR-114,Suicune V 215,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Suicune+V+215
+EN-078,raw,452,444,444,444,8152772,General,EN,PAIR-115,Glaceon VSTAR GG40,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Glaceon+VSTAR+GG40
+JP-078,raw,444,296,296,296,7917432,General,JP,PAIR-115,Glaceon VSTAR 217,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Glaceon+VSTAR+217
+EN-079,raw,466,462,462,462,8152773,General,EN,PAIR-116,Raikou V GG41,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Raikou+V+GG41
+JP-079,raw,437,259,259,259,7922322,General,JP,PAIR-116,Raikou V 218,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Raikou+V+218
+EN-080,raw,474,473,473,473,8152776,General,EN,PAIR-117,Mewtwo VSTAR GG44,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mewtwo+VSTAR+GG44
+JP-080,raw,465,394,394,394,7922326,General,JP,PAIR-117,Mewtwo VSTAR 221,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mewtwo+VSTAR+221
+EN-081,raw,451,445,445,445,8152782,General,EN,PAIR-118,Darkrai VSTAR GG50,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Darkrai+VSTAR+GG50
+JP-081,raw,448,329,329,329,7922335,General,JP,PAIR-118,Darkrai VSTAR 228,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Darkrai+VSTAR+228
+EN-082,raw,457,455,455,455,10315260,General,EN,PAIR-119,Mew 232,Paldean Fates,https://www.pokedata.io/card/Paldean+Fates/Mew+232
+JP-082,raw,464,391,391,391,10041062,General,JP,PAIR-119,Mew ex 347,Shiny Treasure ex,https://www.pokedata.io/card/Shiny+Treasure+ex/Mew+ex+347
+EN-083,raw,488,486,486,486,9603030,General,EN,PAIR-120,Charizard ex 199,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Charizard+ex+199
+JP-083,raw,467,365,365,365,8966982,General,JP,PAIR-120,Charizard ex 201,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Charizard+ex+201
+EN-084,raw,392,385,385,385,11061680,General,EN,PAIR-121,Greninja ex 214,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Greninja+ex+214
+JP-084,raw,421,219,219,219,10648067,General,JP,PAIR-121,Greninja ex 090,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Greninja+ex+090
+EN-085,raw,608,572,572,572,5710675,General,EN,PAIR-122,Umbreon VMAX 215,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+VMAX+215
+JP-085,raw,430,48,26,2,5192225,General,JP,PAIR-122,Umbreon VMAX 095,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+VMAX+095
+EN-086,raw,489,461,461,461,9656727,Promo,EN,,Pikachu with Grey Felt Hat 085,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Pikachu+with+Grey+Felt+Hat+085
+EN-087,raw,430,298,298,294,4055719,Promo,EN,,Special Delivery Pikachu SWSH074,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Pikachu+SWSH074
+EN-088,raw,454,445,445,445,7249979,Promo,EN,,Special Delivery Charizard SWSH075,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Charizard+SWSH075
+EN-089,raw,443,420,420,420,6307430,Promo,EN,,Vaporeon VMAX SWSH182,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Vaporeon+VMAX+SWSH182
+EN-090,raw,323,238,238,233,2763656,Promo,EN,,Detective Pikachu SM190,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Detective+Pikachu+SM190
+EN-091,raw,441,402,402,402,2886981,Promo,EN,,Armored Mewtwo SM228,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Armored+Mewtwo+SM228
+EN-092,raw,466,429,429,429,2841189,Promo,EN,,Mewtwo & Mew GX SM191,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Mewtwo+%26+Mew+GX+SM191
+EN-093,raw,473,425,425,425,2739813,Promo,EN,,Pikachu & Zekrom GX SM168,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Pikachu+%26+Zekrom+GX+SM168
+EN-094,raw,495,475,475,471,2840431,Promo,EN,,Moltres & Zapdos & Articuno GX SM210,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Moltres+%26+Zapdos+%26+Articuno+GX+SM210
+EN-095,raw,411,324,324,324,2891254,Promo,EN,,Charizard & Braixen GX SM230,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Charizard+%26+Braixen+GX+SM230
+EN-096,raw,420,380,380,380,2893229,Promo,EN,,Eevee GX SM233,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Eevee+GX+SM233
+EN-097,raw,607,271,263,228,4434374,Promo,EN,,Pikachu Holo 25,Mcdonald's 25th Anniversary,https://www.pokedata.io/card/Mcdonald's+25th+Anniversary/Pikachu+Holo+25
+EN-098,raw,478,478,478,478,9680118,Promo,EN,,Mew ex 053,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Mew+ex+053
+EN-099,raw,383,313,313,313,9429512,Promo,EN,,Charmander Pokemon Center 044,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Charmander+Pokemon+Center+044
+EN-100,raw,477,477,477,477,7622814,Promo,EN,,Charizard VMAX SWSH261,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Charizard+VMAX+SWSH261
+JP-086,raw,467,396,396,396,5664444,Promo,JP,,Pikachu 208,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+208
+JP-087,raw,456,44,23,15,5823150,Promo,JP,,Pikachu 227,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+227
+JP-088,raw,458,63,42,31,5823149,Promo,JP,,Cramorant 226,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Cramorant+226
+JP-089,raw,460,261,261,260,4189521,Promo,JP,,Kanazawa's Pikachu 144,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Kanazawa's+Pikachu+144
+JP-090,raw,460,352,351,351,2894941,Promo,JP,,Shibuya's Pikachu 002,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Shibuya's+Pikachu+002
+JP-091,raw,322,39,17,3,4196612,Promo,JP,,Swallowed Up Pikachu 105,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Swallowed+Up+Pikachu+105
+JP-092,raw,458,326,325,325,2637208,Promo,JP,,Red's Pikachu 270,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Red's+Pikachu+270
+JP-093,raw,420,107,102,19,2691590,Promo,JP,,Pikachu 288,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Pikachu+288
+JP-094,raw,356,25,8,0,2356117,Promo,JP,,Mario Pikachu 293,XY Promos,https://www.pokedata.io/card/XY+Promos/Mario+Pikachu+293
+JP-095,raw,458,226,226,221,8880214,Promo,JP,,Eevee 062,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Eevee+062
+JP-096,raw,317,6,0,0,2683007,Promo,JP,,Yokohama's Pikachu 280,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Yokohama's+Pikachu+280
+JP-097,raw,453,149,136,104,2741002,Promo,JP,,Tea Party Pikachu 325,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Tea+Party+Pikachu+325
+JP-098,raw,403,22,10,3,1826779,Promo,JP,,Pikachu 010,McDonald's Pokémon-e Minimum Pack,https://www.pokedata.io/card/McDonald's+Pokémon-e+Minimum+Pack/Pikachu+010
+JP-099,raw,460,230,230,219,8880222,Promo,JP,,Umbreon 067,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Umbreon+067
+JP-100,raw,454,228,228,226,8880223,Promo,JP,,Sylveon 070,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Sylveon+070
+EN-001,9,444,35,11,1,1785857,General,EN,PAIR-011,Chansey ex 96,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Chansey+ex+96
+JP-001,9,59,1,0,0,2121724,General,JP,PAIR-011,Chansey ex 1st Edition Holofoil 036,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Chansey+ex+1st+Edition+Holofoil+036
+EN-002,9,413,25,13,2,1785876,General,EN,PAIR-012,Electabuzz ex 97,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Electabuzz+ex+97
+JP-002,9,62,4,0,0,2121721,General,JP,PAIR-012,Electabuzz ex 1st Edition Holofoil 023,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Electabuzz+ex+1st+Edition+Holofoil+023
+EN-003,9,460,51,24,10,623659,General,EN,PAIR-013,Hitmonchan ex 98,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Hitmonchan+ex+98
+JP-003,9,71,6,0,0,2121723,General,JP,PAIR-013,Hitmonchan ex 1st Edition Holofoil 030,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Hitmonchan+ex+1st+Edition+Holofoil+030
+EN-004,9,571,56,27,1,623660,General,EN,PAIR-016,Mewtwo ex 101,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Mewtwo+ex+101
+JP-004,9,177,12,7,0,2008962,General,JP,PAIR-016,Mewtwo ex 1st Edition Holofoil 026,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Mewtwo+ex+1st+Edition+Holofoil+026
+EN-005,9,397,35,19,6,880082,General,EN,PAIR-018,Sneasel ex 103,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Sneasel+ex+103
+JP-005,9,77,7,1,0,2122962,General,JP,PAIR-018,Sneasel ex 1st Edition Holofoil 046,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Sneasel+ex+1st+Edition+Holofoil+046
+EN-006,9,466,44,14,0,1781321,General,EN,PAIR-019,Aerodactyl ex 94,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aerodactyl+ex+94
+JP-006,9,51,2,0,0,2133479,General,JP,PAIR-019,Aerodactyl ex 1st Edition Holofoil 055,Magma vs Aqua: Two Ambitions,https://www.pokedata.io/card/Magma+vs+Aqua%3A+Two+Ambitions/Aerodactyl+ex+1st+Edition+Holofoil+055
+EN-007,9,419,27,12,0,1826577,General,EN,PAIR-020,Aggron ex 95,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aggron+ex+95
+JP-007,9,37,2,0,0,2133467,General,JP,PAIR-020,Aggron ex 1st Edition Holofoil 046,Miracle of the Desert,https://www.pokedata.io/card/Miracle+of+the+Desert/Aggron+ex+1st+Edition+Holofoil+046
+EN-008,9,35,1,0,0,1911826,General,EN,PAIR-028,Shaymin EX 5,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Shaymin+EX+5
+JP-008,9,7,0,0,0,1886342,General,JP,PAIR-028,Shaymin EX 1st Edition Holofoil 005,Psycho Drive,https://www.pokedata.io/card/Psycho+Drive/Shaymin+EX+1st+Edition+Holofoil+005
+EN-009,9,43,1,0,0,1848771,General,EN,PAIR-029,Reshiram EX 22,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Reshiram+EX+22
+JP-009,9,26,0,0,0,2607408,General,JP,PAIR-029,Reshiram-EX 004,Reshiram-EX Battle Strength Deck,https://www.pokedata.io/card/Reshiram-EX+Battle+Strength+Deck/Reshiram-EX+004
+EN-010,9,544,26,10,0,544028,General,EN,PAIR-031,Charizard Holo 4,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Charizard+Holo+4
+JP-010,9,466,210,209,198,544118,General,JP,PAIR-031,Charizard 006,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Charizard+006
+EN-011,9,538,41,25,3,544024,General,EN,PAIR-032,Blastoise Holo 2,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Blastoise+Holo+2
+JP-011,9,435,167,164,134,544119,General,JP,PAIR-032,Blastoise 009,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Blastoise+009
+EN-012,9,517,69,40,0,544050,General,EN,PAIR-033,Venusaur Holo 15,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Venusaur+Holo+15
+JP-012,9,430,137,133,115,544116,General,JP,PAIR-033,Venusaur 003,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Venusaur+003
+EN-013,9,547,112,93,32,745575,General,EN,PAIR-034,Pikachu Yellow Cheeks 58,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Pikachu+Yellow+Cheeks+58
+JP-013,9,393,151,145,114,1878023,General,JP,PAIR-034,Pikachu 025,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Pikachu+025
+EN-014,9,601,86,58,10,544179,General,EN,PAIR-035,Snorlax Holo 11,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Snorlax+Holo+11
+JP-014,9,407,135,134,108,544390,General,JP,PAIR-035,Snorlax 143,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Snorlax+143
+EN-015,9,589,90,50,14,544182,General,EN,PAIR-036,Vaporeon Holo 12,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Vaporeon+Holo+12
+JP-015,9,393,119,118,67,544387,General,JP,PAIR-036,Vaporeon 134,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Vaporeon+134
+EN-016,9,601,281,281,262,901641,General,EN,PAIR-037,Eevee 51,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Eevee+51
+JP-016,9,255,20,8,0,2052675,General,JP,PAIR-037,Eevee 133,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Eevee+133
+EN-017,9,613,200,194,135,543978,General,EN,PAIR-038,Dragonite Holo 4,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Dragonite+Holo+4
+JP-017,9,423,170,170,148,544233,General,JP,PAIR-038,Dragonite 149,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Dragonite+149
+EN-018,9,626,201,194,130,543980,General,EN,PAIR-039,Gengar Holo 5,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Gengar+Holo+5
+JP-018,9,437,186,184,175,544227,General,JP,PAIR-039,Gengar 094,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Gengar+094
+EN-019,9,585,130,116,49,543990,General,EN,PAIR-040,Lapras Holo 10,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Lapras+Holo+10
+JP-019,9,364,71,56,6,1861551,General,JP,PAIR-040,Lapras 131,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Lapras+131
+EN-020,9,465,62,41,5,2383425,General,EN,PAIR-041,Espeon GX 61,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Espeon+GX+61
+JP-020,9,133,2,0,0,2378165,General,JP,PAIR-041,Espeon GX 024,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Espeon+GX+024
+EN-021,9,592,126,112,38,2383433,General,EN,PAIR-042,Umbreon GX 80,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Umbreon+GX+80
+JP-021,9,289,7,0,0,2370946,General,JP,PAIR-042,Umbreon GX 037,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Umbreon+GX+037
+EN-022,9,375,31,14,0,2420704,General,EN,PAIR-043,Sylveon GX 92,Guardians Rising,https://www.pokedata.io/card/Guardians+Rising/Sylveon+GX+92
+JP-022,9,77,0,0,0,2387982,General,JP,PAIR-043,Sylveon-GX 040,Strength Expansion Pack Sun & Moon,https://www.pokedata.io/card/Strength+Expansion+Pack+Sun+%26+Moon/Sylveon-GX+040
+EN-023,9,216,10,0,0,2451869,General,EN,PAIR-044,Gardevoir GX 93,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Gardevoir+GX+93
+JP-023,9,29,0,0,0,2450597,General,JP,PAIR-044,Gardevoir GX 038,Light Consuming Darkness,https://www.pokedata.io/card/Light+Consuming+Darkness/Gardevoir+GX+038
+EN-024,9,464,106,95,27,2471205,General,EN,PAIR-045,Mewtwo GX 39,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Mewtwo+GX+39
+JP-024,9,113,0,0,0,2451990,General,JP,PAIR-045,Mewtwo GX 040,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Mewtwo+GX+040
+EN-025,9,581,182,181,132,2449921,General,EN,PAIR-046,Charizard GX 20,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Charizard+GX+20
+JP-025,9,234,9,0,0,2445893,General,JP,PAIR-046,Charizard GX 011,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Charizard+GX+011
+EN-026,9,283,20,5,0,2449971,General,EN,PAIR-047,Ho-Oh GX 21,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Ho-Oh+GX+21
+JP-026,9,80,1,0,0,2445890,General,JP,PAIR-047,Ho-Oh GX 012,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Ho-Oh+GX+012
+EN-027,9,385,26,5,0,2504857,General,EN,PAIR-048,Gyarados GX 18,Crimson Invasion,https://www.pokedata.io/card/Crimson+Invasion/Gyarados+GX+18
+JP-027,9,107,1,0,0,2498833,General,JP,PAIR-048,Gyarados GX 008,Transdimensional Beast,https://www.pokedata.io/card/Transdimensional+Beast/Gyarados+GX+008
+EN-028,9,245,13,1,0,2474237,General,EN,PAIR-049,Raichu GX 29,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Raichu+GX+29
+JP-028,9,57,0,0,0,2453118,General,JP,PAIR-049,Raichu GX 030,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Raichu+GX+030
+EN-029,9,280,11,0,0,2647292,General,EN,PAIR-050,Dragonite GX 37,Dragon Majesty,https://www.pokedata.io/card/Dragon+Majesty/Dragonite+GX+37
+JP-029,9,122,1,0,0,2593997,General,JP,PAIR-050,Dragonite GX 028,Dragon Storm,https://www.pokedata.io/card/Dragon+Storm/Dragonite+GX+028
+EN-030,9,200,2,0,0,2382962,General,EN,PAIR-051,Solgaleo GX 89,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Solgaleo+GX+89
+JP-030,9,22,0,0,0,2376491,General,JP,PAIR-051,Solgaleo GX 040,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Solgaleo+GX+040
+EN-031,9,229,6,0,0,2383429,General,EN,PAIR-052,Lunala GX 66,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Lunala+GX+66
+JP-031,9,31,0,0,0,2378673,General,JP,PAIR-052,Lunala GX 028,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Lunala+GX+028
+EN-032,9,183,8,0,0,2884332,General,EN,PAIR-054,Celebi V 001,Sword & Shield,https://www.pokedata.io/card/Sword+%26+Shield/Celebi+V+001
+JP-032,9,8,0,0,0,2914189,General,JP,PAIR-054,Celebi V 001,V Starter Set (Grass),https://www.pokedata.io/card/V+Starter+Set+(Grass)/Celebi+V+001
+EN-033,9,574,209,203,156,3526774,General,EN,PAIR-055,Charizard V 019,Darkness Ablaze,https://www.pokedata.io/card/Darkness+Ablaze/Charizard+V+019
+JP-033,9,93,1,0,0,3253982,General,JP,PAIR-055,Charizard V 001,VMAX Starter Set (Charizard),https://www.pokedata.io/card/VMAX+Starter+Set+(Charizard)/Charizard+V+001
+EN-034,9,464,104,91,55,3902275,General,EN,PAIR-056,Pikachu V 043,Vivid Voltage,https://www.pokedata.io/card/Vivid+Voltage/Pikachu+V+043
+JP-034,9,184,1,0,0,3892294,General,JP,PAIR-056,Pikachu V 030,Astonishing Volt Tackle,https://www.pokedata.io/card/Astonishing+Volt+Tackle/Pikachu+V+030
+EN-035,9,253,15,3,0,5682820,General,EN,PAIR-057,Leafeon V 007,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Leafeon+V+007
+JP-035,9,108,1,0,0,5192088,General,JP,PAIR-057,Leafeon V 002,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Leafeon+V+002
+EN-036,9,466,105,96,56,5682973,General,EN,PAIR-058,Umbreon V 094,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+V+094
+JP-036,9,304,21,3,0,5192135,General,JP,PAIR-058,Umbreon V 047,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+V+047
+EN-037,9,287,23,9,0,5682938,General,EN,PAIR-059,Sylveon V 074,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Sylveon+V+074
+JP-037,9,164,4,0,0,5192128,General,JP,PAIR-059,Sylveon V 040,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Sylveon+V+040
+EN-038,9,298,34,18,6,5683002,General,EN,PAIR-060,Rayquaza V 110,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Rayquaza+V+110
+JP-038,9,109,0,0,0,5513500,General,JP,PAIR-060,Rayquaza V 046,Blue Sky Stream,https://www.pokedata.io/card/Blue+Sky+Stream/Rayquaza+V+046
+EN-039,9,414,56,45,14,6049252,General,EN,PAIR-062,Mew V 113,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Mew+V+113
+JP-039,9,144,0,0,0,5826481,General,JP,PAIR-062,Mew V 039,Fusion Arts,https://www.pokedata.io/card/Fusion+Arts/Mew+V+039
+EN-040,9,480,170,158,132,6049296,General,EN,PAIR-063,Gengar V 156,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Gengar+V+156
+JP-040,9,313,32,15,1,5166882,General,JP,PAIR-063,Gengar V 001,Gengar VMAX High-Class Deck,https://www.pokedata.io/card/Gengar+VMAX+High-Class+Deck/Gengar+V+001
+EN-041,9,438,278,277,269,7726178,General,EN,PAIR-066,Lugia V 138,Silver Tempest,https://www.pokedata.io/card/Silver+Tempest/Lugia+V+138
+JP-041,9,360,64,48,23,7642864,General,JP,PAIR-066,Lugia V 079,Paradigm Trigger,https://www.pokedata.io/card/Paradigm+Trigger/Lugia+V+079
+EN-042,9,399,159,159,148,9292511,General,EN,PAIR-073,Charizard ex 125,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Charizard+ex+125
+JP-042,9,310,15,5,0,9209666,General,JP,PAIR-073,Charizard ex 066,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Charizard+ex+066
+EN-043,9,380,117,114,67,9602830,General,EN,PAIR-074,Blastoise ex 009,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Blastoise+ex+009
+JP-043,9,256,12,0,0,8939251,General,JP,PAIR-074,Blastoise ex 009,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Blastoise+ex+009
+EN-044,9,199,8,1,0,9602886,General,EN,PAIR-075,Alakazam ex 065,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Alakazam+ex+065
+JP-044,9,115,4,0,0,8939326,General,JP,PAIR-075,Alakazam ex 065,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Alakazam+ex+065
+EN-045,9,402,52,35,8,9602976,General,EN,PAIR-077,Mew ex 151,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Mew+ex+151
+JP-045,9,325,10,1,0,8939418,General,JP,PAIR-077,Mew ex 151,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Mew+ex+151
+EN-046,9,277,29,12,0,8433979,General,EN,PAIR-080,Tarountula 199,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Tarountula+199
+JP-046,9,291,8,0,0,8219154,General,JP,PAIR-080,Tarountula 079,Violet ex,https://www.pokedata.io/card/Violet+ex/Tarountula+079
+EN-047,9,424,241,238,228,8433984,General,EN,PAIR-081,Slowpoke 204,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Slowpoke+204
+JP-047,9,409,63,49,9,8219157,General,JP,PAIR-081,Slowpoke 082,Violet ex,https://www.pokedata.io/card/Violet+ex/Slowpoke+082
+EN-048,9,438,334,330,328,8433990,General,EN,PAIR-082,Drowzee 210,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Drowzee+210
+JP-048,9,426,79,69,15,8219161,General,JP,PAIR-082,Drowzee 086,Violet ex,https://www.pokedata.io/card/Violet+ex/Drowzee+086
+EN-049,9,433,248,248,244,8433991,General,EN,PAIR-083,Ralts 211,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Ralts+211
+JP-049,9,393,21,2,0,8219465,General,JP,PAIR-083,Ralts 083,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Ralts+083
+EN-050,9,419,237,237,231,8433992,General,EN,PAIR-084,Kirlia 212,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Kirlia+212
+JP-050,9,386,18,3,0,8219470,General,JP,PAIR-084,Kirlia 084,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Kirlia+084
+EN-051,9,466,423,423,423,8858060,General,EN,PAIR-085,Magikarp 203,Paldea Evolved,https://www.pokedata.io/card/Paldea+Evolved/Magikarp+203
+JP-051,9,466,219,219,210,8422222,General,JP,PAIR-085,Magikarp 080,Triplet Beat,https://www.pokedata.io/card/Triplet+Beat/Magikarp+080
+EN-052,9,455,389,389,388,9292282,General,EN,PAIR-088,Ninetales 199,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Ninetales+199
+JP-052,9,434,84,74,28,9209634,General,JP,PAIR-088,Ninetales 110,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Ninetales+110
+EN-053,9,411,225,225,214,9292290,General,EN,PAIR-089,Pidgey 207,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Pidgey+207
+JP-053,9,342,11,1,0,9209651,General,JP,PAIR-089,Pidgey 118,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Pidgey+118
+EN-054,9,472,425,425,425,9602999,General,EN,PAIR-090,Pikachu 173,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Pikachu+173
+JP-054,9,469,169,161,145,8966939,General,JP,PAIR-090,Pikachu 173,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Pikachu+173
+EN-055,9,382,339,339,339,10600872,General,EN,PAIR-091,Gastly 177,Temporal Forces,https://www.pokedata.io/card/Temporal+Forces/Gastly+177
+JP-055,9,446,146,141,87,10348507,General,JP,PAIR-091,Gastly 080,Wild Force,https://www.pokedata.io/card/Wild+Force/Gastly+080
+EN-056,9,397,345,345,345,11061158,General,EN,PAIR-092,Eevee 188,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Eevee+188
+JP-056,9,425,166,164,138,10648023,General,JP,PAIR-092,Eevee 078,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Eevee+078
+EN-057,9,256,34,22,0,8152708,General,EN,PAIR-093,Hisuian Voltorb GG01,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Hisuian+Voltorb+GG01
+JP-057,9,314,6,0,0,7922264,General,JP,PAIR-093,Hisuian Voltorb 173,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Hisuian+Voltorb+173
+EN-058,9,295,48,40,11,8152710,General,EN,PAIR-094,Kricketune GG02,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Kricketune+GG02
+JP-058,9,321,9,0,0,7922266,General,JP,PAIR-094,Kricketune 174,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Kricketune+174
+EN-059,9,469,425,425,423,8152723,General,EN,PAIR-095,Mew GG10,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mew+GG10
+JP-059,9,463,175,174,131,7922278,General,JP,PAIR-095,Mew 183,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mew+183
+EN-060,9,314,66,52,18,8152713,General,EN,PAIR-096,Oricorio GG04,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Oricorio+GG04
+JP-060,9,325,7,0,0,7922268,General,JP,PAIR-096,Oricorio 176,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Oricorio+176
+EN-061,9,412,216,213,203,8152714,General,EN,PAIR-097,Lapras GG05,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Lapras+GG05
+JP-061,9,374,27,6,0,7922270,General,JP,PAIR-097,Lapras 177,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Lapras+177
+EN-062,9,349,74,59,20,8152715,General,EN,PAIR-098,Manaphy GG06,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Manaphy+GG06
+JP-062,9,327,14,0,0,7922271,General,JP,PAIR-098,Manaphy 178,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Manaphy+178
+EN-063,9,399,175,170,166,8152717,General,EN,PAIR-099,Keldeo GG07,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Keldeo+GG07
+JP-063,9,362,23,6,0,7922273,General,JP,PAIR-099,Keldeo 179,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Keldeo+179
+EN-064,9,520,260,258,245,6451933,General,EN,PAIR-100,Flareon TG01,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Flareon+TG01
+JP-064,9,439,34,6,0,6270493,General,JP,PAIR-100,Flareon 188,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Flareon+188
+EN-065,9,512,264,264,246,6451934,General,EN,PAIR-101,Vaporeon TG02,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Vaporeon+TG02
+JP-065,9,440,23,3,0,6270492,General,JP,PAIR-101,Vaporeon 189,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Vaporeon+189
+EN-066,9,308,40,20,0,6451935,General,EN,PAIR-102,Octillery TG03,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Octillery+TG03
+JP-066,9,249,0,0,0,6270490,General,JP,PAIR-102,Octillery 191,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Octillery+191
+EN-067,9,500,226,225,213,6451937,General,EN,PAIR-103,Jolteon TG04,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Jolteon+TG04
+JP-067,9,441,21,5,0,6270488,General,JP,PAIR-103,Jolteon 193,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Jolteon+193
+EN-068,9,495,224,223,202,6451938,General,EN,PAIR-104,Zekrom TG05,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Zekrom+TG05
+JP-068,9,438,20,4,0,6192665,General,JP,PAIR-104,Zekrom 195,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Zekrom+195
+EN-069,9,267,30,16,2,6451939,General,EN,PAIR-105,Dusknoir TG06,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Dusknoir+TG06
+JP-069,9,288,2,0,0,6192667,General,JP,PAIR-105,Dusknoir 198,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Dusknoir+198
+EN-070,9,422,191,191,183,8434024,General,EN,PAIR-107,Miraidon ex 244,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Miraidon+ex+244
+JP-070,9,408,6,0,0,8219004,General,JP,PAIR-107,Miraidon ex 102,Violet ex,https://www.pokedata.io/card/Violet+ex/Miraidon+ex+102
+EN-071,9,449,331,331,329,8434025,General,EN,PAIR-108,Gardevoir ex 245,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Gardevoir+ex+245
+JP-071,9,433,12,0,0,8219068,General,JP,PAIR-108,Gardevoir ex 101,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Gardevoir+ex+101
+EN-072,9,367,105,98,63,8434026,General,EN,PAIR-109,Great Tusk ex 246,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Great+Tusk+ex+246
+JP-072,9,139,1,0,0,8219069,General,JP,PAIR-109,Great Tusk ex 102,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Great+Tusk+ex+102
+EN-073,9,413,177,176,169,8434027,General,EN,PAIR-110,Koraidon ex 247,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Koraidon+ex+247
+JP-073,9,355,4,0,0,8219014,General,JP,PAIR-110,Koraidon ex 103,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Koraidon+ex+103
+EN-074,9,287,62,57,18,8434028,General,EN,PAIR-111,Iron Treads ex 248,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Iron+Treads+ex+248
+JP-074,9,123,0,0,0,8219176,General,JP,PAIR-111,Iron Treads ex 103,Violet ex,https://www.pokedata.io/card/Violet+ex/Iron+Treads+ex+103
+EN-075,9,457,333,333,327,8152762,General,EN,PAIR-112,Leafeon VSTAR GG35,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Leafeon+VSTAR+GG35
+JP-075,9,449,71,52,0,7917338,General,JP,PAIR-112,Leafeon VSTAR 210,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Leafeon+VSTAR+210
+EN-076,9,467,365,365,363,8152765,General,EN,PAIR-113,Entei V GG36,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Entei+V+GG36
+JP-076,9,440,66,40,3,7922318,General,JP,PAIR-113,Entei V 213,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Entei+V+213
+EN-077,9,459,370,370,370,8152769,General,EN,PAIR-114,Suicune V GG38,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Suicune+V+GG38
+JP-077,9,444,66,44,3,7916679,General,JP,PAIR-114,Suicune V 215,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Suicune+V+215
+EN-078,9,452,318,318,315,8152772,General,EN,PAIR-115,Glaceon VSTAR GG40,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Glaceon+VSTAR+GG40
+JP-078,9,444,78,66,22,7917432,General,JP,PAIR-115,Glaceon VSTAR 217,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Glaceon+VSTAR+217
+EN-079,9,466,370,370,370,8152773,General,EN,PAIR-116,Raikou V GG41,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Raikou+V+GG41
+JP-079,9,437,77,59,10,7922322,General,JP,PAIR-116,Raikou V 218,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Raikou+V+218
+EN-080,9,474,428,428,428,8152776,General,EN,PAIR-117,Mewtwo VSTAR GG44,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mewtwo+VSTAR+GG44
+JP-080,9,465,153,153,99,7922326,General,JP,PAIR-117,Mewtwo VSTAR 221,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mewtwo+VSTAR+221
+EN-081,9,451,293,293,286,8152782,General,EN,PAIR-118,Darkrai VSTAR GG50,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Darkrai+VSTAR+GG50
+JP-081,9,448,62,39,4,7922335,General,JP,PAIR-118,Darkrai VSTAR 228,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Darkrai+VSTAR+228
+EN-082,9,457,443,443,440,10315260,General,EN,PAIR-119,Mew 232,Paldean Fates,https://www.pokedata.io/card/Paldean+Fates/Mew+232
+JP-082,9,464,220,220,206,10041062,General,JP,PAIR-119,Mew ex 347,Shiny Treasure ex,https://www.pokedata.io/card/Shiny+Treasure+ex/Mew+ex+347
+EN-083,9,488,485,485,485,9603030,General,EN,PAIR-120,Charizard ex 199,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Charizard+ex+199
+JP-083,9,467,143,131,107,8966982,General,JP,PAIR-120,Charizard ex 201,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Charizard+ex+201
+EN-084,9,392,342,342,342,11061680,General,EN,PAIR-121,Greninja ex 214,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Greninja+ex+214
+JP-084,9,421,47,19,0,10648067,General,JP,PAIR-121,Greninja ex 090,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Greninja+ex+090
+EN-085,9,608,313,309,282,5710675,General,EN,PAIR-122,Umbreon VMAX 215,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+VMAX+215
+JP-085,9,430,14,0,0,5192225,General,JP,PAIR-122,Umbreon VMAX 095,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+VMAX+095
+EN-086,9,489,487,487,487,9656727,Promo,EN,,Pikachu with Grey Felt Hat 085,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Pikachu+with+Grey+Felt+Hat+085
+EN-087,9,430,280,280,271,4055719,Promo,EN,,Special Delivery Pikachu SWSH074,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Pikachu+SWSH074
+EN-088,9,454,414,414,414,7249979,Promo,EN,,Special Delivery Charizard SWSH075,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Charizard+SWSH075
+EN-089,9,443,303,303,300,6307430,Promo,EN,,Vaporeon VMAX SWSH182,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Vaporeon+VMAX+SWSH182
+EN-090,9,323,48,32,6,2763656,Promo,EN,,Detective Pikachu SM190,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Detective+Pikachu+SM190
+EN-091,9,441,154,150,97,2886981,Promo,EN,,Armored Mewtwo SM228,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Armored+Mewtwo+SM228
+EN-092,9,466,326,326,312,2841189,Promo,EN,,Mewtwo & Mew GX SM191,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Mewtwo+%26+Mew+GX+SM191
+EN-093,9,473,325,325,325,2739813,Promo,EN,,Pikachu & Zekrom GX SM168,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Pikachu+%26+Zekrom+GX+SM168
+EN-094,9,495,450,450,450,2840431,Promo,EN,,Moltres & Zapdos & Articuno GX SM210,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Moltres+%26+Zapdos+%26+Articuno+GX+SM210
+EN-095,9,411,145,143,101,2891254,Promo,EN,,Charizard & Braixen GX SM230,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Charizard+%26+Braixen+GX+SM230
+EN-096,9,420,132,130,82,2893229,Promo,EN,,Eevee GX SM233,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Eevee+GX+SM233
+EN-097,9,607,140,129,67,4434374,Promo,EN,,Pikachu Holo 25,Mcdonald's 25th Anniversary,https://www.pokedata.io/card/Mcdonald's+25th+Anniversary/Pikachu+Holo+25
+EN-098,9,478,474,474,474,9680118,Promo,EN,,Mew ex 053,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Mew+ex+053
+EN-099,9,383,208,207,203,9429512,Promo,EN,,Charmander Pokemon Center 044,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Charmander+Pokemon+Center+044
+EN-100,9,477,438,438,438,7622814,Promo,EN,,Charizard VMAX SWSH261,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Charizard+VMAX+SWSH261
+JP-086,9,467,278,278,269,5664444,Promo,JP,,Pikachu 208,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+208
+JP-087,9,456,114,109,46,5823150,Promo,JP,,Pikachu 227,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+227
+JP-088,9,458,185,183,166,5823149,Promo,JP,,Cramorant 226,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Cramorant+226
+JP-089,9,460,174,174,149,4189521,Promo,JP,,Kanazawa's Pikachu 144,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Kanazawa's+Pikachu+144
+JP-090,9,460,173,169,137,2894941,Promo,JP,,Shibuya's Pikachu 002,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Shibuya's+Pikachu+002
+JP-091,9,322,5,0,0,4196612,Promo,JP,,Swallowed Up Pikachu 105,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Swallowed+Up+Pikachu+105
+JP-092,9,458,150,148,84,2637208,Promo,JP,,Red's Pikachu 270,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Red's+Pikachu+270
+JP-093,9,420,66,42,11,2691590,Promo,JP,,Pikachu 288,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Pikachu+288
+JP-094,9,356,27,12,1,2356117,Promo,JP,,Mario Pikachu 293,XY Promos,https://www.pokedata.io/card/XY+Promos/Mario+Pikachu+293
+JP-095,9,458,167,162,132,8880214,Promo,JP,,Eevee 062,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Eevee+062
+JP-096,9,317,7,0,0,2683007,Promo,JP,,Yokohama's Pikachu 280,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Yokohama's+Pikachu+280
+JP-097,9,453,95,82,29,2741002,Promo,JP,,Tea Party Pikachu 325,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Tea+Party+Pikachu+325
+JP-098,9,403,29,11,0,1826779,Promo,JP,,Pikachu 010,McDonald's Pokémon-e Minimum Pack,https://www.pokedata.io/card/McDonald's+Pokémon-e+Minimum+Pack/Pikachu+010
+JP-099,9,460,113,108,27,8880222,Promo,JP,,Umbreon 067,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Umbreon+067
+JP-100,9,454,153,142,98,8880223,Promo,JP,,Sylveon 070,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Sylveon+070
+EN-001,10,444,4,0,0,1785857,General,EN,PAIR-011,Chansey ex 96,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Chansey+ex+96
+JP-001,10,59,5,0,0,2121724,General,JP,PAIR-011,Chansey ex 1st Edition Holofoil 036,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Chansey+ex+1st+Edition+Holofoil+036
+EN-002,10,413,4,0,0,1785876,General,EN,PAIR-012,Electabuzz ex 97,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Electabuzz+ex+97
+JP-002,10,62,1,0,0,2121721,General,JP,PAIR-012,Electabuzz ex 1st Edition Holofoil 023,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Electabuzz+ex+1st+Edition+Holofoil+023
+EN-003,10,460,8,0,0,623659,General,EN,PAIR-013,Hitmonchan ex 98,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Hitmonchan+ex+98
+JP-003,10,71,4,0,0,2121723,General,JP,PAIR-013,Hitmonchan ex 1st Edition Holofoil 030,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Hitmonchan+ex+1st+Edition+Holofoil+030
+EN-004,10,571,9,0,0,623660,General,EN,PAIR-016,Mewtwo ex 101,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Mewtwo+ex+101
+JP-004,10,177,18,15,3,2008962,General,JP,PAIR-016,Mewtwo ex 1st Edition Holofoil 026,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Mewtwo+ex+1st+Edition+Holofoil+026
+EN-005,10,397,6,0,0,880082,General,EN,PAIR-018,Sneasel ex 103,Ruby and Sapphire,https://www.pokedata.io/card/Ruby+and+Sapphire/Sneasel+ex+103
+JP-005,10,77,2,1,0,2122962,General,JP,PAIR-018,Sneasel ex 1st Edition Holofoil 046,ADV Expansion Pack,https://www.pokedata.io/card/ADV+Expansion+Pack/Sneasel+ex+1st+Edition+Holofoil+046
+EN-006,10,466,10,0,0,1781321,General,EN,PAIR-019,Aerodactyl ex 94,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aerodactyl+ex+94
+JP-006,10,51,1,0,0,2133479,General,JP,PAIR-019,Aerodactyl ex 1st Edition Holofoil 055,Magma vs Aqua: Two Ambitions,https://www.pokedata.io/card/Magma+vs+Aqua%3A+Two+Ambitions/Aerodactyl+ex+1st+Edition+Holofoil+055
+EN-007,10,419,3,0,0,1826577,General,EN,PAIR-020,Aggron ex 95,Sandstorm,https://www.pokedata.io/card/Sandstorm/Aggron+ex+95
+JP-007,10,37,3,0,0,2133467,General,JP,PAIR-020,Aggron ex 1st Edition Holofoil 046,Miracle of the Desert,https://www.pokedata.io/card/Miracle+of+the+Desert/Aggron+ex+1st+Edition+Holofoil+046
+EN-008,10,35,0,0,0,1911826,General,EN,PAIR-028,Shaymin EX 5,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Shaymin+EX+5
+JP-008,10,7,0,0,0,1886342,General,JP,PAIR-028,Shaymin EX 1st Edition Holofoil 005,Psycho Drive,https://www.pokedata.io/card/Psycho+Drive/Shaymin+EX+1st+Edition+Holofoil+005
+EN-009,10,43,0,0,0,1848771,General,EN,PAIR-029,Reshiram EX 22,Next Destinies,https://www.pokedata.io/card/Next+Destinies/Reshiram+EX+22
+JP-009,10,26,0,0,0,2607408,General,JP,PAIR-029,Reshiram-EX 004,Reshiram-EX Battle Strength Deck,https://www.pokedata.io/card/Reshiram-EX+Battle+Strength+Deck/Reshiram-EX+004
+EN-010,10,544,10,0,0,544028,General,EN,PAIR-031,Charizard Holo 4,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Charizard+Holo+4
+JP-010,10,466,87,74,11,544118,General,JP,PAIR-031,Charizard 006,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Charizard+006
+EN-011,10,538,8,1,0,544024,General,EN,PAIR-032,Blastoise Holo 2,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Blastoise+Holo+2
+JP-011,10,435,75,56,3,544119,General,JP,PAIR-032,Blastoise 009,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Blastoise+009
+EN-012,10,517,11,2,0,544050,General,EN,PAIR-033,Venusaur Holo 15,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Venusaur+Holo+15
+JP-012,10,430,66,41,4,544116,General,JP,PAIR-033,Venusaur 003,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Venusaur+003
+EN-013,10,547,56,33,9,745575,General,EN,PAIR-034,Pikachu Yellow Cheeks 58,Base Set 1st Edition,https://www.pokedata.io/card/Base+Set+1st+Edition/Pikachu+Yellow+Cheeks+58
+JP-013,10,393,135,133,102,1878023,General,JP,PAIR-034,Pikachu 025,Expansion Pack,https://www.pokedata.io/card/Expansion+Pack/Pikachu+025
+EN-014,10,601,3,0,0,544179,General,EN,PAIR-035,Snorlax Holo 11,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Snorlax+Holo+11
+JP-014,10,407,52,34,2,544390,General,JP,PAIR-035,Snorlax 143,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Snorlax+143
+EN-015,10,589,3,0,0,544182,General,EN,PAIR-036,Vaporeon Holo 12,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Vaporeon+Holo+12
+JP-015,10,393,39,11,0,544387,General,JP,PAIR-036,Vaporeon 134,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Vaporeon+134
+EN-016,10,601,215,212,145,901641,General,EN,PAIR-037,Eevee 51,Jungle 1st Edition,https://www.pokedata.io/card/Jungle+1st+Edition/Eevee+51
+JP-016,10,255,7,3,0,2052675,General,JP,PAIR-037,Eevee 133,Pokémon Jungle,https://www.pokedata.io/card/Pok%C3%A9mon+Jungle/Eevee+133
+EN-017,10,613,25,9,0,543978,General,EN,PAIR-038,Dragonite Holo 4,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Dragonite+Holo+4
+JP-017,10,423,75,51,23,544233,General,JP,PAIR-038,Dragonite 149,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Dragonite+149
+EN-018,10,626,28,6,0,543980,General,EN,PAIR-039,Gengar Holo 5,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Gengar+Holo+5
+JP-018,10,437,70,49,4,544227,General,JP,PAIR-039,Gengar 094,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Gengar+094
+EN-019,10,585,16,4,0,543990,General,EN,PAIR-040,Lapras Holo 10,Fossil 1st Edition,https://www.pokedata.io/card/Fossil+1st+Edition/Lapras+Holo+10
+JP-019,10,364,43,27,0,1861551,General,JP,PAIR-040,Lapras 131,Mystery of the Fossils,https://www.pokedata.io/card/Mystery+of+the+Fossils/Lapras+131
+EN-020,10,465,67,41,5,2383425,General,EN,PAIR-041,Espeon GX 61,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Espeon+GX+61
+JP-020,10,133,7,2,0,2378165,General,JP,PAIR-041,Espeon GX 024,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Espeon+GX+024
+EN-021,10,592,129,115,54,2383433,General,EN,PAIR-042,Umbreon GX 80,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Umbreon+GX+80
+JP-021,10,289,35,24,10,2370946,General,JP,PAIR-042,Umbreon GX 037,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Umbreon+GX+037
+EN-022,10,375,44,21,2,2420704,General,EN,PAIR-043,Sylveon GX 92,Guardians Rising,https://www.pokedata.io/card/Guardians+Rising/Sylveon+GX+92
+JP-022,10,77,4,0,0,2387982,General,JP,PAIR-043,Sylveon-GX 040,Strength Expansion Pack Sun & Moon,https://www.pokedata.io/card/Strength+Expansion+Pack+Sun+%26+Moon/Sylveon-GX+040
+EN-023,10,216,13,2,0,2451869,General,EN,PAIR-044,Gardevoir GX 93,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Gardevoir+GX+93
+JP-023,10,29,1,0,0,2450597,General,JP,PAIR-044,Gardevoir GX 038,Light Consuming Darkness,https://www.pokedata.io/card/Light+Consuming+Darkness/Gardevoir+GX+038
+EN-024,10,464,97,82,32,2471205,General,EN,PAIR-045,Mewtwo GX 39,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Mewtwo+GX+39
+JP-024,10,113,6,0,0,2451990,General,JP,PAIR-045,Mewtwo GX 040,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Mewtwo+GX+040
+EN-025,10,581,192,187,118,2449921,General,EN,PAIR-046,Charizard GX 20,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Charizard+GX+20
+JP-025,10,234,30,22,7,2445893,General,JP,PAIR-046,Charizard GX 011,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Charizard+GX+011
+EN-026,10,283,15,3,0,2449971,General,EN,PAIR-047,Ho-Oh GX 21,Burning Shadows,https://www.pokedata.io/card/Burning+Shadows/Ho-Oh+GX+21
+JP-026,10,80,4,0,0,2445890,General,JP,PAIR-047,Ho-Oh GX 012,Seen the Rainbow Battle,https://www.pokedata.io/card/Seen+the+Rainbow+Battle/Ho-Oh+GX+012
+EN-027,10,385,28,12,2,2504857,General,EN,PAIR-048,Gyarados GX 18,Crimson Invasion,https://www.pokedata.io/card/Crimson+Invasion/Gyarados+GX+18
+JP-027,10,107,5,2,0,2498833,General,JP,PAIR-048,Gyarados GX 008,Transdimensional Beast,https://www.pokedata.io/card/Transdimensional+Beast/Gyarados+GX+008
+EN-028,10,245,25,10,0,2474237,General,EN,PAIR-049,Raichu GX 29,Shining Legends,https://www.pokedata.io/card/Shining+Legends/Raichu+GX+29
+JP-028,10,57,1,0,0,2453118,General,JP,PAIR-049,Raichu GX 030,Shining Legends Japanese,https://www.pokedata.io/card/Shining+Legends+Japanese/Raichu+GX+030
+EN-029,10,280,25,12,0,2647292,General,EN,PAIR-050,Dragonite GX 37,Dragon Majesty,https://www.pokedata.io/card/Dragon+Majesty/Dragonite+GX+37
+JP-029,10,122,3,1,0,2593997,General,JP,PAIR-050,Dragonite GX 028,Dragon Storm,https://www.pokedata.io/card/Dragon+Storm/Dragonite+GX+028
+EN-030,10,200,3,0,0,2382962,General,EN,PAIR-051,Solgaleo GX 89,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Solgaleo+GX+89
+JP-030,10,22,0,0,0,2376491,General,JP,PAIR-051,Solgaleo GX 040,Collection Sun,https://www.pokedata.io/card/Collection+Sun/Solgaleo+GX+040
+EN-031,10,229,11,1,0,2383429,General,EN,PAIR-052,Lunala GX 66,Sun & Moon,https://www.pokedata.io/card/Sun+%26+Moon/Lunala+GX+66
+JP-031,10,31,0,0,0,2378673,General,JP,PAIR-052,Lunala GX 028,Collection Moon,https://www.pokedata.io/card/Collection+Moon/Lunala+GX+028
+EN-032,10,183,6,1,0,2884332,General,EN,PAIR-054,Celebi V 001,Sword & Shield,https://www.pokedata.io/card/Sword+%26+Shield/Celebi+V+001
+JP-032,10,8,0,0,0,2914189,General,JP,PAIR-054,Celebi V 001,V Starter Set (Grass),https://www.pokedata.io/card/V+Starter+Set+(Grass)/Celebi+V+001
+EN-033,10,574,347,347,344,3526774,General,EN,PAIR-055,Charizard V 019,Darkness Ablaze,https://www.pokedata.io/card/Darkness+Ablaze/Charizard+V+019
+JP-033,10,93,23,22,9,3253982,General,JP,PAIR-055,Charizard V 001,VMAX Starter Set (Charizard),https://www.pokedata.io/card/VMAX+Starter+Set+(Charizard)/Charizard+V+001
+EN-034,10,464,223,223,188,3902275,General,EN,PAIR-056,Pikachu V 043,Vivid Voltage,https://www.pokedata.io/card/Vivid+Voltage/Pikachu+V+043
+JP-034,10,184,15,4,0,3892294,General,JP,PAIR-056,Pikachu V 030,Astonishing Volt Tackle,https://www.pokedata.io/card/Astonishing+Volt+Tackle/Pikachu+V+030
+EN-035,10,252,18,4,0,5682820,General,EN,PAIR-057,Leafeon V 007,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Leafeon+V+007
+JP-035,10,108,6,1,0,5192088,General,JP,PAIR-057,Leafeon V 002,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Leafeon+V+002
+EN-036,10,470,140,130,85,5682973,General,EN,PAIR-058,Umbreon V 094,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+V+094
+JP-036,10,304,64,58,12,5192135,General,JP,PAIR-058,Umbreon V 047,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+V+047
+EN-037,10,291,25,7,0,5682938,General,EN,PAIR-059,Sylveon V 074,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Sylveon+V+074
+JP-037,10,164,12,3,0,5192128,General,JP,PAIR-059,Sylveon V 040,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Sylveon+V+040
+EN-038,10,295,41,18,2,5683002,General,EN,PAIR-060,Rayquaza V 110,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Rayquaza+V+110
+JP-038,10,109,3,1,0,5513500,General,JP,PAIR-060,Rayquaza V 046,Blue Sky Stream,https://www.pokedata.io/card/Blue+Sky+Stream/Rayquaza+V+046
+EN-039,10,414,67,49,10,6049252,General,EN,PAIR-062,Mew V 113,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Mew+V+113
+JP-039,10,144,16,9,2,5826481,General,JP,PAIR-062,Mew V 039,Fusion Arts,https://www.pokedata.io/card/Fusion+Arts/Mew+V+039
+EN-040,10,484,166,157,116,6049296,General,EN,PAIR-063,Gengar V 156,Fusion Strike,https://www.pokedata.io/card/Fusion+Strike/Gengar+V+156
+JP-040,10,313,87,82,51,5166882,General,JP,PAIR-063,Gengar V 001,Gengar VMAX High-Class Deck,https://www.pokedata.io/card/Gengar+VMAX+High-Class+Deck/Gengar+V+001
+EN-041,10,438,316,316,316,7726178,General,EN,PAIR-066,Lugia V 138,Silver Tempest,https://www.pokedata.io/card/Silver+Tempest/Lugia+V+138
+JP-041,10,360,196,189,182,7642864,General,JP,PAIR-066,Lugia V 079,Paradigm Trigger,https://www.pokedata.io/card/Paradigm+Trigger/Lugia+V+079
+EN-042,10,399,197,197,195,9292511,General,EN,PAIR-073,Charizard ex 125,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Charizard+ex+125
+JP-042,10,310,123,123,112,9209666,General,JP,PAIR-073,Charizard ex 066,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Charizard+ex+066
+EN-043,10,380,94,87,57,9602830,General,EN,PAIR-074,Blastoise ex 009,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Blastoise+ex+009
+JP-043,10,256,49,44,20,8939251,General,JP,PAIR-074,Blastoise ex 009,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Blastoise+ex+009
+EN-044,10,199,7,2,0,9602886,General,EN,PAIR-075,Alakazam ex 065,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Alakazam+ex+065
+JP-044,10,115,11,2,0,8939326,General,JP,PAIR-075,Alakazam ex 065,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Alakazam+ex+065
+EN-045,10,402,62,43,10,9602976,General,EN,PAIR-077,Mew ex 151,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Mew+ex+151
+JP-045,10,325,61,51,16,8939418,General,JP,PAIR-077,Mew ex 151,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Mew+ex+151
+EN-046,10,277,1,0,0,8433979,General,EN,PAIR-080,Tarountula 199,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Tarountula+199
+JP-046,10,291,19,7,0,8219154,General,JP,PAIR-080,Tarountula 079,Violet ex,https://www.pokedata.io/card/Violet+ex/Tarountula+079
+EN-047,10,424,150,145,125,8433984,General,EN,PAIR-081,Slowpoke 204,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Slowpoke+204
+JP-047,10,409,278,278,277,8219157,General,JP,PAIR-081,Slowpoke 082,Violet ex,https://www.pokedata.io/card/Violet+ex/Slowpoke+082
+EN-048,10,438,240,238,227,8433990,General,EN,PAIR-082,Drowzee 210,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Drowzee+210
+JP-048,10,426,350,350,348,8219161,General,JP,PAIR-082,Drowzee 086,Violet ex,https://www.pokedata.io/card/Violet+ex/Drowzee+086
+EN-049,10,433,131,127,92,8433991,General,EN,PAIR-083,Ralts 211,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Ralts+211
+JP-049,10,393,151,151,115,8219465,General,JP,PAIR-083,Ralts 083,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Ralts+083
+EN-050,10,419,125,125,88,8433992,General,EN,PAIR-084,Kirlia 212,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Kirlia+212
+JP-050,10,386,116,116,80,8219470,General,JP,PAIR-084,Kirlia 084,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Kirlia+084
+EN-051,10,466,340,340,340,8858060,General,EN,PAIR-085,Magikarp 203,Paldea Evolved,https://www.pokedata.io/card/Paldea+Evolved/Magikarp+203
+JP-051,10,466,463,463,463,8422222,General,JP,PAIR-085,Magikarp 080,Triplet Beat,https://www.pokedata.io/card/Triplet+Beat/Magikarp+080
+EN-052,10,455,340,340,334,9292282,General,EN,PAIR-088,Ninetales 199,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Ninetales+199
+JP-052,10,434,329,329,329,9209634,General,JP,PAIR-088,Ninetales 110,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Ninetales+110
+EN-053,10,411,163,163,134,9292290,General,EN,PAIR-089,Pidgey 207,Obsidian Flames,https://www.pokedata.io/card/Obsidian+Flames/Pidgey+207
+JP-053,10,342,58,50,11,9209651,General,JP,PAIR-089,Pidgey 118,Ruler of the Black Flame,https://www.pokedata.io/card/Ruler+of+the+Black+Flame/Pidgey+118
+EN-054,10,472,396,396,396,9602999,General,EN,PAIR-090,Pikachu 173,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Pikachu+173
+JP-054,10,469,365,365,365,8966939,General,JP,PAIR-090,Pikachu 173,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Pikachu+173
+EN-055,10,382,306,306,306,10600872,General,EN,PAIR-091,Gastly 177,Temporal Forces,https://www.pokedata.io/card/Temporal+Forces/Gastly+177
+JP-055,10,446,372,372,372,10348507,General,JP,PAIR-091,Gastly 080,Wild Force,https://www.pokedata.io/card/Wild+Force/Gastly+080
+EN-056,10,397,365,365,365,11061158,General,EN,PAIR-092,Eevee 188,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Eevee+188
+JP-056,10,425,374,374,374,10648023,General,JP,PAIR-092,Eevee 078,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Eevee+078
+EN-057,10,256,24,12,1,8152708,General,EN,PAIR-093,Hisuian Voltorb GG01,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Hisuian+Voltorb+GG01
+JP-057,10,314,48,40,6,7922264,General,JP,PAIR-093,Hisuian Voltorb 173,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Hisuian+Voltorb+173
+EN-058,10,295,56,46,7,8152710,General,EN,PAIR-094,Kricketune GG02,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Kricketune+GG02
+JP-058,10,321,55,49,3,7922266,General,JP,PAIR-094,Kricketune 174,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Kricketune+174
+EN-059,10,469,405,405,401,8152723,General,EN,PAIR-095,Mew GG10,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mew+GG10
+JP-059,10,463,419,419,419,7922278,General,JP,PAIR-095,Mew 183,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mew+183
+EN-060,10,314,64,59,10,8152713,General,EN,PAIR-096,Oricorio GG04,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Oricorio+GG04
+JP-060,10,325,44,27,2,7922268,General,JP,PAIR-096,Oricorio 176,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Oricorio+176
+EN-061,10,412,180,177,173,8152714,General,EN,PAIR-097,Lapras GG05,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Lapras+GG05
+JP-061,10,374,132,132,103,7922270,General,JP,PAIR-097,Lapras 177,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Lapras+177
+EN-062,10,349,68,62,21,8152715,General,EN,PAIR-098,Manaphy GG06,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Manaphy+GG06
+JP-062,10,327,74,68,18,7922271,General,JP,PAIR-098,Manaphy 178,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Manaphy+178
+EN-063,10,399,174,173,167,8152717,General,EN,PAIR-099,Keldeo GG07,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Keldeo+GG07
+JP-063,10,362,127,127,93,7922273,General,JP,PAIR-099,Keldeo 179,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Keldeo+179
+EN-064,10,520,207,202,164,6451933,General,EN,PAIR-100,Flareon TG01,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Flareon+TG01
+JP-064,10,439,219,219,205,6270493,General,JP,PAIR-100,Flareon 188,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Flareon+188
+EN-065,10,512,221,218,188,6451934,General,EN,PAIR-101,Vaporeon TG02,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Vaporeon+TG02
+JP-065,10,440,222,222,208,6270492,General,JP,PAIR-101,Vaporeon 189,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Vaporeon+189
+EN-066,10,308,25,3,0,6451935,General,EN,PAIR-102,Octillery TG03,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Octillery+TG03
+JP-066,10,249,26,7,1,6270490,General,JP,PAIR-102,Octillery 191,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Octillery+191
+EN-067,10,500,174,165,119,6451937,General,EN,PAIR-103,Jolteon TG04,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Jolteon+TG04
+JP-067,10,441,232,232,218,6270488,General,JP,PAIR-103,Jolteon 193,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Jolteon+193
+EN-068,10,495,183,178,160,6451938,General,EN,PAIR-104,Zekrom TG05,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Zekrom+TG05
+JP-068,10,438,242,242,240,6192665,General,JP,PAIR-104,Zekrom 195,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Zekrom+195
+EN-069,10,263,20,5,0,6451939,General,EN,PAIR-105,Dusknoir TG06,Brilliant Stars,https://www.pokedata.io/card/Brilliant+Stars/Dusknoir+TG06
+JP-069,10,288,27,11,0,6192667,General,JP,PAIR-105,Dusknoir 198,VMAX Climax,https://www.pokedata.io/card/VMAX+Climax/Dusknoir+198
+EN-070,10,422,245,245,245,8434024,General,EN,PAIR-107,Miraidon ex 244,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Miraidon+ex+244
+JP-070,10,408,108,105,44,8219004,General,JP,PAIR-107,Miraidon ex 102,Violet ex,https://www.pokedata.io/card/Violet+ex/Miraidon+ex+102
+EN-071,10,449,330,330,330,8434025,General,EN,PAIR-108,Gardevoir ex 245,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Gardevoir+ex+245
+JP-071,10,433,138,132,89,8219068,General,JP,PAIR-108,Gardevoir ex 101,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Gardevoir+ex+101
+EN-072,10,367,131,131,94,8434026,General,EN,PAIR-109,Great Tusk ex 246,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Great+Tusk+ex+246
+JP-072,10,139,13,4,1,8219069,General,JP,PAIR-109,Great Tusk ex 102,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Great+Tusk+ex+102
+EN-073,10,413,248,248,248,8434027,General,EN,PAIR-110,Koraidon ex 247,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Koraidon+ex+247
+JP-073,10,355,52,32,2,8219014,General,JP,PAIR-110,Koraidon ex 103,Scarlet ex,https://www.pokedata.io/card/Scarlet+ex/Koraidon+ex+103
+EN-074,10,287,75,67,30,8434028,General,EN,PAIR-111,Iron Treads ex 248,Scarlet & Violet Base,https://www.pokedata.io/card/Scarlet+%26+Violet+Base/Iron+Treads+ex+248
+JP-074,10,123,7,1,0,8219176,General,JP,PAIR-111,Iron Treads ex 103,Violet ex,https://www.pokedata.io/card/Violet+ex/Iron+Treads+ex+103
+EN-075,10,457,400,400,400,8152762,General,EN,PAIR-112,Leafeon VSTAR GG35,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Leafeon+VSTAR+GG35
+JP-075,10,449,306,306,306,7917338,General,JP,PAIR-112,Leafeon VSTAR 210,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Leafeon+VSTAR+210
+EN-076,10,467,433,433,433,8152765,General,EN,PAIR-113,Entei V GG36,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Entei+V+GG36
+JP-076,10,440,272,272,272,7922318,General,JP,PAIR-113,Entei V 213,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Entei+V+213
+EN-077,10,459,426,426,426,8152769,General,EN,PAIR-114,Suicune V GG38,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Suicune+V+GG38
+JP-077,10,444,277,277,277,7916679,General,JP,PAIR-114,Suicune V 215,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Suicune+V+215
+EN-078,10,452,408,408,408,8152772,General,EN,PAIR-115,Glaceon VSTAR GG40,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Glaceon+VSTAR+GG40
+JP-078,10,444,263,263,263,7917432,General,JP,PAIR-115,Glaceon VSTAR 217,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Glaceon+VSTAR+217
+EN-079,10,466,430,430,430,8152773,General,EN,PAIR-116,Raikou V GG41,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Raikou+V+GG41
+JP-079,10,437,259,259,259,7922322,General,JP,PAIR-116,Raikou V 218,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Raikou+V+218
+EN-080,10,474,468,468,468,8152776,General,EN,PAIR-117,Mewtwo VSTAR GG44,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Mewtwo+VSTAR+GG44
+JP-080,10,465,441,441,441,7922326,General,JP,PAIR-117,Mewtwo VSTAR 221,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Mewtwo+VSTAR+221
+EN-081,10,451,389,389,386,8152782,General,EN,PAIR-118,Darkrai VSTAR GG50,Crown Zenith,https://www.pokedata.io/card/Crown+Zenith/Darkrai+VSTAR+GG50
+JP-081,10,448,285,285,285,7922335,General,JP,PAIR-118,Darkrai VSTAR 228,VSTAR Universe,https://www.pokedata.io/card/VSTAR+Universe/Darkrai+VSTAR+228
+EN-082,10,457,449,449,449,10315260,General,EN,PAIR-119,Mew 232,Paldean Fates,https://www.pokedata.io/card/Paldean+Fates/Mew+232
+JP-082,10,464,446,446,446,10041062,General,JP,PAIR-119,Mew ex 347,Shiny Treasure ex,https://www.pokedata.io/card/Shiny+Treasure+ex/Mew+ex+347
+EN-083,10,488,483,483,483,9603030,General,EN,PAIR-120,Charizard ex 199,Pokemon Card 151,https://www.pokedata.io/card/Pokemon+Card+151/Charizard+ex+199
+JP-083,10,467,317,317,300,8966982,General,JP,PAIR-120,Charizard ex 201,Pokemon Card 151 Japanese,https://www.pokedata.io/card/Pokemon+Card+151+Japanese/Charizard+ex+201
+EN-084,10,392,357,357,357,11061680,General,EN,PAIR-121,Greninja ex 214,Twilight Masquerade,https://www.pokedata.io/card/Twilight+Masquerade/Greninja+ex+214
+JP-084,10,421,298,298,298,10648067,General,JP,PAIR-121,Greninja ex 090,Crimson Haze,https://www.pokedata.io/card/Crimson+Haze/Greninja+ex+090
+EN-085,10,608,543,543,543,5710675,General,EN,PAIR-122,Umbreon VMAX 215,Evolving Skies,https://www.pokedata.io/card/Evolving+Skies/Umbreon+VMAX+215
+JP-085,10,430,164,164,135,5192225,General,JP,PAIR-122,Umbreon VMAX 095,Eevee Heroes,https://www.pokedata.io/card/Eevee+Heroes/Umbreon+VMAX+095
+EN-086,10,489,488,488,488,9656727,Promo,EN,,Pikachu with Grey Felt Hat 085,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Pikachu+with+Grey+Felt+Hat+085
+EN-087,10,430,109,100,51,4055719,Promo,EN,,Special Delivery Pikachu SWSH074,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Pikachu+SWSH074
+EN-088,10,454,276,276,276,7249979,Promo,EN,,Special Delivery Charizard SWSH075,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Special+Delivery+Charizard+SWSH075
+EN-089,10,443,236,236,236,6307430,Promo,EN,,Vaporeon VMAX SWSH182,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Vaporeon+VMAX+SWSH182
+EN-090,10,323,35,16,0,2763656,Promo,EN,,Detective Pikachu SM190,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Detective+Pikachu+SM190
+EN-091,10,441,50,18,0,2886981,Promo,EN,,Armored Mewtwo SM228,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Armored+Mewtwo+SM228
+EN-092,10,466,398,398,398,2841189,Promo,EN,,Mewtwo & Mew GX SM191,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Mewtwo+%26+Mew+GX+SM191
+EN-093,10,473,339,339,334,2739813,Promo,EN,,Pikachu & Zekrom GX SM168,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Pikachu+%26+Zekrom+GX+SM168
+EN-094,10,495,482,482,482,2840431,Promo,EN,,Moltres & Zapdos & Articuno GX SM210,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Moltres+%26+Zapdos+%26+Articuno+GX+SM210
+EN-095,10,411,170,168,144,2891254,Promo,EN,,Charizard & Braixen GX SM230,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Charizard+%26+Braixen+GX+SM230
+EN-096,10,420,40,9,0,2893229,Promo,EN,,Eevee GX SM233,Sun & Moon Black Star Promo,https://www.pokedata.io/card/Sun+%26+Moon+Black+Star+Promo/Eevee+GX+SM233
+EN-097,10,607,168,152,111,4434374,Promo,EN,,Pikachu Holo 25,Mcdonald's 25th Anniversary,https://www.pokedata.io/card/Mcdonald's+25th+Anniversary/Pikachu+Holo+25
+EN-098,10,478,446,446,446,9680118,Promo,EN,,Mew ex 053,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Mew+ex+053
+EN-099,10,383,110,109,67,9429512,Promo,EN,,Charmander Pokemon Center 044,Scarlet & Violet Promos,https://www.pokedata.io/card/Scarlet+%26+Violet+Promos/Charmander+Pokemon+Center+044
+EN-100,10,477,420,420,420,7622814,Promo,EN,,Charizard VMAX SWSH261,Sword & Shield Promo,https://www.pokedata.io/card/Sword+%26+Shield+Promo/Charizard+VMAX+SWSH261
+JP-086,10,467,451,451,451,5664444,Promo,JP,,Pikachu 208,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+208
+JP-087,10,456,364,364,364,5823150,Promo,JP,,Pikachu 227,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Pikachu+227
+JP-088,10,458,364,364,363,5823149,Promo,JP,,Cramorant 226,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Cramorant+226
+JP-089,10,460,389,389,389,4189521,Promo,JP,,Kanazawa's Pikachu 144,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Kanazawa's+Pikachu+144
+JP-090,10,460,274,274,273,2894941,Promo,JP,,Shibuya's Pikachu 002,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Shibuya's+Pikachu+002
+JP-091,10,322,72,61,18,4196612,Promo,JP,,Swallowed Up Pikachu 105,S-P Promos,https://www.pokedata.io/card/S-P+Promos/Swallowed+Up+Pikachu+105
+JP-092,10,458,408,408,408,2637208,Promo,JP,,Red's Pikachu 270,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Red's+Pikachu+270
+JP-093,10,420,176,174,164,2691590,Promo,JP,,Pikachu 288,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Pikachu+288
+JP-094,10,356,106,104,75,2356117,Promo,JP,,Mario Pikachu 293,XY Promos,https://www.pokedata.io/card/XY+Promos/Mario+Pikachu+293
+JP-095,10,458,350,350,349,8880214,Promo,JP,,Eevee 062,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Eevee+062
+JP-096,10,317,47,29,3,2683007,Promo,JP,,Yokohama's Pikachu 280,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Yokohama's+Pikachu+280
+JP-097,10,453,205,202,191,2741002,Promo,JP,,Tea Party Pikachu 325,SM-P Promos,https://www.pokedata.io/card/SM-P+Promos/Tea+Party+Pikachu+325
+JP-098,10,403,99,92,48,1826779,Promo,JP,,Pikachu 010,McDonald's Pokémon-e Minimum Pack,https://www.pokedata.io/card/McDonald's+Pokémon-e+Minimum+Pack/Pikachu+010
+JP-099,10,460,397,397,397,8880222,Promo,JP,,Umbreon 067,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Umbreon+067
+JP-100,10,454,364,364,364,8880223,Promo,JP,,Sylveon 070,SV-P Promos,https://www.pokedata.io/card/SV-P+Promos/Sylveon+070

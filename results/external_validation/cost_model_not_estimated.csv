@@ -1,0 +1,601 @@
+﻿benchmark,service_offer_id,service,grade,horizon_months,outcome,n,cards,months,controlled_common_n,controlled_months,status,reason,date_first,date_last
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,1,return,657,140,5,248,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,1,total_growth,537,140,4,128,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,1,delta_total,537,140,4,128,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,1,delta_psa9,537,140,4,128,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,1,delta_psa10,537,140,4,128,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,3,return,382,137,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,3,total_growth,260,137,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,3,delta_total,260,137,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,3,delta_psa9,260,137,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,3,delta_psa10,260,137,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,1,return,420,100,5,158,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,1,total_growth,345,97,4,83,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,1,delta_total,345,97,4,83,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,1,delta_psa9,345,97,4,83,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,1,delta_psa10,345,97,4,83,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,3,return,242,95,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,3,total_growth,162,88,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,3,delta_total,162,88,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,3,delta_psa9,162,88,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,3,delta_psa10,162,88,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,9,1,return,834,175,5,314,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Express,Express,9,1,total_growth,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,9,1,delta_total,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,9,1,delta_psa9,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,9,1,delta_psa10,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,9,3,return,490,174,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Express,Express,9,3,total_growth,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,9,3,delta_total,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,9,3,delta_psa9,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,9,3,delta_psa10,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,10,1,return,715,153,5,266,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Express,Express,10,1,total_growth,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,10,1,delta_total,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,10,1,delta_psa9,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,10,1,delta_psa10,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Express,Express,10,3,return,421,151,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Express,Express,10,3,total_growth,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,10,3,delta_total,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,10,3,delta_psa9,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,10,3,delta_psa10,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Express,Express,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Express,Express,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,1,return,152,152,1,152,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Premier,Premier,9,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,1,return,140,140,1,140,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Premier,Premier,10,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premier,Premier,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,9,1,return,872,181,5,330,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_1,Premium 1,9,1,total_growth,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,9,1,delta_total,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,9,1,delta_psa9,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,9,1,delta_psa10,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,9,3,return,512,180,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_1,Premium 1,9,3,total_growth,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,9,3,delta_total,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,9,3,delta_psa9,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,9,3,delta_psa10,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,10,1,return,844,177,5,314,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_1,Premium 1,10,1,total_growth,693,177,4,163,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,10,1,delta_total,693,177,4,163,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,10,1,delta_psa9,693,177,4,163,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,10,1,delta_psa10,693,177,4,163,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_1,Premium 1,10,3,return,500,176,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_1,Premium 1,10,3,total_growth,342,176,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,10,3,delta_total,342,176,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,10,3,delta_psa9,342,176,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,10,3,delta_psa10,342,176,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_1,Premium 1,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_1,Premium 1,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,9,1,return,872,181,5,330,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_2,Premium 2,9,1,total_growth,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,9,1,delta_total,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,9,1,delta_psa9,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,9,1,delta_psa10,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,9,3,return,512,180,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_2,Premium 2,9,3,total_growth,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,9,3,delta_total,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,9,3,delta_psa9,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,9,3,delta_psa10,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,10,1,return,862,180,5,323,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_2,Premium 2,10,1,total_growth,706,180,4,167,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,10,1,delta_total,706,180,4,167,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,10,1,delta_psa9,706,180,4,167,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,10,1,delta_psa10,706,180,4,167,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_2,Premium 2,10,3,return,509,179,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_2,Premium 2,10,3,total_growth,348,179,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,10,3,delta_total,348,179,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,10,3,delta_psa9,348,179,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,10,3,delta_psa10,348,179,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_2,Premium 2,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_2,Premium 2,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,9,1,return,877,182,5,332,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_3,Premium 3,9,1,total_growth,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,9,1,delta_total,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,9,1,delta_psa9,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,9,1,delta_psa10,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,9,3,return,515,181,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_3,Premium 3,9,3,total_growth,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,9,3,delta_total,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,9,3,delta_psa9,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,9,3,delta_psa10,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,10,1,return,872,181,5,330,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_3,Premium 3,10,1,total_growth,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,10,1,delta_total,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,10,1,delta_psa9,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,10,1,delta_psa10,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_3,Premium 3,10,3,return,512,180,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_3,Premium 3,10,3,total_growth,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,10,3,delta_total,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,10,3,delta_psa9,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,10,3,delta_psa10,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_3,Premium 3,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_3,Premium 3,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,9,1,return,877,182,5,332,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_5,Premium 5,9,1,total_growth,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,9,1,delta_total,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,9,1,delta_psa9,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,9,1,delta_psa10,716,182,4,171,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,9,3,return,515,181,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_5,Premium 5,9,3,total_growth,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,9,3,delta_total,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,9,3,delta_psa9,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,9,3,delta_psa10,352,181,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,10,1,return,872,181,5,330,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-09-30
+Sensitivity,STD_Premium_5,Premium 5,10,1,total_growth,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,10,1,delta_total,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,10,1,delta_psa9,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,10,1,delta_psa10,712,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Premium_5,Premium 5,10,3,return,512,180,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Premium_5,Premium 5,10,3,total_growth,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,10,3,delta_total,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,10,3,delta_psa9,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,10,3,delta_psa10,350,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Premium_5,Premium 5,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Premium_5,Premium 5,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,1,return,143,143,1,143,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Priority,Priority,9,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,1,return,118,118,1,118,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Priority,Priority,10,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Priority,Priority,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,9,1,return,679,171,4,167,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,9,1,total_growth,672,171,4,160,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,9,1,delta_total,672,171,4,160,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,9,1,delta_psa9,672,171,4,160,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,9,1,delta_psa10,672,171,4,160,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,9,3,return,482,170,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Regular,Regular,9,3,total_growth,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,9,3,delta_total,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,9,3,delta_psa9,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,9,3,delta_psa10,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,10,1,return,575,147,4,142,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,10,1,total_growth,568,147,4,135,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,10,1,delta_total,568,147,4,135,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,10,1,delta_psa9,568,147,4,135,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,10,1,delta_psa10,568,147,4,135,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Regular,Regular,10,3,return,405,145,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Regular,Regular,10,3,total_growth,276,144,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,10,3,delta_total,276,144,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,10,3,delta_psa9,276,144,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,10,3,delta_psa10,276,144,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Regular,Regular,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Regular,Regular,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,1,return,142,142,1,142,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Standard,Standard,9,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,1,return,115,115,1,115,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-09-30,2026-09-30
+Sensitivity,STD_Standard,Standard,10,1,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,1,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,1,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,1,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,3,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,3,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,3,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,3,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,3,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Standard,Standard,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,9,1,return,677,178,4,323,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-09-30
+Sensitivity,STD_Super_Express,Super Express,9,1,total_growth,520,178,3,166,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,9,1,delta_total,520,178,3,166,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,9,1,delta_psa9,520,178,3,166,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,9,1,delta_psa10,520,178,3,166,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,9,3,return,325,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-07-31
+Sensitivity,STD_Super_Express,Super Express,9,3,total_growth,166,166,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,9,3,delta_total,166,166,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,9,3,delta_psa9,166,166,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,9,3,delta_psa10,166,166,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,10,1,return,618,165,4,293,2,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-09-30
+Sensitivity,STD_Super_Express,Super Express,10,1,total_growth,478,165,3,153,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,10,1,delta_total,478,165,3,153,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,10,1,delta_psa9,478,165,3,153,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,10,1,delta_psa10,478,165,3,153,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-08-31
+Sensitivity,STD_Super_Express,Super Express,10,3,return,296,160,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-07-31
+Sensitivity,STD_Super_Express,Super Express,10,3,total_growth,151,151,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,10,3,delta_total,151,151,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,10,3,delta_psa9,151,151,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,10,3,delta_psa10,151,151,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-06-30,2026-06-30
+Sensitivity,STD_Super_Express,Super Express,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Super_Express,Super Express,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,9,1,return,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,1,total_growth,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,1,delta_total,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,1,delta_psa9,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,1,delta_psa10,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,3,return,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,3,total_growth,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,3,delta_total,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,3,delta_psa9,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,3,delta_psa10,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,10,1,return,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,1,total_growth,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,1,delta_total,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,1,delta_psa9,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,1,delta_psa10,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,3,return,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,3,total_growth,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,3,delta_total,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,3,delta_psa9,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,3,delta_psa10,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value,Value,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value,Value,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,9,1,return,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,1,total_growth,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,1,delta_total,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,1,delta_psa9,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,1,delta_psa10,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,3,return,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,3,total_growth,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,3,delta_total,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,3,delta_psa9,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,3,delta_psa10,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,10,1,return,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,1,total_growth,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,1,delta_total,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,1,delta_psa9,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,1,delta_psa10,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,3,return,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,3,total_growth,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,3,delta_total,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,3,delta_psa9,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,3,delta_psa10,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Bulk,Value Bulk,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Bulk,Value Bulk,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,9,1,return,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,1,total_growth,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,1,delta_total,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,1,delta_psa9,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,1,delta_psa10,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,3,return,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,3,total_growth,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,3,delta_total,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,3,delta_psa9,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,3,delta_psa10,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,10,1,return,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,1,total_growth,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,1,delta_total,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,1,delta_psa9,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,1,delta_psa10,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,3,return,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,3,total_growth,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,3,delta_total,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,3,delta_psa9,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,3,delta_psa10,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Max,Value Max,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Max,Value Max,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,9,1,return,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,1,total_growth,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,1,delta_total,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,1,delta_psa9,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,1,delta_psa10,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,3,return,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,3,total_growth,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,3,delta_total,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,3,delta_psa9,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,3,delta_psa10,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,10,1,return,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,1,total_growth,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,1,delta_total,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,1,delta_psa9,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,1,delta_psa10,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,3,return,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,3,total_growth,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,3,delta_total,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,3,delta_psa9,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,3,delta_psa10,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Sensitivity,STD_Value_Plus,Value Plus,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Value_Plus,Value Plus,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,9,1,return,718,181,4,177,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,1,total_growth,711,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,1,delta_total,711,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,1,delta_psa9,711,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,1,delta_psa10,711,181,4,170,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,3,return,511,180,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Walk-Through,Walk-Through,9,3,total_growth,349,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,9,3,delta_total,349,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,9,3,delta_psa9,349,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,9,3,delta_psa10,349,180,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,10,1,return,676,171,4,165,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,1,total_growth,669,171,4,158,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,1,delta_total,669,171,4,158,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,1,delta_psa9,669,171,4,158,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,1,delta_psa10,669,171,4,158,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,3,return,481,170,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Sensitivity,STD_Walk-Through,Walk-Through,10,3,total_growth,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,10,3,delta_total,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,10,3,delta_psa9,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,10,3,delta_psa10,330,170,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Sensitivity,STD_Walk-Through,Walk-Through,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Sensitivity,STD_Walk-Through,Walk-Through,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,9,1,return,689,175,4,169,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,9,1,total_growth,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,9,1,delta_total,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,9,1,delta_psa9,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,9,1,delta_psa10,682,175,4,162,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,9,3,return,490,174,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Strict,STD_Express,Express,9,3,total_growth,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,9,3,delta_total,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,9,3,delta_psa9,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,9,3,delta_psa10,336,174,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,10,1,return,592,153,4,143,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,10,1,total_growth,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,10,1,delta_total,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,10,1,delta_psa9,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,10,1,delta_psa10,585,153,4,136,1,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-08-31
+Strict,STD_Express,Express,10,3,return,421,151,3,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-07-31
+Strict,STD_Express,Express,10,3,total_growth,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,10,3,delta_total,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,10,3,delta_psa9,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,10,3,delta_psa10,288,150,2,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-06-30
+Strict,STD_Express,Express,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Express,Express,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,9,1,return,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,1,total_growth,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,1,delta_total,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,1,delta_psa9,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,1,delta_psa10,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,3,return,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,3,total_growth,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,3,delta_total,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,3,delta_psa9,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,3,delta_psa10,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,10,1,return,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,1,total_growth,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,1,delta_total,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,1,delta_psa9,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,1,delta_psa10,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,3,return,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,3,total_growth,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,3,delta_total,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,3,delta_psa9,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,3,delta_psa10,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value,Value,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value,Value,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,9,1,return,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,1,total_growth,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,1,delta_total,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,1,delta_psa9,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,1,delta_psa10,170,170,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,3,return,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,3,total_growth,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,3,delta_total,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,3,delta_psa9,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,3,delta_psa10,169,169,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,10,1,return,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,1,total_growth,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,1,delta_total,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,1,delta_psa9,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,1,delta_psa10,140,140,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,3,return,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,3,total_growth,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,3,delta_total,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,3,delta_psa9,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,3,delta_psa10,139,139,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Max,Value Max,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Max,Value Max,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,9,1,return,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,1,total_growth,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,1,delta_total,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,1,delta_psa9,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,1,delta_psa10,158,158,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,3,return,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,3,total_growth,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,3,delta_total,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,3,delta_psa9,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,3,delta_psa10,157,157,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,9,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,9,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,9,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,9,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,9,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,10,1,return,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,1,total_growth,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,1,delta_total,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,1,delta_psa9,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,1,delta_psa10,120,120,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,3,return,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,3,total_growth,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,3,delta_total,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,3,delta_psa9,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,3,delta_psa10,119,119,1,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,2026-05-31,2026-05-31
+Strict,STD_Value_Plus,Value Plus,10,6,return,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,10,6,total_growth,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,10,6,delta_total,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,10,6,delta_psa9,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,
+Strict,STD_Value_Plus,Value Plus,10,6,delta_psa10,0,0,0,0,0,not_estimated,fewer_than_original_minimum_8_month_clusters,,

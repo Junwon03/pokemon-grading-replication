@@ -1,0 +1,293 @@
+service_offer_id,service,offer_name,offer_type,benchmark,anchor,grade,n,cards,months
+PROMO_0126d3ac6672,Regular,Regular Service Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_0126d3ac6672,Regular,Regular Service Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_0126d3ac6672,Regular,Regular Service Special,limited_time_promotion,Sensitivity,month_end,9,194,194,1
+PROMO_0126d3ac6672,Regular,Regular Service Special,limited_time_promotion,Sensitivity,month_end,10,185,185,1
+PROMO_01564f0668f1,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_01564f0668f1,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_01564f0668f1,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_01564f0668f1,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_0c39503a5b40,TCG Holiday Special,TCG Holiday Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_0c39503a5b40,TCG Holiday Special,TCG Holiday Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_0c39503a5b40,TCG Holiday Special,TCG Holiday Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_0c39503a5b40,TCG Holiday Special,TCG Holiday Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_0d9ed8307b88,Value Plus,Value Plus Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_0d9ed8307b88,Value Plus,Value Plus Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_0d9ed8307b88,Value Plus,Value Plus Grading Special,limited_time_promotion,Sensitivity,month_end,9,167,167,1
+PROMO_0d9ed8307b88,Value Plus,Value Plus Grading Special,limited_time_promotion,Sensitivity,month_end,10,158,158,1
+PROMO_107c41be0f2c,2020 - Present Grading Special,2020 - Present Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_107c41be0f2c,2020 - Present Grading Special,2020 - Present Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_107c41be0f2c,2020 - Present Grading Special,2020 - Present Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_107c41be0f2c,2020 - Present Grading Special,2020 - Present Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_11a4fae29d44,1950's Vintage Special,1950's Vintage Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_11a4fae29d44,1950's Vintage Special,1950's Vintage Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_11a4fae29d44,1950's Vintage Special,1950's Vintage Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_11a4fae29d44,1950's Vintage Special,1950's Vintage Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_137c1cc5dbe8,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_137c1cc5dbe8,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_137c1cc5dbe8,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,9,172,172,1
+PROMO_137c1cc5dbe8,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,10,173,173,1
+PROMO_1817be5a8f63,TCG Bulk Special,TCG Bulk Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_1817be5a8f63,TCG Bulk Special,TCG Bulk Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_1817be5a8f63,TCG Bulk Special,TCG Bulk Special,limited_time_promotion,Sensitivity,month_end,9,7462,186,49
+PROMO_1817be5a8f63,TCG Bulk Special,TCG Bulk Special,limited_time_promotion,Sensitivity,month_end,10,6067,166,49
+PROMO_1c23a1d42ec2,Value Bulk,Value Bulk Grading Special (1980-Present),limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_1c23a1d42ec2,Value Bulk,Value Bulk Grading Special (1980-Present),limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_1c23a1d42ec2,Value Bulk,Value Bulk Grading Special (1980-Present),limited_time_promotion,Sensitivity,month_end,9,187,187,1
+PROMO_1c23a1d42ec2,Value Bulk,Value Bulk Grading Special (1980-Present),limited_time_promotion,Sensitivity,month_end,10,168,168,1
+PROMO_1d5d46a30bec,Express,Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_1d5d46a30bec,Express,Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_1d5d46a30bec,Express,Express Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_1d5d46a30bec,Express,Express Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_1d7d2c05e08f,Pokémon Grading Special,Pokémon Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_1d7d2c05e08f,Pokémon Grading Special,Pokémon Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_1d7d2c05e08f,Pokémon Grading Special,Pokémon Grading Special,limited_time_promotion,Sensitivity,month_end,9,176,176,1
+PROMO_1d7d2c05e08f,Pokémon Grading Special,Pokémon Grading Special,limited_time_promotion,Sensitivity,month_end,10,152,152,1
+PROMO_1f702e05ddf6,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_1f702e05ddf6,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_1f702e05ddf6,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,9,194,194,1
+PROMO_1f702e05ddf6,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,10,184,184,1
+PROMO_239ccc743232,Star Wars Card Special,Star Wars Card Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_239ccc743232,Star Wars Card Special,Star Wars Card Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_239ccc743232,Star Wars Card Special,Star Wars Card Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_239ccc743232,Star Wars Card Special,Star Wars Card Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_39cf240a44c2,Value Max,Value Max Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_39cf240a44c2,Value Max,Value Max Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_39cf240a44c2,Value Max,Value Max Special,limited_time_promotion,Sensitivity,month_end,9,192,192,1
+PROMO_39cf240a44c2,Value Max,Value Max Special,limited_time_promotion,Sensitivity,month_end,10,179,179,1
+PROMO_3f0d69b022ae,Value Bulk,Value Bulk Turbo (Plus) Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_3f0d69b022ae,Value Bulk,Value Bulk Turbo (Plus) Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_3f0d69b022ae,Value Bulk,Value Bulk Turbo (Plus) Special,limited_time_promotion,Sensitivity,month_end,9,188,188,1
+PROMO_3f0d69b022ae,Value Bulk,Value Bulk Turbo (Plus) Special,limited_time_promotion,Sensitivity,month_end,10,169,169,1
+PROMO_3fc5969a1e73,Value Plus,Value Plus Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_3fc5969a1e73,Value Plus,Value Plus Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_3fc5969a1e73,Value Plus,Value Plus Special,limited_time_promotion,Sensitivity,month_end,9,184,184,1
+PROMO_3fc5969a1e73,Value Plus,Value Plus Special,limited_time_promotion,Sensitivity,month_end,10,168,168,1
+PROMO_4354533e2d46,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_4354533e2d46,Regular,Regular Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_4354533e2d46,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,9,173,173,1
+PROMO_4354533e2d46,Regular,Regular Grading Special,limited_time_promotion,Sensitivity,month_end,10,170,170,1
+PROMO_444a5bb54b01,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_444a5bb54b01,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_444a5bb54b01,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_444a5bb54b01,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_45a8222b22c7,Grade & Sell Special,Grade & Sell Special,bundled_promotion,Strict,month_end,9,0,0,0
+PROMO_45a8222b22c7,Grade & Sell Special,Grade & Sell Special,bundled_promotion,Strict,month_end,10,0,0,0
+PROMO_45a8222b22c7,Grade & Sell Special,Grade & Sell Special,bundled_promotion,Sensitivity,month_end,9,193,193,1
+PROMO_45a8222b22c7,Grade & Sell Special,Grade & Sell Special,bundled_promotion,Sensitivity,month_end,10,175,175,1
+PROMO_4664b26fe6b5,Value Bulk,Value Bulk Turbo,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_4664b26fe6b5,Value Bulk,Value Bulk Turbo,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_4664b26fe6b5,Value Bulk,Value Bulk Turbo,limited_time_promotion,Sensitivity,month_end,9,187,187,1
+PROMO_4664b26fe6b5,Value Bulk,Value Bulk Turbo,limited_time_promotion,Sensitivity,month_end,10,175,175,1
+PROMO_4b5eb1d2ba59,Pokémon Special EXTENDED,Pokémon Special EXTENDED,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_4b5eb1d2ba59,Pokémon Special EXTENDED,Pokémon Special EXTENDED,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_4b5eb1d2ba59,Pokémon Special EXTENDED,Pokémon Special EXTENDED,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_4b5eb1d2ba59,Pokémon Special EXTENDED,Pokémon Special EXTENDED,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_505a9615d9b0,ONE PIECE Grading Special,ONE PIECE Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_505a9615d9b0,ONE PIECE Grading Special,ONE PIECE Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_505a9615d9b0,ONE PIECE Grading Special,ONE PIECE Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_505a9615d9b0,ONE PIECE Grading Special,ONE PIECE Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_62bfcebb240c,MLB Special,MLB Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_62bfcebb240c,MLB Special,MLB Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_62bfcebb240c,MLB Special,MLB Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_62bfcebb240c,MLB Special,MLB Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_63b89fde689e,TCG Bulk,TCG Bulk Offer,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_63b89fde689e,TCG Bulk,TCG Bulk Offer,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_63b89fde689e,TCG Bulk,TCG Bulk Offer,limited_time_promotion,Sensitivity,month_end,9,166,166,1
+PROMO_63b89fde689e,TCG Bulk,TCG Bulk Offer,limited_time_promotion,Sensitivity,month_end,10,147,147,1
+PROMO_64208542b8c4,2022 & 2023 Sports Card Special,2022 & 2023 Sports Card Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_64208542b8c4,2022 & 2023 Sports Card Special,2022 & 2023 Sports Card Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_64208542b8c4,2022 & 2023 Sports Card Special,2022 & 2023 Sports Card Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_64208542b8c4,2022 & 2023 Sports Card Special,2022 & 2023 Sports Card Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_6a6b9051565f,Star Wars Special,Star Wars Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_6a6b9051565f,Star Wars Special,Star Wars Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_6a6b9051565f,Star Wars Special,Star Wars Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_6a6b9051565f,Star Wars Special,Star Wars Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_6fceeeb3dbbb,Express,Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_6fceeeb3dbbb,Express,Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_6fceeeb3dbbb,Express,Express Special,limited_time_promotion,Sensitivity,month_end,9,196,196,1
+PROMO_6fceeeb3dbbb,Express,Express Special,limited_time_promotion,Sensitivity,month_end,10,187,187,1
+PROMO_719cfe3ddcb1,Express,Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_719cfe3ddcb1,Express,Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_719cfe3ddcb1,Express,Express Special,limited_time_promotion,Sensitivity,month_end,9,171,171,1
+PROMO_719cfe3ddcb1,Express,Express Special,limited_time_promotion,Sensitivity,month_end,10,166,166,1
+PROMO_71eefc73e08a,Vintage Special,Vintage Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_71eefc73e08a,Vintage Special,Vintage Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_71eefc73e08a,Vintage Special,Vintage Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_71eefc73e08a,Vintage Special,Vintage Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_7705c6e4ce3c,Value Bulk,Value Bulk Turbo Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_7705c6e4ce3c,Value Bulk,Value Bulk Turbo Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_7705c6e4ce3c,Value Bulk,Value Bulk Turbo Special,limited_time_promotion,Sensitivity,month_end,9,188,188,1
+PROMO_7705c6e4ce3c,Value Bulk,Value Bulk Turbo Special,limited_time_promotion,Sensitivity,month_end,10,169,169,1
+PROMO_797d2f63fa39,Regular,Regular Service Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_797d2f63fa39,Regular,Regular Service Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_797d2f63fa39,Regular,Regular Service Special,limited_time_promotion,Sensitivity,month_end,9,186,186,1
+PROMO_797d2f63fa39,Regular,Regular Service Special,limited_time_promotion,Sensitivity,month_end,10,180,180,1
+PROMO_7a8544367189,July National Special,July National Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_7a8544367189,July National Special,July National Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_7a8544367189,July National Special,July National Special,limited_time_promotion,Sensitivity,month_end,9,55,55,1
+PROMO_7a8544367189,July National Special,July National Special,limited_time_promotion,Sensitivity,month_end,10,53,53,1
+PROMO_7e8a7f06febe,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_7e8a7f06febe,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_7e8a7f06febe,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Sensitivity,month_end,9,119,119,1
+PROMO_7e8a7f06febe,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Sensitivity,month_end,10,118,118,1
+PROMO_845c033840b0,TCG Special,TCG Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_845c033840b0,TCG Special,TCG Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_845c033840b0,TCG Special,TCG Special,limited_time_promotion,Sensitivity,month_end,9,176,176,1
+PROMO_845c033840b0,TCG Special,TCG Special,limited_time_promotion,Sensitivity,month_end,10,150,150,1
+PROMO_8748ee583694,Vintage Special,Vintage Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8748ee583694,Vintage Special,Vintage Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8748ee583694,Vintage Special,Vintage Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_8748ee583694,Vintage Special,Vintage Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_895500203890,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_895500203890,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_895500203890,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_895500203890,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_8a58d2d69b95,Express,Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8a58d2d69b95,Express,Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8a58d2d69b95,Express,Express Special,limited_time_promotion,Sensitivity,month_end,9,192,192,1
+PROMO_8a58d2d69b95,Express,Express Special,limited_time_promotion,Sensitivity,month_end,10,183,183,1
+PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,Holiday Special - TCG & Non-Sports,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,Holiday Special - TCG & Non-Sports,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,Holiday Special - TCG & Non-Sports,limited_time_promotion,Sensitivity,month_end,9,83,83,1
+PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,Holiday Special - TCG & Non-Sports,limited_time_promotion,Sensitivity,month_end,10,83,83,1
+PROMO_8f0b45909c9a,Regular,PSA Holiday Special - Regular Service,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8f0b45909c9a,Regular,PSA Holiday Special - Regular Service,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8f0b45909c9a,Regular,PSA Holiday Special - Regular Service,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_8f0b45909c9a,Regular,PSA Holiday Special - Regular Service,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Sensitivity,month_end,9,172,172,1
+PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Sensitivity,month_end,10,148,148,1
+PROMO_8fa87f072eda,10X Grading Special,10X Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_8fa87f072eda,10X Grading Special,10X Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_8fa87f072eda,10X Grading Special,10X Grading Special,limited_time_promotion,Sensitivity,month_end,9,185,185,1
+PROMO_8fa87f072eda,10X Grading Special,10X Grading Special,limited_time_promotion,Sensitivity,month_end,10,161,161,1
+PROMO_9044682bd620,NFL Grading Special,NFL Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_9044682bd620,NFL Grading Special,NFL Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_9044682bd620,NFL Grading Special,NFL Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_9044682bd620,NFL Grading Special,NFL Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_a152d20be7a2,Value XL Grading Special,Value XL Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_a152d20be7a2,Value XL Grading Special,Value XL Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_a152d20be7a2,Value XL Grading Special,Value XL Grading Special,limited_time_promotion,Sensitivity,month_end,9,193,193,1
+PROMO_a152d20be7a2,Value XL Grading Special,Value XL Grading Special,limited_time_promotion,Sensitivity,month_end,10,183,183,1
+PROMO_a15a6c0bc8ae,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_a15a6c0bc8ae,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_a15a6c0bc8ae,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,9,193,193,1
+PROMO_a15a6c0bc8ae,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,10,188,188,1
+PROMO_b02ce6fd6422,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_b02ce6fd6422,Super Express,Super Express Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_b02ce6fd6422,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,9,197,197,1
+PROMO_b02ce6fd6422,Super Express,Super Express Special,limited_time_promotion,Sensitivity,month_end,10,192,192,1
+PROMO_b097ea4212f7,Modern Sports Cards Bulk Special,Modern Sports Cards Bulk Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_b097ea4212f7,Modern Sports Cards Bulk Special,Modern Sports Cards Bulk Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_b097ea4212f7,Modern Sports Cards Bulk Special,Modern Sports Cards Bulk Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_b097ea4212f7,Modern Sports Cards Bulk Special,Modern Sports Cards Bulk Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_ba3d153f4c97,Value Bulk,Value Bulk Special (1990-Present),limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_ba3d153f4c97,Value Bulk,Value Bulk Special (1990-Present),limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_ba3d153f4c97,Value Bulk,Value Bulk Special (1990-Present),limited_time_promotion,Sensitivity,month_end,9,187,187,1
+PROMO_ba3d153f4c97,Value Bulk,Value Bulk Special (1990-Present),limited_time_promotion,Sensitivity,month_end,10,163,163,1
+PROMO_c2b80d501df3,Value Plus,Value Plus Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_c2b80d501df3,Value Plus,Value Plus Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_c2b80d501df3,Value Plus,Value Plus Special,limited_time_promotion,Sensitivity,month_end,9,188,188,1
+PROMO_c2b80d501df3,Value Plus,Value Plus Special,limited_time_promotion,Sensitivity,month_end,10,169,169,1
+PROMO_c3d3585f667a,80's - 90's Sports Special,80's - 90's Sports Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_c3d3585f667a,80's - 90's Sports Special,80's - 90's Sports Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_c3d3585f667a,80's - 90's Sports Special,80's - 90's Sports Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_c3d3585f667a,80's - 90's Sports Special,80's - 90's Sports Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_cb1626bad467,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_cb1626bad467,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_cb1626bad467,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Sensitivity,month_end,9,105,105,1
+PROMO_cb1626bad467,TCG & Non-Sports Special,TCG & Non-Sports Special,limited_time_promotion,Sensitivity,month_end,10,102,102,1
+PROMO_e37f2148aef7,Modern Sports Special,Modern Sports Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_e37f2148aef7,Modern Sports Special,Modern Sports Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_e37f2148aef7,Modern Sports Special,Modern Sports Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_e37f2148aef7,Modern Sports Special,Modern Sports Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_e689c223915a,NFL Special,NFL Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_e689c223915a,NFL Special,NFL Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_e689c223915a,NFL Special,NFL Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_e689c223915a,NFL Special,NFL Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_e8e13e1c3229,Vintage Grading Special,Vintage Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_e8e13e1c3229,Vintage Grading Special,Vintage Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_e8e13e1c3229,Vintage Grading Special,Vintage Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_e8e13e1c3229,Vintage Grading Special,Vintage Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+PROMO_ef8802167076,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Strict,month_end,9,0,0,0
+PROMO_ef8802167076,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Strict,month_end,10,0,0,0
+PROMO_ef8802167076,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Sensitivity,month_end,9,0,0,0
+PROMO_ef8802167076,TCG & Non-Sports Grading Special,TCG & Non-Sports Grading Special,limited_time_promotion,Sensitivity,month_end,10,0,0,0
+STD_Bulk,Bulk,Bulk,standard,Strict,month_end,9,67,67,1
+STD_Bulk,Bulk,Bulk,standard,Strict,month_end,10,64,64,1
+STD_Bulk,Bulk,Bulk,standard,Sensitivity,month_end,9,295,84,4
+STD_Bulk,Bulk,Bulk,standard,Sensitivity,month_end,10,289,83,4
+STD_Economy,Economy,ECONOMY,standard,Strict,month_end,9,0,0,0
+STD_Economy,Economy,ECONOMY,standard,Strict,month_end,10,0,0,0
+STD_Economy,Economy,ECONOMY,standard,Sensitivity,month_end,9,834,118,10
+STD_Economy,Economy,ECONOMY,standard,Sensitivity,month_end,10,845,122,10
+STD_Express,Express,EXPRESS,standard,Strict,month_end,9,3881,197,20
+STD_Express,Express,EXPRESS,standard,Strict,month_end,10,3562,192,20
+STD_Express,Express,EXPRESS,standard,Sensitivity,month_end,9,9214,198,58
+STD_Express,Express,EXPRESS,standard,Sensitivity,month_end,10,8847,194,58
+STD_Premier,Premier,Premier,standard,Strict,month_end,9,0,0,0
+STD_Premier,Premier,Premier,standard,Strict,month_end,10,0,0,0
+STD_Premier,Premier,Premier,standard,Sensitivity,month_end,9,364,194,2
+STD_Premier,Premier,Premier,standard,Sensitivity,month_end,10,342,184,2
+STD_Premium_1,Premium 1,PREMIUM 1,standard,Strict,month_end,9,0,0,0
+STD_Premium_1,Premium 1,PREMIUM 1,standard,Strict,month_end,10,0,0,0
+STD_Premium_1,Premium 1,PREMIUM 1,standard,Sensitivity,month_end,9,9310,200,56
+STD_Premium_1,Premium 1,PREMIUM 1,standard,Sensitivity,month_end,10,9439,199,56
+STD_Premium_10,Premium 10,PREMIUM 10,standard,Strict,month_end,9,0,0,0
+STD_Premium_10,Premium 10,PREMIUM 10,standard,Strict,month_end,10,0,0,0
+STD_Premium_10,Premium 10,PREMIUM 10,standard,Sensitivity,month_end,9,0,0,0
+STD_Premium_10,Premium 10,PREMIUM 10,standard,Sensitivity,month_end,10,0,0,0
+STD_Premium_2,Premium 2,PREMIUM 2,standard,Strict,month_end,9,0,0,0
+STD_Premium_2,Premium 2,PREMIUM 2,standard,Strict,month_end,10,0,0,0
+STD_Premium_2,Premium 2,PREMIUM 2,standard,Sensitivity,month_end,9,9322,200,56
+STD_Premium_2,Premium 2,PREMIUM 2,standard,Sensitivity,month_end,10,9481,199,56
+STD_Premium_3,Premium 3,PREMIUM 3,standard,Strict,month_end,9,0,0,0
+STD_Premium_3,Premium 3,PREMIUM 3,standard,Strict,month_end,10,0,0,0
+STD_Premium_3,Premium 3,PREMIUM 3,standard,Sensitivity,month_end,9,9332,200,56
+STD_Premium_3,Premium 3,PREMIUM 3,standard,Sensitivity,month_end,10,9499,199,56
+STD_Premium_5,Premium 5,PREMIUM 5,standard,Strict,month_end,9,0,0,0
+STD_Premium_5,Premium 5,PREMIUM 5,standard,Strict,month_end,10,0,0,0
+STD_Premium_5,Premium 5,PREMIUM 5,standard,Sensitivity,month_end,9,9333,200,56
+STD_Premium_5,Premium 5,PREMIUM 5,standard,Sensitivity,month_end,10,9501,199,56
+STD_Priority,Priority,Priority,standard,Strict,month_end,9,0,0,0
+STD_Priority,Priority,Priority,standard,Strict,month_end,10,0,0,0
+STD_Priority,Priority,Priority,standard,Sensitivity,month_end,9,336,182,2
+STD_Priority,Priority,Priority,standard,Sensitivity,month_end,10,284,152,2
+STD_Regular,Regular,Regular,standard,Strict,month_end,9,2517,196,13
+STD_Regular,Regular,Regular,standard,Strict,month_end,10,2310,187,13
+STD_Regular,Regular,Regular,standard,Sensitivity,month_end,9,8779,197,56
+STD_Regular,Regular,Regular,standard,Sensitivity,month_end,10,8319,190,56
+STD_Standard,Standard,Standard,standard,Strict,month_end,9,0,0,0
+STD_Standard,Standard,Standard,standard,Strict,month_end,10,0,0,0
+STD_Standard,Standard,Standard,standard,Sensitivity,month_end,9,332,181,2
+STD_Standard,Standard,Standard,standard,Sensitivity,month_end,10,271,146,2
+STD_Super_Express,Super Express,SUPER EXPRESS,standard,Strict,month_end,9,3152,199,16
+STD_Super_Express,Super Express,SUPER EXPRESS,standard,Strict,month_end,10,3021,193,16
+STD_Super_Express,Super Express,SUPER EXPRESS,standard,Sensitivity,month_end,9,9143,199,57
+STD_Super_Express,Super Express,SUPER EXPRESS,standard,Sensitivity,month_end,10,9028,198,57
+STD_TCG_Bulk,TCG Bulk,TCG BULK,standard,Strict,month_end,9,528,177,3
+STD_TCG_Bulk,TCG Bulk,TCG BULK,standard,Strict,month_end,10,417,144,3
+STD_TCG_Bulk,TCG Bulk,TCG BULK,standard,Sensitivity,month_end,9,5366,187,32
+STD_TCG_Bulk,TCG Bulk,TCG BULK,standard,Sensitivity,month_end,10,4476,166,32
+STD_Value,Value,Value,standard,Strict,month_end,9,2551,189,14
+STD_Value,Value,Value,standard,Strict,month_end,10,2107,170,14
+STD_Value,Value,Value,standard,Sensitivity,month_end,9,7184,194,46
+STD_Value,Value,Value,standard,Sensitivity,month_end,10,6487,181,46
+STD_Value_Bulk,Value Bulk,Value Bulk,standard,Strict,month_end,9,2380,189,13
+STD_Value_Bulk,Value Bulk,Value Bulk,standard,Strict,month_end,10,1982,170,13
+STD_Value_Bulk,Value Bulk,Value Bulk,standard,Sensitivity,month_end,9,6522,192,38
+STD_Value_Bulk,Value Bulk,Value Bulk,standard,Sensitivity,month_end,10,5866,181,38
+STD_Value_Max,Value Max,Value Max,standard,Strict,month_end,9,743,188,4
+STD_Value_Max,Value Max,Value Max,standard,Strict,month_end,10,618,160,4
+STD_Value_Max,Value Max,Value Max,standard,Sensitivity,month_end,9,3022,193,16
+STD_Value_Max,Value Max,Value Max,standard,Sensitivity,month_end,10,2654,182,16
+STD_Value_Plus,Value Plus,Value Plus,standard,Strict,month_end,9,2551,189,14
+STD_Value_Plus,Value Plus,Value Plus,standard,Strict,month_end,10,2107,170,14
+STD_Value_Plus,Value Plus,Value Plus,standard,Sensitivity,month_end,9,6522,192,38
+STD_Value_Plus,Value Plus,Value Plus,standard,Sensitivity,month_end,10,5866,181,38
+STD_Walk-Through,Walk-Through,WALK-THROUGH,standard,Strict,month_end,9,0,0,0
+STD_Walk-Through,Walk-Through,WALK-THROUGH,standard,Strict,month_end,10,0,0,0
+STD_Walk-Through,Walk-Through,WALK-THROUGH,standard,Sensitivity,month_end,9,8905,199,54
+STD_Walk-Through,Walk-Through,WALK-THROUGH,standard,Sensitivity,month_end,10,8943,197,54

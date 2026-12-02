@@ -1,0 +1,20 @@
+service,last_primary_evidence_date,last_documented_fee_usd,fee_basis,max_value_usd,value_floor_usd,value_term,membership_at_fee_evidence,min_cards_at_fee_evidence,source_id,record_id,availability_note
+Bulk,2022-12-01,18.0,per_card,199,,Declared Value,Collectors Club,25,A010,F0073,2023년 Value Bulk 체계로 개편. 정확 기존 등급 종료일 미확인.
+Economy,2022-12-01,50.0,per_card,999,,Declared Value,not_stated_in_snapshot,,A010,F0074,2023년 표에서는 미표시. 정확 종료일은 미확인.
+Express,2026-09-09,199,per_card,2500,,Max Insured Value,not_stated,,S009,F0535,9/9 $199 시행.
+Premier,2026-09-09,599,per_card,10000,,Max Insured Value,not_stated,,S009,F0536,9/9 Walk-Through에서 개명.
+Premium 1,2026-07-15,999.0,per_card,25000,,Max Insured Value,not_stated_in_snapshot,,A049,F0527,7/15 가격표 게시 확인. 이후 모든 날짜의 지속 운영은 미확인.
+Premium 10,2026-07-15,9999.0,starting_at,,250001,Max Insured Value,not_stated_in_snapshot,,A049,F0528,7/15 가격표 게시 확인. 이후 모든 날짜의 지속 운영은 미확인.
+Premium 2,2026-07-15,1999.0,per_card,50000,,Max Insured Value,not_stated_in_snapshot,,A049,F0529,7/15 가격표 게시 확인. 이후 모든 날짜의 지속 운영은 미확인.
+Premium 3,2026-07-15,2999.0,per_card,100000,,Max Insured Value,not_stated_in_snapshot,,A049,F0530,7/15 가격표 게시 확인. 이후 모든 날짜의 지속 운영은 미확인.
+Premium 5,2026-07-15,4999.0,per_card,250000,,Max Insured Value,not_stated_in_snapshot,,A049,F0531,7/15 가격표 게시 확인. 이후 모든 날짜의 지속 운영은 미확인.
+Priority,2026-09-09,79.99,per_card,1500,,Max Insured Value,not_stated,,S009,F0537,9/9 Regular에서 개명. 10/28 TAT 개선.
+Regular,2026-07-15,79.99,per_card,1500,,Max Insured Value,not_stated_in_snapshot,,A049,F0532,9/9 Priority로 개명; 아래 금액은 마지막 Regular 근거.
+Standard,2026-09-14,59.99,per_card,1000,,Max Insured Value,not_stated,,S009,F0538,9/14 신설. 10/28 TAT 개선; 10/31 당일 별도 표 관측 없음.
+Super Express,2026-07-15,349.0,per_card,5000,,Max Insured Value,not_stated_in_snapshot,,A049,F0533,5/14 $349 시행.
+TCG Bulk,2026-01-16,18.99,per_card,300,,Max Insured Value,Collectors Club,20,A043,F0443,2/10 Value Bulk로 통합; 별도 신규 접수 등급 종료.
+Value,2026-10-29,39.99,per_card,500,,Max Insured Value,not_stated,,S005,F0561,10/29 $39.99 재개. 6/2~재개 전에는 신규 접수 중단.
+Value Bulk,2026-05-03,24.99,per_card,500,,Max Insured Value,Collectors Club,20,A047,F0503,6/2 신규 접수 중단. 5/18 최소 50장 변경. 표시 수량은 금액 근거 당시 조건.
+Value Max,2026-05-03,64.99,per_card,1000,,Max Insured Value,not_stated_in_snapshot,,A047,F0504,6/2 신규 접수 중단; 10/31까지 재개 확인 없음.
+Value Plus,2026-05-03,49.99,per_card,500,,Max Insured Value,not_stated_in_snapshot,,A047,F0505,6/2 신규 접수 중단; 10/31까지 재개 확인 없음.
+Walk-Through,2026-07-15,599.0,per_card,10000,,Max Insured Value,not_stated_in_snapshot,,A049,F0534,9/9 Premier로 개명; 아래 금액은 마지막 Walk-Through 근거.

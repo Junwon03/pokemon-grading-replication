@@ -1,0 +1,117 @@
+benchmark,service_offer_id,service,grade,largest_followup_cell_n,external_followup_available
+Sensitivity,STD_Express,Express,9,697.0,True
+Sensitivity,STD_Regular,Regular,9,538.0,True
+Sensitivity,STD_Super_Express,Super Express,9,601.0,True
+Sensitivity,STD_Premium_1,Premium 1,9,825.0,True
+Sensitivity,STD_Premium_2,Premium 2,9,836.0,True
+Sensitivity,STD_Premium_3,Premium 3,9,855.0,True
+Sensitivity,STD_Premium_5,Premium 5,9,863.0,True
+Sensitivity,STD_Walk-Through,Walk-Through,9,663.0,True
+Sensitivity,STD_Economy,Economy,9,,False
+Sensitivity,STD_Value,Value,9,121.0,True
+Sensitivity,PROMO_7a8544367189,July National Special,9,,False
+Strict,STD_Bulk,Bulk,9,,False
+Sensitivity,STD_Bulk,Bulk,9,,False
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,9,349.0,True
+Sensitivity,PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,9,,False
+Sensitivity,STD_Value_Bulk,Value Bulk,9,107.0,True
+Sensitivity,STD_Value_Plus,Value Plus,9,127.0,True
+Sensitivity,PROMO_cb1626bad467,TCG & Non-Sports Special,9,,False
+Sensitivity,PROMO_7e8a7f06febe,TCG & Non-Sports Special,9,,False
+Sensitivity,STD_TCG_Bulk,TCG Bulk,9,,False
+Sensitivity,PROMO_137c1cc5dbe8,Super Express,9,,False
+Sensitivity,PROMO_719cfe3ddcb1,Express,9,,False
+Sensitivity,PROMO_0d9ed8307b88,Value Plus,9,,False
+Sensitivity,PROMO_4354533e2d46,Regular,9,,False
+Sensitivity,PROMO_63b89fde689e,TCG Bulk,9,,False
+Sensitivity,PROMO_797d2f63fa39,Regular,9,,False
+Sensitivity,PROMO_845c033840b0,TCG Special,9,,False
+Sensitivity,PROMO_3fc5969a1e73,Value Plus,9,,False
+Sensitivity,PROMO_8a58d2d69b95,Express,9,,False
+Sensitivity,PROMO_a15a6c0bc8ae,Super Express,9,,False
+Sensitivity,PROMO_1f702e05ddf6,Regular,9,,False
+Sensitivity,PROMO_4664b26fe6b5,Value Bulk,9,,False
+Sensitivity,PROMO_8fa87f072eda,10X Grading Special,9,,False
+Sensitivity,PROMO_1c23a1d42ec2,Value Bulk,9,,False
+Sensitivity,PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,9,,False
+Sensitivity,PROMO_a152d20be7a2,Value XL Grading Special,9,,False
+Sensitivity,PROMO_1d7d2c05e08f,Pokémon Grading Special,9,,False
+Sensitivity,PROMO_3f0d69b022ae,Value Bulk,9,,False
+Sensitivity,PROMO_7705c6e4ce3c,Value Bulk,9,,False
+Sensitivity,PROMO_ba3d153f4c97,Value Bulk,9,,False
+Sensitivity,PROMO_c2b80d501df3,Value Plus,9,,False
+Strict,STD_Express,Express,9,572.0,True
+Strict,STD_Regular,Regular,9,,False
+Strict,STD_Super_Express,Super Express,9,,False
+Strict,STD_TCG_Bulk,TCG Bulk,9,,False
+Strict,STD_Value,Value,9,121.0,True
+Strict,STD_Value_Bulk,Value Bulk,9,,False
+Strict,STD_Value_Plus,Value Plus,9,127.0,True
+Sensitivity,STD_Value_Max,Value Max,9,130.0,True
+Sensitivity,PROMO_0126d3ac6672,Regular,9,,False
+Sensitivity,PROMO_39cf240a44c2,Value Max,9,,False
+Sensitivity,PROMO_6fceeeb3dbbb,Express,9,,False
+Sensitivity,PROMO_b02ce6fd6422,Super Express,9,,False
+Sensitivity,PROMO_45a8222b22c7,Grade & Sell Special,9,,False
+Strict,STD_Value_Max,Value Max,9,130.0,True
+Sensitivity,STD_Premier,Premier,9,137.0,True
+Sensitivity,STD_Priority,Priority,9,115.0,True
+Sensitivity,STD_Standard,Standard,9,111.0,True
+Sensitivity,STD_Express,Express,10,413.0,True
+Sensitivity,STD_Regular,Regular,10,366.0,True
+Sensitivity,STD_Super_Express,Super Express,10,447.0,True
+Sensitivity,STD_Premium_1,Premium 1,10,682.0,True
+Sensitivity,STD_Premium_2,Premium 2,10,715.0,True
+Sensitivity,STD_Premium_3,Premium 3,10,732.0,True
+Sensitivity,STD_Premium_5,Premium 5,10,782.0,True
+Sensitivity,STD_Walk-Through,Walk-Through,10,515.0,True
+Sensitivity,STD_Economy,Economy,10,,False
+Sensitivity,STD_Value,Value,10,114.0,True
+Sensitivity,STD_Value_Bulk,Value Bulk,10,117.0,True
+Sensitivity,STD_Value_Plus,Value Plus,10,94.0,True
+Sensitivity,PROMO_1817be5a8f63,TCG Bulk Special,10,412.0,True
+Sensitivity,STD_TCG_Bulk,TCG Bulk,10,,False
+Sensitivity,PROMO_137c1cc5dbe8,Super Express,10,,False
+Sensitivity,PROMO_719cfe3ddcb1,Express,10,,False
+Sensitivity,PROMO_0d9ed8307b88,Value Plus,10,,False
+Sensitivity,PROMO_4354533e2d46,Regular,10,,False
+Sensitivity,PROMO_63b89fde689e,TCG Bulk,10,,False
+Sensitivity,PROMO_797d2f63fa39,Regular,10,,False
+Sensitivity,PROMO_845c033840b0,TCG Special,10,,False
+Sensitivity,PROMO_3fc5969a1e73,Value Plus,10,,False
+Sensitivity,PROMO_8a58d2d69b95,Express,10,,False
+Sensitivity,PROMO_a15a6c0bc8ae,Super Express,10,,False
+Sensitivity,PROMO_1f702e05ddf6,Regular,10,,False
+Sensitivity,PROMO_4664b26fe6b5,Value Bulk,10,,False
+Sensitivity,PROMO_a152d20be7a2,Value XL Grading Special,10,,False
+Strict,STD_Express,Express,10,333.0,True
+Strict,STD_Regular,Regular,10,,False
+Strict,STD_Super_Express,Super Express,10,,False
+Sensitivity,STD_Value_Max,Value Max,10,97.0,True
+Sensitivity,PROMO_0126d3ac6672,Regular,10,,False
+Sensitivity,PROMO_39cf240a44c2,Value Max,10,,False
+Sensitivity,PROMO_6fceeeb3dbbb,Express,10,,False
+Sensitivity,PROMO_b02ce6fd6422,Super Express,10,,False
+Sensitivity,PROMO_45a8222b22c7,Grade & Sell Special,10,,False
+Sensitivity,PROMO_1c23a1d42ec2,Value Bulk,10,,False
+Sensitivity,PROMO_3f0d69b022ae,Value Bulk,10,,False
+Sensitivity,PROMO_7705c6e4ce3c,Value Bulk,10,,False
+Sensitivity,PROMO_ba3d153f4c97,Value Bulk,10,,False
+Sensitivity,PROMO_c2b80d501df3,Value Plus,10,,False
+Strict,STD_Value,Value,10,114.0,True
+Strict,STD_Value_Bulk,Value Bulk,10,,False
+Strict,STD_Value_Plus,Value Plus,10,94.0,True
+Sensitivity,STD_Premier,Premier,10,108.0,True
+Sensitivity,PROMO_7a8544367189,July National Special,10,,False
+Strict,STD_Bulk,Bulk,10,,False
+Sensitivity,STD_Bulk,Bulk,10,,False
+Sensitivity,PROMO_8edd61e85ec5,Holiday Special - TCG & Non-Sports,10,,False
+Sensitivity,PROMO_cb1626bad467,TCG & Non-Sports Special,10,,False
+Sensitivity,PROMO_7e8a7f06febe,TCG & Non-Sports Special,10,,False
+Sensitivity,PROMO_8fa87f072eda,10X Grading Special,10,,False
+Sensitivity,PROMO_8f5d1b4f3d89,TCG & Non-Sports Grading Special,10,,False
+Sensitivity,PROMO_1d7d2c05e08f,Pokémon Grading Special,10,,False
+Strict,STD_TCG_Bulk,TCG Bulk,10,,False
+Strict,STD_Value_Max,Value Max,10,97.0,True
+Sensitivity,STD_Priority,Priority,10,65.0,True
+Sensitivity,STD_Standard,Standard,10,73.0,True

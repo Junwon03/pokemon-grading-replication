@@ -1,0 +1,193 @@
+service,observed_date,secondary_fee_usd,secondary_paused,primary_source_ids,primary_fee_usd,check_status,secondary_source_id
+Express,2024-10-02,129.0,False,A030,129.0,matched,S003
+Regular,2024-10-02,74.99,False,A030,74.99,matched,S003
+Super Express,2024-10-02,249.0,False,A030,249.0,matched,S003
+TCG Bulk,2024-10-02,14.99,False,A030,14.99,matched,S003
+Value,2024-10-02,24.99,False,A030,24.99,matched,S003
+Value Bulk,2024-10-02,18.99,False,A030,18.99,matched,S003
+Value Plus,2024-10-02,39.99,False,A030,39.99,matched,S003
+Walk-Through,2024-10-02,499.0,False,A030,499.0,matched,S003
+Express,2024-11-08,129.0,False,A031,129.0,matched,S003
+Regular,2024-11-08,74.99,False,A031,74.99,matched,S003
+Super Express,2024-11-08,249.0,False,A031,249.0,matched,S003
+TCG Bulk,2024-11-08,14.99,False,A031,14.99,matched,S003
+Value,2024-11-08,24.99,False,A031,24.99,matched,S003
+Value Bulk,2024-11-08,18.99,False,A031,18.99,matched,S003
+Value Plus,2024-11-08,39.99,False,A031,39.99,matched,S003
+Walk-Through,2024-11-08,499.0,False,A031,499.0,matched,S003
+Express,2024-12-23,129.0,False,A032,129.0,matched,S003
+Regular,2024-12-23,74.99,False,A032,74.99,matched,S003
+Super Express,2024-12-23,249.0,False,A032,249.0,matched,S003
+TCG Bulk,2024-12-23,14.99,False,A032,14.99,matched,S003
+Value,2024-12-23,24.99,False,A032,24.99,matched,S003
+Value Bulk,2024-12-23,18.99,False,A032,18.99,matched,S003
+Value Plus,2024-12-23,39.99,False,A032,39.99,matched,S003
+Walk-Through,2024-12-23,499.0,False,A032,499.0,matched,S003
+Express,2025-01-17,149.0,False,A033,149.0,matched,S003
+Regular,2025-01-17,74.99,False,A033,74.99,matched,S003
+Super Express,2025-01-17,299.0,False,A033,299.0,matched,S003
+TCG Bulk,2025-01-17,16.99,False,A033,16.99,matched,S003
+Value,2025-01-17,24.99,False,A033,24.99,matched,S003
+Value Bulk,2025-01-17,19.99,False,A033,19.99,matched,S003
+Value Plus,2025-01-17,39.99,False,A033,39.99,matched,S003
+Walk-Through,2025-01-17,599.0,False,A033,599.0,matched,S003
+Express,2025-02-23,149.0,False,A034,149.0,matched,S003
+Regular,2025-02-23,74.99,False,A034,74.99,matched,S003
+Super Express,2025-02-23,299.0,False,A034,299.0,matched,S003
+TCG Bulk,2025-02-23,16.99,False,A034,16.99,matched,S003
+Value,2025-02-23,24.99,False,A034,24.99,matched,S003
+Value Bulk,2025-02-23,19.99,False,A034,19.99,matched,S003
+Value Max,2025-02-23,59.99,False,A034,59.99,matched,S003
+Value Plus,2025-02-23,39.99,False,A034,39.99,matched,S003
+Walk-Through,2025-02-23,599.0,False,A034,599.0,matched,S003
+Express,2025-03-16,149.0,False,A035,149.0,matched,S003
+Regular,2025-03-16,74.99,False,A035,74.99,matched,S003
+Super Express,2025-03-16,299.0,False,A035,299.0,matched,S003
+TCG Bulk,2025-03-16,16.99,False,A035,16.99,matched,S003
+Value,2025-03-16,24.99,False,A035,24.99,matched,S003
+Value Bulk,2025-03-16,19.99,False,A035,19.99,matched,S003
+Value Max,2025-03-16,59.99,False,A035,59.99,matched,S003
+Value Plus,2025-03-16,39.99,False,A035,39.99,matched,S003
+Walk-Through,2025-03-16,599.0,False,A035,599.0,matched,S003
+Express,2025-04-03,149.0,False,A036,149.0,matched,S003
+Regular,2025-04-03,74.99,False,A036,74.99,matched,S003
+Super Express,2025-04-03,299.0,False,A036,299.0,matched,S003
+TCG Bulk,2025-04-03,16.99,False,A036,16.99,matched,S003
+Value,2025-04-03,24.99,False,A036,24.99,matched,S003
+Value Bulk,2025-04-03,19.99,False,A036,19.99,matched,S003
+Value Max,2025-04-03,59.99,False,A036,59.99,matched,S003
+Value Plus,2025-04-03,39.99,False,A036,39.99,matched,S003
+Walk-Through,2025-04-03,599.0,False,A036,599.0,matched,S003
+Express,2025-05-08,149.0,False,A037,149.0,matched,S003
+Regular,2025-05-08,74.99,False,A037,74.99,matched,S003
+Super Express,2025-05-08,299.0,False,A037,299.0,matched,S003
+TCG Bulk,2025-05-08,18.99,False,A037,18.99,matched,S003
+Value,2025-05-08,24.99,False,A037,24.99,matched,S003
+Value Bulk,2025-05-08,19.99,False,A037,19.99,matched,S003
+Value Max,2025-05-08,59.99,False,A037,59.99,matched,S003
+Value Plus,2025-05-08,39.99,False,A037,39.99,matched,S003
+Walk-Through,2025-05-08,599.0,False,A037,599.0,matched,S003
+Express,2025-06-02,149.0,False,A038,149.0,matched,S003
+Regular,2025-06-02,74.99,False,A038,74.99,matched,S003
+Super Express,2025-06-02,299.0,False,A038,299.0,matched,S003
+TCG Bulk,2025-06-02,18.99,False,A038,18.99,matched,S003
+Value,2025-06-02,24.99,False,A038,24.99,matched,S003
+Value Bulk,2025-06-02,19.99,False,A038,19.99,matched,S003
+Value Max,2025-06-02,59.99,False,A038,59.99,matched,S003
+Value Plus,2025-06-02,39.99,False,A038,39.99,matched,S003
+Walk-Through,2025-06-02,599.0,False,A038,599.0,matched,S003
+Express,2025-07-05,149.0,False,A039,149.0,matched,S003
+Regular,2025-07-05,74.99,False,A039,74.99,matched,S003
+Super Express,2025-07-05,299.0,False,A039,299.0,matched,S003
+TCG Bulk,2025-07-05,18.99,False,A039,18.99,matched,S003
+Value,2025-07-05,24.99,False,A039,24.99,matched,S003
+Value Bulk,2025-07-05,19.99,False,A039,19.99,matched,S003
+Value Max,2025-07-05,59.99,False,A039,59.99,matched,S003
+Value Plus,2025-07-05,39.99,False,A039,39.99,matched,S003
+Walk-Through,2025-07-05,599.0,False,A039,599.0,matched,S003
+Express,2025-08-07,149.0,False,A040,149.0,matched,S003
+Regular,2025-08-07,74.99,False,A040,74.99,matched,S003
+Super Express,2025-08-07,299.0,False,A040,299.0,matched,S003
+TCG Bulk,2025-08-07,18.99,False,A040,18.99,matched,S003
+Value,2025-08-07,24.99,False,A040,24.99,matched,S003
+Value Bulk,2025-08-07,19.99,False,A040,19.99,matched,S003
+Value Max,2025-08-07,59.99,False,A040,59.99,matched,S003
+Value Plus,2025-08-07,39.99,False,A040,39.99,matched,S003
+Walk-Through,2025-08-07,599.0,False,A040,599.0,matched,S003
+Express,2025-09-15,149.0,False,A041,149.0,matched,S003
+Regular,2025-09-15,74.99,False,A041,74.99,matched,S003
+Super Express,2025-09-15,299.0,False,A041,299.0,matched,S003
+TCG Bulk,2025-09-15,18.99,False,A041,18.99,matched,S003
+Value,2025-09-15,24.99,False,A041,24.99,matched,S003
+Value Bulk,2025-09-15,19.99,False,A041,19.99,matched,S003
+Value Max,2025-09-15,59.99,False,A041,59.99,matched,S003
+Value Plus,2025-09-15,39.99,False,A041,39.99,matched,S003
+Walk-Through,2025-09-15,599.0,False,A041,599.0,matched,S003
+Express,2025-12-18,149.0,False,A042,149.0,matched,S003
+Regular,2025-12-18,74.99,False,A042,74.99,matched,S003
+Super Express,2025-12-18,299.0,False,A042,299.0,matched,S003
+TCG Bulk,2025-12-18,18.99,False,A042,18.99,matched,S003
+Value,2025-12-18,27.99,False,A042,27.99,matched,S003
+Value Bulk,2025-12-18,21.99,False,A042,21.99,matched,S003
+Value Max,2025-12-18,59.99,False,A042,59.99,matched,S003
+Value Plus,2025-12-18,44.99,False,A042,44.99,matched,S003
+Walk-Through,2025-12-18,599.0,False,A042,599.0,matched,S003
+Express,2026-01-16,149.0,False,A043,149.0,matched,S003
+Regular,2026-01-16,74.99,False,A043,74.99,matched,S003
+Super Express,2026-01-16,299.0,False,A043,299.0,matched,S003
+TCG Bulk,2026-01-16,18.99,False,A043,18.99,matched,S003
+Value,2026-01-16,27.99,False,A043,27.99,matched,S003
+Value Bulk,2026-01-16,21.99,False,A043,21.99,matched,S003
+Value Max,2026-01-16,59.99,False,A043,59.99,matched,S003
+Value Plus,2026-01-16,44.99,False,A043,44.99,matched,S003
+Walk-Through,2026-01-16,599.0,False,A043,599.0,matched,S003
+Express,2026-02-15,149.0,False,A044,149.0,matched,S003
+Regular,2026-02-15,79.99,False,A044,79.99,matched,S003
+Super Express,2026-02-15,299.0,False,A044,299.0,matched,S003
+Value,2026-02-15,32.99,False,A044,32.99,matched,S003
+Value Bulk,2026-02-15,24.99,False,A044,24.99,matched,S003
+Value Max,2026-02-15,64.99,False,A044,64.99,matched,S003
+Value Plus,2026-02-15,49.99,False,A044,49.99,matched,S003
+Walk-Through,2026-02-15,599.0,False,A044,599.0,matched,S003
+Express,2026-03-18,149.0,False,A045,149.0,matched,S003
+Regular,2026-03-18,79.99,False,A045,79.99,matched,S003
+Super Express,2026-03-18,299.0,False,A045,299.0,matched,S003
+Value,2026-03-18,32.99,False,A045,32.99,matched,S003
+Value Bulk,2026-03-18,24.99,False,A045,24.99,matched,S003
+Value Max,2026-03-18,64.99,False,A045,64.99,matched,S003
+Value Plus,2026-03-18,49.99,False,A045,49.99,matched,S003
+Walk-Through,2026-03-18,599.0,False,A045,599.0,matched,S003
+Express,2026-04-25,149.0,False,A046,149.0,matched,S003
+Regular,2026-04-25,79.99,False,A046,79.99,matched,S003
+Super Express,2026-04-25,299.0,False,A046,299.0,matched,S003
+Value,2026-04-25,32.99,False,A046,32.99,matched,S003
+Value Bulk,2026-04-25,24.99,False,A046,24.99,matched,S003
+Value Max,2026-04-25,64.99,False,A046,64.99,matched,S003
+Value Plus,2026-04-25,49.99,False,A046,49.99,matched,S003
+Walk-Through,2026-04-25,599.0,False,A046,599.0,matched,S003
+Express,2026-05-03,149.0,False,A047,149.0,matched,S003
+Regular,2026-05-03,79.99,False,A047,79.99,matched,S003
+Super Express,2026-05-03,299.0,False,A047,299.0,matched,S003
+Value,2026-05-03,32.99,False,A047,32.99,matched,S003
+Value Bulk,2026-05-03,24.99,False,A047,24.99,matched,S003
+Value Max,2026-05-03,64.99,False,A047,64.99,matched,S003
+Value Plus,2026-05-03,49.99,False,A047,49.99,matched,S003
+Walk-Through,2026-05-03,599.0,False,A047,599.0,matched,S003
+Value,2026-06-02,32.99,True,,,secondary_only_no_matching_primary_snapshot,S003
+Value Bulk,2026-06-02,24.99,True,,,secondary_only_no_matching_primary_snapshot,S003
+Value Max,2026-06-02,64.99,True,,,secondary_only_no_matching_primary_snapshot,S003
+Value Plus,2026-06-02,49.99,True,,,secondary_only_no_matching_primary_snapshot,S003
+Express,2026-06-11,149.0,False,A048,149.0,matched,S003
+Regular,2026-06-11,79.99,False,A048,79.99,matched,S003
+Super Express,2026-06-11,349.0,False,A048,349.0,matched,S003
+Walk-Through,2026-06-11,599.0,False,A048,599.0,matched,S003
+Express,2026-07-15,149.0,False,A049,149.0,matched,S003
+Regular,2026-07-15,79.99,False,A049,79.99,matched,S003
+Super Express,2026-07-15,349.0,False,A049,349.0,matched,S003
+Walk-Through,2026-07-15,599.0,False,A049,599.0,matched,S003
+Express,2026-09-20,199.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Premier,2026-09-20,599.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Priority,2026-09-20,79.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Standard,2026-09-20,59.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Super Express,2026-09-20,349.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Express,2026-10-08,199.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Premier,2026-10-08,599.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Priority,2026-10-08,79.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Standard,2026-10-08,59.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Super Express,2026-10-08,349.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Express,2026-10-09,199.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Premier,2026-10-09,599.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Priority,2026-10-09,79.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Standard,2026-10-09,59.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Super Express,2026-10-09,349.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Express,2026-10-26,199.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Premier,2026-10-26,599.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Priority,2026-10-26,79.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Standard,2026-10-26,59.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Super Express,2026-10-26,349.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Express,2026-10-30,199.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Premier,2026-10-30,599.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Priority,2026-10-30,79.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Standard,2026-10-30,59.99,False,,,secondary_only_no_matching_primary_snapshot,S003
+Super Express,2026-10-30,349.0,False,,,secondary_only_no_matching_primary_snapshot,S003
+Value,2026-10-30,39.99,False,,,secondary_only_no_matching_primary_snapshot,S003

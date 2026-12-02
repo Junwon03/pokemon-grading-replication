@@ -1,0 +1,7 @@
+group,field,max_abs_error,rows
+external182,coefficient,0.0,66
+external182,cluster_se,0.0,66
+external182,ci95_low,0.0,66
+external182,ci95_high,0.0,66
+external182,p_value,0.0,66
+external182,p_holm,0.0,66

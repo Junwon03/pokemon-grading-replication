@@ -1,0 +1,5 @@
+﻿case,label_ko,card_months,share_of_all,cards
+psa9_covers,PSA 9만으로 충당,309,0.15590312815338042,92
+probability_dependent,PSA 10 확률에 따라 충당,1551,0.7825428859737639,153
+even_psa10_short,PSA 10도 미충당,70,0.035317860746720484,31
+nonincreasing_grade_price,PSA 10 표시가격 ≤ PSA 9,52,0.026236125126135216,26

@@ -1,0 +1,108 @@
+service,fee_usd,max_value_usd,value_floor_usd,value_term,membership,min_cards,first_evidence_date,last_evidence_date,evidence_rows,record_ids
+Bulk,22,199,,Declared Value,Collectors Club,25,2022-09-08,2022-09-22,3,F0039;F0040;F0041
+Bulk,18,199,,Declared Value,Collectors Club,25,2022-10-07,2022-12-01,4,F0058;F0060;F0067;F0073
+Economy,50.0,999,,Declared Value,Collectors Club,,2022-03-07,2022-05-22,2,F0005;F0022
+Economy,50,,,not_stated,Collectors Club,,2022-05-10,2022-05-10,1,F0021
+Economy,50.0,999,,Declared Value,not_stated_in_snapshot,,2022-07-30,2022-12-01,7,F0029;F0034;F0042;F0043;F0061;F0068;F0074
+Express,150.0,2499,,Declared Value,not_stated_in_snapshot,,2022-01-23,2023-08-01,23,F0002;F0006;F0007;F0018;F0023;F0030;F0035;F0044;F0045;F0062;F0069;F0075;F0085;F0092;F0102;F0116;F0123;F0137;F0151;F0161;F0169;F0177;F0190
+Express,129.0,2500,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0223;F0239
+Express,129.0,2500,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0258
+Express,149.0,2500,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0274;F0300;F0316;F0332;F0347;F0361;F0375;F0389;F0404;F0421;F0435;F0455;F0468;F0481;F0494;F0517;F0526
+Express,149,2500,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0275
+Express,199,2500,,Max Insured Value,not_stated,,2026-09-09,2026-09-09,1,F0535
+Express,199.0,,,not_stated,not_stated,,2026-09-20,2026-10-30,5,F0539;F0544;F0549;F0554;F0562
+Premier,599,10000,,Max Insured Value,not_stated,,2026-09-09,2026-09-09,1,F0536
+Premier,599.0,,,not_stated,not_stated,,2026-09-20,2026-10-30,5,F0540;F0545;F0550;F0555;F0563
+Premium 1,1000.0,24999,,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-07-27,6,F0008;F0046;F0104;F0124;F0138;F0178
+Premium 1,799.0,25000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0224;F0240
+Premium 1,799.0,25000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0259
+Premium 1,999.0,25000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0276;F0301;F0317;F0333;F0348;F0362;F0376;F0390;F0405;F0422;F0436;F0456;F0469;F0482;F0495;F0518;F0527
+Premium 1,999,25000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0277
+Premium 10,10000.0,,250000,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-07-27,5,F0009;F0105;F0125;F0139;F0179
+Premium 10,10000.0,,250000,Declared Value,Collectors Club,,2022-09-22,2022-09-22,1,F0047
+Premium 10,7999.0,,250001,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0225;F0241
+Premium 10,7999.0,,250001,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0260
+Premium 10,9999.0,,250001,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0278;F0302;F0318;F0334;F0349;F0363;F0377;F0391;F0406;F0423;F0437;F0457;F0470;F0483;F0496;F0519;F0528
+Premium 10,9999,,250001,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0279
+Premium 2,2000.0,49999,,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-07-27,6,F0010;F0048;F0106;F0126;F0140;F0180
+Premium 2,1499.0,50000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0226;F0242
+Premium 2,1499.0,50000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0261
+Premium 2,1999.0,50000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0280;F0303;F0319;F0335;F0350;F0364;F0378;F0392;F0407;F0424;F0438;F0458;F0471;F0484;F0497;F0520;F0529
+Premium 2,1999,50000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0281
+Premium 3,3000.0,99999,,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-07-27,6,F0011;F0049;F0107;F0127;F0141;F0181
+Premium 3,2499.0,100000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0227;F0243
+Premium 3,2499.0,100000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0262
+Premium 3,2999.0,100000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0282;F0304;F0320;F0336;F0351;F0365;F0379;F0393;F0408;F0425;F0439;F0459;F0472;F0485;F0498;F0521;F0530
+Premium 3,2999,100000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0283
+Premium 5,5000.0,249999,,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-07-27,6,F0012;F0050;F0108;F0128;F0142;F0182
+Premium 5,3999.0,250000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0228;F0244
+Premium 5,3999.0,250000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0263
+Premium 5,4999.0,250000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0284;F0305;F0321;F0337;F0352;F0366;F0380;F0394;F0409;F0426;F0440;F0460;F0473;F0486;F0499;F0522;F0531
+Premium 5,4999,250000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0285
+Priority,79.99,1500,,Max Insured Value,not_stated,,2026-09-09,2026-09-09,1,F0537
+Priority,79.99,,,not_stated,not_stated,,2026-09-20,2026-10-30,5,F0541;F0546;F0551;F0556;F0564
+Regular,100.0,1499,,Declared Value,not_stated_in_snapshot,,2022-01-23,2022-12-01,12,F0003;F0013;F0014;F0019;F0024;F0031;F0036;F0051;F0052;F0063;F0070;F0076
+Regular,75,1499,,Declared Value,not_required,0,2023-01-04,2023-01-04,1,F0081
+Regular,75.0,1499,,Declared Value,not_stated_in_snapshot,,2023-01-21,2023-08-01,11,F0086;F0093;F0109;F0117;F0129;F0143;F0152;F0162;F0170;F0183;F0191
+Regular,74.99,1500,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0229;F0245
+Regular,74.99,1500,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2026-01-16,12,F0264;F0286;F0306;F0322;F0338;F0353;F0367;F0381;F0395;F0410;F0427;F0441
+Regular,74.99,1500,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0287
+Regular,79.99,,,not_stated,not_stated,,2026-02-10,2026-02-10,1,F0449
+Regular,79.99,1500,,Max Insured Value,not_stated_in_snapshot,,2026-02-15,2026-07-15,6,F0461;F0474;F0487;F0500;F0523;F0532
+Standard,59.99,1000,,Max Insured Value,not_stated,,2026-09-14,2026-09-14,1,F0538
+Standard,59.99,,,not_stated,not_stated,,2026-09-20,2026-10-30,5,F0542;F0547;F0552;F0557;F0565
+Super Express,300.0,4999,,Declared Value,not_stated_in_snapshot,,2022-01-23,2023-08-01,23,F0004;F0015;F0016;F0020;F0025;F0032;F0037;F0053;F0054;F0064;F0071;F0077;F0087;F0094;F0110;F0118;F0130;F0144;F0154;F0163;F0171;F0184;F0192
+Super Express,249.0,5000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0230;F0246
+Super Express,249.0,5000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0265
+Super Express,299.0,5000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-05-03,15,F0288;F0307;F0323;F0339;F0354;F0368;F0382;F0396;F0411;F0428;F0442;F0462;F0475;F0488;F0501
+Super Express,299,5000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0289
+Super Express,349,,,not_stated,not_stated,,2026-05-14,2026-10-30,6,F0507;F0543;F0548;F0553;F0558;F0566
+Super Express,349.0,5000,,Max Insured Value,not_stated_in_snapshot,,2026-06-11,2026-07-15,2,F0524;F0533
+TCG Bulk,15.0,199,,Declared Value,Collectors Club,20,2023-05-07,2023-08-01,6,F0145;F0156;F0164;F0172;F0185;F0193
+TCG Bulk,14.99,200,,Declared Value,Collectors Club,20,2024-10-02,2024-11-08,2,F0231;F0247
+TCG Bulk,14.99,200,,Max Insured Value,Collectors Club,20,2024-12-23,2024-12-23,1,F0266
+TCG Bulk,16.99,200,,Max Insured Value,Collectors Club,20,2025-01-17,2025-04-03,4,F0290;F0308;F0324;F0340
+TCG Bulk,16.99,200,,Max Insured Value,Collectors Club,,2025-01-17,2025-01-17,1,F0291
+TCG Bulk,18.99,,,not_stated,not_stated,,2025-04-08,2025-04-08,1,F0346
+TCG Bulk,18.99,200,,Max Insured Value,Collectors Club,20,2025-05-08,2025-09-15,5,F0355;F0369;F0383;F0397;F0412
+TCG Bulk,18.99,300,,Max Insured Value,Collectors Club,20,2025-12-18,2026-01-16,2,F0429;F0443
+Value,30,499,,Declared Value,Collectors Club,20,2022-06-09,2022-06-09,1,F0026
+Value,30.0,499,,Declared Value,Collectors Club,,2022-07-30,2022-12-01,7,F0033;F0038;F0055;F0056;F0065;F0072;F0078
+Value,25,499,,Declared Value,not_required,0,2023-01-04,2023-01-04,1,F0082
+Value,25.0,499,,Declared Value,not_stated_in_snapshot,,2023-01-21,2023-08-01,11,F0088;F0095;F0112;F0119;F0131;F0146;F0157;F0165;F0173;F0186;F0194
+Value,24.99,500,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0232;F0248
+Value,24.99,500,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2025-09-15,10,F0267;F0292;F0309;F0325;F0341;F0356;F0370;F0384;F0398;F0413
+Value,24.99,500,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0293
+Value,27.99,,,not_stated,not_stated,,2025-09-25,2025-09-25,1,F0418
+Value,27.99,500,,Max Insured Value,not_stated_in_snapshot,,2025-12-18,2026-01-16,2,F0430;F0444
+Value,32.99,,,not_stated,not_stated,,2026-02-10,2026-06-02,2,F0451;F0510
+Value,32.99,500,,Max Insured Value,not_stated_in_snapshot,,2026-02-15,2026-05-03,4,F0463;F0476;F0489;F0502
+Value,39.99,500,,Max Insured Value,not_stated,,2026-10-29,2026-10-29,1,F0561
+Value,39.99,,,not_stated,not_stated,,2026-10-30,2026-10-30,1,F0567
+Value Bulk,19,499,,Declared Value,Collectors Club,20,2023-01-04,2023-08-01,12,F0083;F0089;F0096;F0113;F0120;F0132;F0147;F0158;F0166;F0174;F0187;F0195
+Value Bulk,18.99,500,,Declared Value,Collectors Club,20,2024-10-02,2024-11-08,2,F0233;F0249
+Value Bulk,18.99,500,,Max Insured Value,Collectors Club,20,2024-12-23,2024-12-23,1,F0268
+Value Bulk,19.99,500,,Max Insured Value,Collectors Club,20,2025-01-17,2025-09-15,9,F0294;F0310;F0326;F0342;F0357;F0371;F0385;F0399;F0414
+Value Bulk,19.99,500,,Max Insured Value,Collectors Club,,2025-01-17,2025-01-17,1,F0295
+Value Bulk,21.99,,,not_stated,not_stated,,2025-09-25,2025-09-25,1,F0419
+Value Bulk,21.99,500,,Max Insured Value,Collectors Club,20,2025-12-18,2026-01-16,2,F0431;F0445
+Value Bulk,24.99,,,not_stated,Collectors Club,,2026-02-10,2026-02-10,1,F0452
+Value Bulk,24.99,500,,Max Insured Value,Collectors Club,20,2026-02-15,2026-05-03,4,F0464;F0477;F0490;F0503
+Value Bulk,24.99,,,not_stated,not_stated,,2026-06-02,2026-06-02,1,F0512
+Value Max,59.99,1000,,Max Insured Value,not_stated_in_snapshot,,2025-02-23,2026-01-16,10,F0311;F0327;F0343;F0358;F0372;F0386;F0400;F0415;F0432;F0446
+Value Max,64.99,,,not_stated,not_stated,,2026-02-10,2026-06-02,2,F0453;F0514
+Value Max,64.99,1000,,Max Insured Value,not_stated_in_snapshot,,2026-02-15,2026-05-03,4,F0465;F0478;F0491;F0504
+Value Plus,40,499,,Declared Value,not_required,0,2023-01-04,2023-01-04,1,F0084
+Value Plus,40.0,499,,Declared Value,not_stated_in_snapshot,,2023-01-21,2023-08-01,11,F0090;F0097;F0114;F0121;F0133;F0148;F0159;F0167;F0175;F0188;F0196
+Value Plus,39.99,500,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0234;F0250
+Value Plus,39.99,500,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2025-09-15,10,F0269;F0296;F0312;F0328;F0344;F0359;F0373;F0387;F0401;F0416
+Value Plus,39.99,500,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0297
+Value Plus,44.99,,,not_stated,not_stated,,2025-09-25,2025-09-25,1,F0420
+Value Plus,44.99,500,,Max Insured Value,not_stated_in_snapshot,,2025-12-18,2026-01-16,2,F0433;F0447
+Value Plus,49.99,,,not_stated,not_stated,,2026-02-10,2026-06-02,2,F0454;F0516
+Value Plus,49.99,500,,Max Insured Value,not_stated_in_snapshot,,2026-02-15,2026-05-03,4,F0466;F0479;F0492;F0505
+Walk-Through,600.0,9999,,Declared Value,not_stated_in_snapshot,,2022-03-07,2023-08-01,13,F0017;F0057;F0091;F0098;F0115;F0122;F0134;F0149;F0160;F0168;F0176;F0189;F0197
+Walk-Through,499.0,10000,,Declared Value,not_stated_in_snapshot,,2024-10-02,2024-11-08,2,F0235;F0251
+Walk-Through,499.0,10000,,Max Insured Value,not_stated_in_snapshot,,2024-12-23,2024-12-23,1,F0270
+Walk-Through,599.0,10000,,Max Insured Value,not_stated_in_snapshot,,2025-01-17,2026-07-15,17,F0298;F0313;F0329;F0345;F0360;F0374;F0388;F0402;F0417;F0434;F0448;F0467;F0480;F0493;F0506;F0525;F0534
+Walk-Through,599,10000,,Max Insured Value,not_stated,,2025-01-17,2025-01-17,1,F0299

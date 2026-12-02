@@ -1,0 +1,2913 @@
+Sample_ID,eligible_days,declines,band_entries,service,grade
+EN-001,577,26,2,Express,9
+EN-002,577,15,0,Express,9
+EN-003,577,33,1,Express,9
+EN-004,554,32,0,Express,9
+EN-005,577,25,0,Express,9
+EN-006,577,27,0,Express,9
+EN-007,577,24,2,Express,9
+EN-008,577,0,0,Express,9
+EN-009,577,1,0,Express,9
+EN-013,577,66,3,Express,9
+EN-014,419,20,0,Express,9
+EN-015,577,40,0,Express,9
+EN-016,577,135,0,Express,9
+EN-017,559,90,0,Express,9
+EN-018,521,74,0,Express,9
+EN-019,577,75,5,Express,9
+EN-020,577,42,0,Express,9
+EN-021,577,79,0,Express,9
+EN-022,577,23,0,Express,9
+EN-023,577,16,0,Express,9
+EN-024,577,52,0,Express,9
+EN-025,577,93,0,Express,9
+EN-026,577,20,0,Express,9
+EN-027,577,20,0,Express,9
+EN-028,577,20,0,Express,9
+EN-029,577,12,0,Express,9
+EN-030,577,11,0,Express,9
+EN-031,577,9,0,Express,9
+EN-032,577,4,0,Express,9
+EN-033,577,98,0,Express,9
+EN-034,577,51,0,Express,9
+EN-035,577,28,0,Express,9
+EN-036,577,93,0,Express,9
+EN-037,577,34,0,Express,9
+EN-038,577,34,0,Express,9
+EN-039,577,56,0,Express,9
+EN-040,577,109,0,Express,9
+EN-041,577,180,0,Express,9
+EN-042,577,117,0,Express,9
+EN-043,577,75,0,Express,9
+EN-044,577,19,0,Express,9
+EN-045,577,33,0,Express,9
+EN-046,577,32,0,Express,9
+EN-047,577,154,0,Express,9
+EN-048,577,234,0,Express,9
+EN-049,577,176,0,Express,9
+EN-050,577,170,0,Express,9
+EN-051,577,243,0,Express,9
+EN-052,577,262,0,Express,9
+EN-053,577,170,0,Express,9
+EN-054,577,273,0,Express,9
+EN-055,577,235,0,Express,9
+EN-056,577,251,0,Express,9
+EN-057,577,50,0,Express,9
+EN-058,577,50,0,Express,9
+EN-059,577,230,0,Express,9
+EN-060,577,62,0,Express,9
+EN-061,577,157,0,Express,9
+EN-062,577,68,0,Express,9
+EN-063,577,144,0,Express,9
+EN-064,577,158,0,Express,9
+EN-065,577,177,0,Express,9
+EN-066,577,40,0,Express,9
+EN-067,577,153,0,Express,9
+EN-068,577,167,0,Express,9
+EN-069,577,35,0,Express,9
+EN-070,577,153,0,Express,9
+EN-071,577,216,0,Express,9
+EN-072,577,92,0,Express,9
+EN-073,577,136,0,Express,9
+EN-074,577,62,0,Express,9
+EN-075,577,211,0,Express,9
+EN-076,577,210,0,Express,9
+EN-077,577,229,0,Express,9
+EN-078,577,207,0,Express,9
+EN-079,577,229,0,Express,9
+EN-080,577,255,0,Express,9
+EN-081,577,183,0,Express,9
+EN-082,577,245,1,Express,9
+EN-083,577,285,0,Express,9
+EN-084,577,252,0,Express,9
+EN-085,577,154,7,Express,9
+EN-086,577,269,1,Express,9
+EN-087,577,195,7,Express,9
+EN-088,577,239,0,Express,9
+EN-089,577,207,0,Express,9
+EN-090,577,45,0,Express,9
+EN-091,577,89,1,Express,9
+EN-092,577,202,2,Express,9
+EN-093,577,202,0,Express,9
+EN-094,577,250,0,Express,9
+EN-095,577,107,0,Express,9
+EN-096,577,90,1,Express,9
+EN-097,577,74,0,Express,9
+EN-098,577,269,0,Express,9
+EN-099,577,160,2,Express,9
+EN-100,577,283,0,Express,9
+JP-001,577,4,0,Express,9
+JP-002,577,6,0,Express,9
+JP-003,577,12,0,Express,9
+JP-004,577,7,1,Express,9
+JP-005,577,10,1,Express,9
+JP-006,577,3,0,Express,9
+JP-007,577,5,0,Express,9
+JP-008,577,0,0,Express,9
+JP-009,577,0,0,Express,9
+JP-010,382,69,0,Express,9
+JP-011,577,100,6,Express,9
+JP-012,577,89,2,Express,9
+JP-013,577,99,0,Express,9
+JP-014,577,81,0,Express,9
+JP-015,577,77,1,Express,9
+JP-016,577,15,0,Express,9
+JP-017,577,112,0,Express,9
+JP-018,577,104,4,Express,9
+JP-019,577,52,1,Express,9
+JP-020,577,3,0,Express,9
+JP-021,577,6,0,Express,9
+JP-022,360,0,0,Express,9
+JP-023,562,0,0,Express,9
+JP-024,577,5,0,Express,9
+JP-025,577,11,0,Express,9
+JP-026,577,0,0,Express,9
+JP-027,577,2,0,Express,9
+JP-028,577,0,0,Express,9
+JP-029,577,2,0,Express,9
+JP-030,577,0,0,Express,9
+JP-031,577,0,0,Express,9
+JP-032,577,12,0,Express,9
+JP-033,577,9,0,Express,9
+JP-034,577,2,0,Express,9
+JP-035,577,2,0,Express,9
+JP-036,577,20,0,Express,9
+JP-037,577,6,0,Express,9
+JP-038,577,0,0,Express,9
+JP-039,577,3,0,Express,9
+JP-040,577,13,0,Express,9
+JP-041,577,56,0,Express,9
+JP-042,577,15,0,Express,9
+JP-043,577,13,0,Express,9
+JP-044,577,5,0,Express,9
+JP-045,577,11,0,Express,9
+JP-046,577,7,0,Express,9
+JP-047,577,48,0,Express,9
+JP-048,577,67,0,Express,9
+JP-049,577,16,0,Express,9
+JP-050,577,14,0,Express,9
+JP-051,577,128,0,Express,9
+JP-052,577,64,0,Express,9
+JP-053,577,10,0,Express,9
+JP-054,577,101,0,Express,9
+JP-055,577,98,0,Express,9
+JP-056,577,112,0,Express,9
+JP-057,577,3,0,Express,9
+JP-058,577,6,0,Express,9
+JP-059,577,99,0,Express,9
+JP-060,577,6,0,Express,9
+JP-061,577,24,0,Express,9
+JP-062,577,15,0,Express,9
+JP-063,577,18,0,Express,9
+JP-064,577,25,0,Express,9
+JP-065,577,12,0,Express,9
+JP-066,577,1,0,Express,9
+JP-067,577,17,0,Express,9
+JP-068,577,17,0,Express,9
+JP-069,577,2,0,Express,9
+JP-070,577,5,0,Express,9
+JP-071,577,4,0,Express,9
+JP-072,577,5,0,Express,9
+JP-073,577,1,0,Express,9
+JP-074,577,2,0,Express,9
+JP-075,577,48,0,Express,9
+JP-076,577,45,0,Express,9
+JP-077,577,45,0,Express,9
+JP-078,577,66,0,Express,9
+JP-079,577,61,0,Express,9
+JP-080,577,108,0,Express,9
+JP-081,577,44,0,Express,9
+JP-082,577,134,0,Express,9
+JP-083,577,79,0,Express,9
+JP-084,577,31,0,Express,9
+JP-085,456,6,0,Express,9
+JP-086,577,166,0,Express,9
+JP-087,521,48,0,Express,9
+JP-088,577,98,0,Express,9
+JP-089,577,104,0,Express,9
+JP-090,577,107,0,Express,9
+JP-091,577,4,0,Express,9
+JP-092,577,77,0,Express,9
+JP-093,92,4,0,Express,9
+JP-094,336,12,1,Express,9
+JP-095,577,109,0,Express,9
+JP-096,577,5,1,Express,9
+JP-097,577,55,3,Express,9
+JP-098,577,22,1,Express,9
+JP-099,577,75,0,Express,9
+JP-100,577,98,0,Express,9
+EN-001,496,2,0,Express,10
+EN-002,513,1,0,Express,10
+EN-003,426,4,0,Express,10
+EN-004,71,0,0,Express,10
+EN-005,449,3,0,Express,10
+EN-006,386,2,0,Express,10
+EN-007,407,1,0,Express,10
+EN-008,577,0,0,Express,10
+EN-009,577,0,0,Express,10
+EN-013,234,8,0,Express,10
+EN-014,5,0,0,Express,10
+EN-016,577,101,2,Express,10
+EN-020,577,39,0,Express,10
+EN-021,577,68,0,Express,10
+EN-022,577,35,2,Express,10
+EN-023,577,10,0,Express,10
+EN-024,577,65,0,Express,10
+EN-025,577,91,0,Express,10
+EN-026,577,20,0,Express,10
+EN-027,577,24,1,Express,10
+EN-028,577,22,1,Express,10
+EN-029,577,25,1,Express,10
+EN-030,577,7,0,Express,10
+EN-031,577,12,0,Express,10
+EN-032,577,9,0,Express,10
+EN-033,577,163,0,Express,10
+EN-034,577,100,0,Express,10
+EN-035,577,9,0,Express,10
+EN-036,577,85,0,Express,10
+EN-037,577,18,0,Express,10
+EN-038,577,26,1,Express,10
+EN-039,577,50,0,Express,10
+EN-040,577,108,4,Express,10
+EN-041,577,208,1,Express,10
+EN-042,577,149,0,Express,10
+EN-043,577,64,0,Express,10
+EN-044,577,8,0,Express,10
+EN-045,577,26,0,Express,10
+EN-046,577,1,0,Express,10
+EN-047,577,95,0,Express,10
+EN-048,577,160,0,Express,10
+EN-049,577,76,0,Express,10
+EN-050,577,82,6,Express,10
+EN-051,399,140,0,Express,10
+EN-052,577,219,3,Express,10
+EN-053,577,103,0,Express,10
+EN-054,577,228,8,Express,10
+EN-055,577,214,3,Express,10
+EN-056,577,272,3,Express,10
+EN-057,577,36,0,Express,10
+EN-058,577,36,0,Express,10
+EN-059,577,234,8,Express,10
+EN-060,577,51,1,Express,10
+EN-061,577,117,0,Express,10
+EN-062,577,44,1,Express,10
+EN-063,577,116,0,Express,10
+EN-064,577,122,7,Express,10
+EN-065,577,123,5,Express,10
+EN-066,577,22,0,Express,10
+EN-067,577,108,4,Express,10
+EN-068,577,130,6,Express,10
+EN-069,577,26,0,Express,10
+EN-070,577,158,0,Express,10
+EN-071,577,216,0,Express,10
+EN-072,577,104,0,Express,10
+EN-073,577,153,0,Express,10
+EN-074,577,50,0,Express,10
+EN-075,577,247,0,Express,10
+EN-076,577,257,0,Express,10
+EN-077,577,284,0,Express,10
+EN-078,577,262,0,Express,10
+EN-079,577,258,0,Express,10
+EN-080,577,282,1,Express,10
+EN-081,577,272,1,Express,10
+EN-082,453,207,0,Express,10
+EN-083,577,276,0,Express,10
+EN-084,577,268,0,Express,10
+EN-085,105,50,0,Express,10
+EN-086,408,184,0,Express,10
+EN-087,387,43,0,Express,10
+EN-088,577,168,1,Express,10
+EN-089,577,157,2,Express,10
+EN-090,577,28,1,Express,10
+EN-091,127,1,0,Express,10
+EN-092,554,224,0,Express,10
+EN-093,555,189,0,Express,10
+EN-094,577,258,11,Express,10
+EN-095,577,118,6,Express,10
+EN-096,409,16,0,Express,10
+EN-097,577,85,5,Express,10
+EN-098,577,265,5,Express,10
+EN-099,276,47,0,Express,10
+EN-100,577,253,0,Express,10
+JP-001,577,12,0,Express,10
+JP-002,577,13,0,Express,10
+JP-003,577,8,2,Express,10
+JP-004,439,20,3,Express,10
+JP-005,577,13,2,Express,10
+JP-006,577,3,1,Express,10
+JP-007,577,5,0,Express,10
+JP-008,577,1,0,Express,10
+JP-009,577,1,0,Express,10
+JP-010,25,3,0,Express,10
+JP-011,315,17,0,Express,10
+JP-012,385,14,0,Express,10
+JP-013,397,72,8,Express,10
+JP-014,394,17,0,Express,10
+JP-015,408,15,0,Express,10
+JP-016,577,5,0,Express,10
+JP-017,367,15,0,Express,10
+JP-018,326,18,0,Express,10
+JP-019,577,33,2,Express,10
+JP-020,577,9,0,Express,10
+JP-021,577,37,0,Express,10
+JP-022,360,7,0,Express,10
+JP-023,562,2,0,Express,10
+JP-024,577,10,1,Express,10
+JP-025,577,37,0,Express,10
+JP-026,577,7,0,Express,10
+JP-027,577,14,0,Express,10
+JP-028,577,2,0,Express,10
+JP-029,577,18,0,Express,10
+JP-030,577,1,0,Express,10
+JP-031,577,1,0,Express,10
+JP-032,577,13,0,Express,10
+JP-033,577,56,0,Express,10
+JP-034,577,28,0,Express,10
+JP-035,577,20,0,Express,10
+JP-036,577,56,0,Express,10
+JP-037,577,25,0,Express,10
+JP-038,577,12,0,Express,10
+JP-039,577,15,0,Express,10
+JP-040,577,79,0,Express,10
+JP-041,577,157,0,Express,10
+JP-042,577,118,0,Express,10
+JP-043,577,49,0,Express,10
+JP-044,577,18,0,Express,10
+JP-045,577,49,0,Express,10
+JP-046,577,24,0,Express,10
+JP-047,577,181,0,Express,10
+JP-048,577,252,0,Express,10
+JP-049,577,122,0,Express,10
+JP-050,577,103,0,Express,10
+JP-051,577,255,0,Express,10
+JP-052,577,205,0,Express,10
+JP-053,577,60,0,Express,10
+JP-054,577,216,0,Express,10
+JP-055,577,201,0,Express,10
+JP-056,577,232,0,Express,10
+JP-057,577,52,0,Express,10
+JP-058,577,49,0,Express,10
+JP-059,577,227,0,Express,10
+JP-060,577,29,0,Express,10
+JP-061,577,120,0,Express,10
+JP-062,577,62,0,Express,10
+JP-063,577,103,0,Express,10
+JP-064,577,140,0,Express,10
+JP-065,577,149,0,Express,10
+JP-066,577,20,0,Express,10
+JP-067,577,149,0,Express,10
+JP-068,577,167,0,Express,10
+JP-069,577,31,0,Express,10
+JP-070,577,71,0,Express,10
+JP-071,577,89,0,Express,10
+JP-072,577,32,0,Express,10
+JP-073,577,47,0,Express,10
+JP-074,577,16,0,Express,10
+JP-075,577,203,0,Express,10
+JP-076,577,179,0,Express,10
+JP-077,577,170,0,Express,10
+JP-078,577,185,0,Express,10
+JP-079,577,183,0,Express,10
+JP-080,577,277,1,Express,10
+JP-081,577,197,0,Express,10
+JP-082,577,236,2,Express,10
+JP-083,577,196,1,Express,10
+JP-084,577,205,5,Express,10
+JP-085,195,33,1,Express,10
+JP-086,577,235,5,Express,10
+JP-087,388,114,1,Express,10
+JP-088,577,196,2,Express,10
+JP-089,577,212,3,Express,10
+JP-090,577,134,0,Express,10
+JP-091,577,55,1,Express,10
+JP-092,577,193,0,Express,10
+JP-093,14,4,0,Express,10
+JP-094,85,8,0,Express,10
+JP-095,577,229,1,Express,10
+JP-096,570,37,1,Express,10
+JP-097,577,128,1,Express,10
+JP-098,345,28,0,Express,10
+JP-099,573,234,3,Express,10
+JP-100,577,234,0,Express,10
+EN-001,365,13,2,Regular,9
+EN-002,365,11,1,Regular,9
+EN-003,365,24,2,Regular,9
+EN-004,365,19,0,Regular,9
+EN-005,365,15,3,Regular,9
+EN-006,365,13,4,Regular,9
+EN-007,365,13,1,Regular,9
+EN-008,365,0,0,Regular,9
+EN-009,365,1,0,Regular,9
+EN-013,365,35,0,Regular,9
+EN-014,300,16,0,Regular,9
+EN-015,365,21,0,Regular,9
+EN-016,365,80,0,Regular,9
+EN-017,346,52,0,Regular,9
+EN-018,365,53,0,Regular,9
+EN-019,365,46,0,Regular,9
+EN-020,365,19,0,Regular,9
+EN-021,365,47,0,Regular,9
+EN-022,365,11,0,Regular,9
+EN-023,365,5,0,Regular,9
+EN-024,365,28,0,Regular,9
+EN-025,365,55,0,Regular,9
+EN-026,365,13,0,Regular,9
+EN-027,365,12,0,Regular,9
+EN-028,365,13,0,Regular,9
+EN-029,365,7,0,Regular,9
+EN-030,365,3,0,Regular,9
+EN-031,365,5,0,Regular,9
+EN-032,365,1,0,Regular,9
+EN-033,365,45,0,Regular,9
+EN-034,365,25,0,Regular,9
+EN-035,365,14,0,Regular,9
+EN-036,365,51,0,Regular,9
+EN-037,365,17,0,Regular,9
+EN-038,365,15,0,Regular,9
+EN-039,365,27,0,Regular,9
+EN-040,365,59,0,Regular,9
+EN-041,365,107,0,Regular,9
+EN-042,365,76,0,Regular,9
+EN-043,365,48,0,Regular,9
+EN-044,365,9,0,Regular,9
+EN-045,365,12,0,Regular,9
+EN-046,365,23,0,Regular,9
+EN-047,365,100,0,Regular,9
+EN-048,365,164,0,Regular,9
+EN-049,365,118,0,Regular,9
+EN-050,365,116,0,Regular,9
+EN-051,365,159,0,Regular,9
+EN-052,365,178,0,Regular,9
+EN-053,365,114,0,Regular,9
+EN-054,365,171,0,Regular,9
+EN-055,365,161,0,Regular,9
+EN-056,365,186,0,Regular,9
+EN-057,365,25,0,Regular,9
+EN-058,365,25,0,Regular,9
+EN-059,365,153,0,Regular,9
+EN-060,365,38,0,Regular,9
+EN-061,365,104,0,Regular,9
+EN-062,365,52,0,Regular,9
+EN-063,365,91,0,Regular,9
+EN-064,365,100,0,Regular,9
+EN-065,365,112,0,Regular,9
+EN-066,365,24,0,Regular,9
+EN-067,365,93,0,Regular,9
+EN-068,365,104,0,Regular,9
+EN-069,365,20,0,Regular,9
+EN-070,365,100,0,Regular,9
+EN-071,365,145,0,Regular,9
+EN-072,365,59,0,Regular,9
+EN-073,365,89,0,Regular,9
+EN-074,365,35,0,Regular,9
+EN-075,365,147,0,Regular,9
+EN-076,365,144,0,Regular,9
+EN-077,365,151,0,Regular,9
+EN-078,365,136,0,Regular,9
+EN-079,365,145,0,Regular,9
+EN-080,365,177,0,Regular,9
+EN-081,365,129,0,Regular,9
+EN-082,365,176,0,Regular,9
+EN-083,365,186,0,Regular,9
+EN-084,365,163,0,Regular,9
+EN-085,185,54,4,Regular,9
+EN-086,365,177,0,Regular,9
+EN-087,365,116,4,Regular,9
+EN-088,365,155,0,Regular,9
+EN-089,365,126,0,Regular,9
+EN-090,365,27,0,Regular,9
+EN-091,365,58,3,Regular,9
+EN-092,365,121,10,Regular,9
+EN-093,365,121,6,Regular,9
+EN-094,365,165,0,Regular,9
+EN-095,365,53,0,Regular,9
+EN-096,365,53,16,Regular,9
+EN-097,365,36,0,Regular,9
+EN-098,365,173,0,Regular,9
+EN-099,365,109,2,Regular,9
+EN-100,365,181,0,Regular,9
+JP-001,365,3,0,Regular,9
+JP-002,365,4,0,Regular,9
+JP-003,365,5,0,Regular,9
+JP-004,365,4,0,Regular,9
+JP-005,365,5,0,Regular,9
+JP-006,365,1,0,Regular,9
+JP-007,365,3,0,Regular,9
+JP-008,365,0,0,Regular,9
+JP-009,365,0,0,Regular,9
+JP-010,325,59,0,Regular,9
+JP-011,365,53,0,Regular,9
+JP-012,365,58,1,Regular,9
+JP-013,365,48,1,Regular,9
+JP-014,365,47,1,Regular,9
+JP-015,365,41,0,Regular,9
+JP-016,365,5,0,Regular,9
+JP-017,365,59,5,Regular,9
+JP-018,365,51,0,Regular,9
+JP-019,365,29,0,Regular,9
+JP-020,365,2,0,Regular,9
+JP-021,365,2,0,Regular,9
+JP-022,148,0,0,Regular,9
+JP-023,365,0,0,Regular,9
+JP-024,365,5,0,Regular,9
+JP-025,365,9,0,Regular,9
+JP-026,365,0,0,Regular,9
+JP-027,365,0,0,Regular,9
+JP-028,365,0,0,Regular,9
+JP-029,365,0,0,Regular,9
+JP-030,365,0,0,Regular,9
+JP-031,365,0,0,Regular,9
+JP-032,365,7,0,Regular,9
+JP-033,365,6,0,Regular,9
+JP-034,365,2,0,Regular,9
+JP-035,365,1,0,Regular,9
+JP-036,365,14,0,Regular,9
+JP-037,365,3,0,Regular,9
+JP-038,365,0,0,Regular,9
+JP-039,365,1,0,Regular,9
+JP-040,365,6,0,Regular,9
+JP-041,365,15,0,Regular,9
+JP-042,365,6,0,Regular,9
+JP-043,365,9,0,Regular,9
+JP-044,365,3,0,Regular,9
+JP-045,365,6,0,Regular,9
+JP-046,365,4,0,Regular,9
+JP-047,365,19,0,Regular,9
+JP-048,365,44,0,Regular,9
+JP-049,365,14,0,Regular,9
+JP-050,365,12,0,Regular,9
+JP-051,365,87,0,Regular,9
+JP-052,365,43,0,Regular,9
+JP-053,365,5,0,Regular,9
+JP-054,365,70,0,Regular,9
+JP-055,365,59,0,Regular,9
+JP-056,365,80,0,Regular,9
+JP-057,365,1,0,Regular,9
+JP-058,365,5,0,Regular,9
+JP-059,365,65,0,Regular,9
+JP-060,365,2,0,Regular,9
+JP-061,365,13,0,Regular,9
+JP-062,365,12,0,Regular,9
+JP-063,365,9,0,Regular,9
+JP-064,365,15,0,Regular,9
+JP-065,365,7,0,Regular,9
+JP-066,365,0,0,Regular,9
+JP-067,365,13,0,Regular,9
+JP-068,365,7,0,Regular,9
+JP-069,365,0,0,Regular,9
+JP-070,365,3,0,Regular,9
+JP-071,365,3,0,Regular,9
+JP-072,365,4,0,Regular,9
+JP-073,365,1,0,Regular,9
+JP-074,365,0,0,Regular,9
+JP-075,365,32,0,Regular,9
+JP-076,365,32,0,Regular,9
+JP-077,365,32,0,Regular,9
+JP-078,365,44,0,Regular,9
+JP-079,365,45,0,Regular,9
+JP-080,365,65,0,Regular,9
+JP-081,365,28,0,Regular,9
+JP-082,365,77,0,Regular,9
+JP-083,365,48,0,Regular,9
+JP-084,365,21,0,Regular,9
+JP-085,315,4,0,Regular,9
+JP-086,365,102,0,Regular,9
+JP-087,365,30,1,Regular,9
+JP-088,365,59,1,Regular,9
+JP-089,365,62,0,Regular,9
+JP-090,365,61,3,Regular,9
+JP-091,365,3,1,Regular,9
+JP-092,365,50,3,Regular,9
+JP-094,125,5,0,Regular,9
+JP-095,365,62,0,Regular,9
+JP-096,365,3,0,Regular,9
+JP-097,365,28,3,Regular,9
+JP-098,363,11,0,Regular,9
+JP-099,365,51,0,Regular,9
+JP-100,365,62,0,Regular,9
+EN-001,320,1,0,Regular,10
+EN-002,365,1,0,Regular,10
+EN-003,231,3,0,Regular,10
+EN-004,24,0,0,Regular,10
+EN-005,365,3,0,Regular,10
+EN-006,323,1,0,Regular,10
+EN-007,365,1,0,Regular,10
+EN-008,365,0,0,Regular,10
+EN-009,365,0,0,Regular,10
+EN-013,49,1,0,Regular,10
+EN-016,365,52,0,Regular,10
+EN-020,365,20,1,Regular,10
+EN-021,365,38,2,Regular,10
+EN-022,365,18,4,Regular,10
+EN-023,365,5,0,Regular,10
+EN-024,365,36,4,Regular,10
+EN-025,365,52,2,Regular,10
+EN-026,365,13,0,Regular,10
+EN-027,365,13,1,Regular,10
+EN-028,365,6,0,Regular,10
+EN-029,365,16,1,Regular,10
+EN-030,365,6,0,Regular,10
+EN-031,365,6,0,Regular,10
+EN-032,365,0,0,Regular,10
+EN-033,365,103,0,Regular,10
+EN-034,365,59,0,Regular,10
+EN-035,365,5,0,Regular,10
+EN-036,365,52,2,Regular,10
+EN-037,365,9,0,Regular,10
+EN-038,365,13,1,Regular,10
+EN-039,365,23,0,Regular,10
+EN-040,365,63,7,Regular,10
+EN-041,365,142,0,Regular,10
+EN-042,365,99,0,Regular,10
+EN-043,365,45,0,Regular,10
+EN-044,365,4,0,Regular,10
+EN-045,365,14,0,Regular,10
+EN-046,365,0,0,Regular,10
+EN-047,365,61,0,Regular,10
+EN-048,365,117,0,Regular,10
+EN-049,365,54,0,Regular,10
+EN-050,365,57,0,Regular,10
+EN-051,131,51,0,Regular,10
+EN-052,365,168,0,Regular,10
+EN-053,365,71,1,Regular,10
+EN-054,365,147,1,Regular,10
+EN-055,365,158,0,Regular,10
+EN-056,365,198,3,Regular,10
+EN-057,365,21,0,Regular,10
+EN-058,365,27,0,Regular,10
+EN-059,365,158,5,Regular,10
+EN-060,365,33,1,Regular,10
+EN-061,365,74,2,Regular,10
+EN-062,365,26,0,Regular,10
+EN-063,365,85,1,Regular,10
+EN-064,365,77,7,Regular,10
+EN-065,365,77,4,Regular,10
+EN-066,365,10,0,Regular,10
+EN-067,365,75,3,Regular,10
+EN-068,365,82,3,Regular,10
+EN-069,365,14,0,Regular,10
+EN-070,365,101,3,Regular,10
+EN-071,365,139,3,Regular,10
+EN-072,365,67,0,Regular,10
+EN-073,365,98,1,Regular,10
+EN-074,365,31,0,Regular,10
+EN-075,365,176,3,Regular,10
+EN-076,365,186,1,Regular,10
+EN-077,365,205,3,Regular,10
+EN-078,365,182,1,Regular,10
+EN-079,365,180,1,Regular,10
+EN-080,365,190,0,Regular,10
+EN-081,365,181,1,Regular,10
+EN-082,226,111,0,Regular,10
+EN-083,365,171,0,Regular,10
+EN-084,365,174,0,Regular,10
+EN-086,269,118,0,Regular,10
+EN-087,154,15,0,Regular,10
+EN-088,362,102,0,Regular,10
+EN-089,362,100,0,Regular,10
+EN-090,365,13,3,Regular,10
+EN-091,113,1,0,Regular,10
+EN-092,365,146,0,Regular,10
+EN-093,365,124,0,Regular,10
+EN-094,365,171,5,Regular,10
+EN-095,365,63,2,Regular,10
+EN-096,154,2,0,Regular,10
+EN-097,365,47,1,Regular,10
+EN-098,365,171,0,Regular,10
+EN-099,78,12,0,Regular,10
+EN-100,365,160,0,Regular,10
+JP-001,365,7,1,Regular,10
+JP-002,365,5,1,Regular,10
+JP-003,365,6,0,Regular,10
+JP-004,365,15,2,Regular,10
+JP-005,365,6,1,Regular,10
+JP-006,365,2,0,Regular,10
+JP-007,365,2,0,Regular,10
+JP-008,365,1,0,Regular,10
+JP-009,365,0,0,Regular,10
+JP-011,190,9,0,Regular,10
+JP-012,302,12,0,Regular,10
+JP-013,345,66,2,Regular,10
+JP-014,359,15,0,Regular,10
+JP-015,365,14,0,Regular,10
+JP-016,365,1,0,Regular,10
+JP-017,278,8,0,Regular,10
+JP-018,179,11,0,Regular,10
+JP-019,365,15,0,Regular,10
+JP-020,365,1,0,Regular,10
+JP-021,365,12,1,Regular,10
+JP-022,148,4,0,Regular,10
+JP-023,365,0,0,Regular,10
+JP-024,365,5,0,Regular,10
+JP-025,365,20,0,Regular,10
+JP-026,365,4,0,Regular,10
+JP-027,365,8,0,Regular,10
+JP-028,365,1,0,Regular,10
+JP-029,365,8,0,Regular,10
+JP-030,365,1,0,Regular,10
+JP-031,365,1,0,Regular,10
+JP-032,365,10,0,Regular,10
+JP-033,365,31,0,Regular,10
+JP-034,365,20,0,Regular,10
+JP-035,365,11,0,Regular,10
+JP-036,365,37,0,Regular,10
+JP-037,365,16,0,Regular,10
+JP-038,365,4,0,Regular,10
+JP-039,365,5,0,Regular,10
+JP-040,365,45,0,Regular,10
+JP-041,365,95,0,Regular,10
+JP-042,365,74,0,Regular,10
+JP-043,365,30,0,Regular,10
+JP-044,365,10,0,Regular,10
+JP-045,365,23,0,Regular,10
+JP-046,365,18,0,Regular,10
+JP-047,365,129,0,Regular,10
+JP-048,365,168,1,Regular,10
+JP-049,365,78,0,Regular,10
+JP-050,365,73,0,Regular,10
+JP-051,365,170,3,Regular,10
+JP-052,365,148,0,Regular,10
+JP-053,365,43,0,Regular,10
+JP-054,365,114,0,Regular,10
+JP-055,365,144,1,Regular,10
+JP-056,365,168,0,Regular,10
+JP-057,365,33,0,Regular,10
+JP-058,365,30,0,Regular,10
+JP-059,365,145,0,Regular,10
+JP-060,365,15,0,Regular,10
+JP-061,365,76,0,Regular,10
+JP-062,365,39,0,Regular,10
+JP-063,365,63,0,Regular,10
+JP-064,365,93,0,Regular,10
+JP-065,365,100,0,Regular,10
+JP-066,365,15,0,Regular,10
+JP-067,365,93,0,Regular,10
+JP-068,365,113,0,Regular,10
+JP-069,365,19,0,Regular,10
+JP-070,365,47,0,Regular,10
+JP-071,365,60,0,Regular,10
+JP-072,365,25,0,Regular,10
+JP-073,365,32,0,Regular,10
+JP-074,365,12,0,Regular,10
+JP-075,365,136,0,Regular,10
+JP-076,365,116,0,Regular,10
+JP-077,365,113,0,Regular,10
+JP-078,365,126,0,Regular,10
+JP-079,365,115,0,Regular,10
+JP-080,365,171,7,Regular,10
+JP-081,365,129,0,Regular,10
+JP-082,365,150,5,Regular,10
+JP-083,365,105,14,Regular,10
+JP-084,365,130,9,Regular,10
+JP-086,365,150,3,Regular,10
+JP-087,164,35,1,Regular,10
+JP-088,365,115,1,Regular,10
+JP-089,365,132,2,Regular,10
+JP-090,365,77,1,Regular,10
+JP-091,365,33,2,Regular,10
+JP-092,365,110,1,Regular,10
+JP-095,365,145,1,Regular,10
+JP-096,365,20,0,Regular,10
+JP-097,365,79,0,Regular,10
+JP-098,180,8,0,Regular,10
+JP-099,365,155,3,Regular,10
+JP-100,365,155,0,Regular,10
+EN-001,454,16,0,Super Express,9
+EN-002,454,15,0,Super Express,9
+EN-003,454,26,0,Super Express,9
+EN-004,454,22,1,Super Express,9
+EN-005,454,17,0,Super Express,9
+EN-006,454,18,0,Super Express,9
+EN-007,454,21,0,Super Express,9
+EN-008,454,0,0,Super Express,9
+EN-009,454,1,0,Super Express,9
+EN-011,18,0,0,Super Express,9
+EN-012,273,15,0,Super Express,9
+EN-013,454,48,4,Super Express,9
+EN-014,454,25,2,Super Express,9
+EN-015,454,24,2,Super Express,9
+EN-016,454,107,0,Super Express,9
+EN-017,454,68,0,Super Express,9
+EN-018,454,68,1,Super Express,9
+EN-019,454,55,0,Super Express,9
+EN-020,454,29,0,Super Express,9
+EN-021,454,58,0,Super Express,9
+EN-022,454,13,0,Super Express,9
+EN-023,454,11,0,Super Express,9
+EN-024,454,39,0,Super Express,9
+EN-025,454,72,0,Super Express,9
+EN-026,454,16,0,Super Express,9
+EN-027,454,16,0,Super Express,9
+EN-028,454,16,0,Super Express,9
+EN-029,454,9,0,Super Express,9
+EN-030,454,7,0,Super Express,9
+EN-031,454,9,0,Super Express,9
+EN-032,454,2,0,Super Express,9
+EN-033,454,69,0,Super Express,9
+EN-034,454,32,0,Super Express,9
+EN-035,454,21,0,Super Express,9
+EN-036,454,70,0,Super Express,9
+EN-037,454,26,0,Super Express,9
+EN-038,454,23,0,Super Express,9
+EN-039,454,41,0,Super Express,9
+EN-040,454,80,0,Super Express,9
+EN-041,454,141,0,Super Express,9
+EN-042,454,93,0,Super Express,9
+EN-043,454,58,0,Super Express,9
+EN-044,454,13,0,Super Express,9
+EN-045,454,16,0,Super Express,9
+EN-046,454,29,0,Super Express,9
+EN-047,454,123,0,Super Express,9
+EN-048,454,193,0,Super Express,9
+EN-049,454,146,0,Super Express,9
+EN-050,454,135,0,Super Express,9
+EN-051,454,184,0,Super Express,9
+EN-052,454,212,0,Super Express,9
+EN-053,454,138,0,Super Express,9
+EN-054,454,215,0,Super Express,9
+EN-055,454,182,0,Super Express,9
+EN-056,454,209,0,Super Express,9
+EN-057,454,37,0,Super Express,9
+EN-058,454,34,0,Super Express,9
+EN-059,454,174,0,Super Express,9
+EN-060,454,43,0,Super Express,9
+EN-061,454,122,0,Super Express,9
+EN-062,454,58,0,Super Express,9
+EN-063,454,111,0,Super Express,9
+EN-064,454,123,0,Super Express,9
+EN-065,454,140,0,Super Express,9
+EN-066,454,33,0,Super Express,9
+EN-067,454,119,0,Super Express,9
+EN-068,454,133,0,Super Express,9
+EN-069,454,30,0,Super Express,9
+EN-070,454,125,0,Super Express,9
+EN-071,454,176,0,Super Express,9
+EN-072,454,70,0,Super Express,9
+EN-073,454,109,0,Super Express,9
+EN-074,454,42,0,Super Express,9
+EN-075,454,171,0,Super Express,9
+EN-076,454,173,0,Super Express,9
+EN-077,454,181,0,Super Express,9
+EN-078,454,171,0,Super Express,9
+EN-079,454,176,0,Super Express,9
+EN-080,454,194,0,Super Express,9
+EN-081,454,150,0,Super Express,9
+EN-082,454,187,0,Super Express,9
+EN-083,454,224,0,Super Express,9
+EN-084,454,192,0,Super Express,9
+EN-085,454,138,0,Super Express,9
+EN-086,454,206,0,Super Express,9
+EN-087,454,150,0,Super Express,9
+EN-088,454,188,0,Super Express,9
+EN-089,454,166,0,Super Express,9
+EN-090,454,38,0,Super Express,9
+EN-091,454,73,13,Super Express,9
+EN-092,454,154,0,Super Express,9
+EN-093,454,156,0,Super Express,9
+EN-094,454,200,0,Super Express,9
+EN-095,454,76,0,Super Express,9
+EN-096,454,70,0,Super Express,9
+EN-097,454,47,0,Super Express,9
+EN-098,454,207,0,Super Express,9
+EN-099,454,130,0,Super Express,9
+EN-100,454,223,0,Super Express,9
+JP-001,454,3,0,Super Express,9
+JP-002,454,4,0,Super Express,9
+JP-003,454,6,0,Super Express,9
+JP-004,454,6,0,Super Express,9
+JP-005,454,7,0,Super Express,9
+JP-006,454,1,0,Super Express,9
+JP-007,454,4,0,Super Express,9
+JP-008,454,0,0,Super Express,9
+JP-009,454,0,0,Super Express,9
+JP-010,454,87,0,Super Express,9
+JP-011,454,64,0,Super Express,9
+JP-012,454,69,1,Super Express,9
+JP-013,454,61,0,Super Express,9
+JP-014,454,58,0,Super Express,9
+JP-015,454,48,0,Super Express,9
+JP-016,454,6,0,Super Express,9
+JP-017,454,75,0,Super Express,9
+JP-018,454,63,0,Super Express,9
+JP-019,454,37,0,Super Express,9
+JP-020,454,3,0,Super Express,9
+JP-021,454,4,0,Super Express,9
+JP-022,237,0,0,Super Express,9
+JP-023,454,0,0,Super Express,9
+JP-024,454,5,0,Super Express,9
+JP-025,454,10,0,Super Express,9
+JP-026,454,0,0,Super Express,9
+JP-027,454,0,0,Super Express,9
+JP-028,454,0,0,Super Express,9
+JP-029,454,2,0,Super Express,9
+JP-030,454,0,0,Super Express,9
+JP-031,454,0,0,Super Express,9
+JP-032,454,11,0,Super Express,9
+JP-033,454,7,0,Super Express,9
+JP-034,454,2,0,Super Express,9
+JP-035,454,2,0,Super Express,9
+JP-036,454,19,0,Super Express,9
+JP-037,454,5,0,Super Express,9
+JP-038,454,0,0,Super Express,9
+JP-039,454,2,0,Super Express,9
+JP-040,454,10,0,Super Express,9
+JP-041,454,30,0,Super Express,9
+JP-042,454,9,0,Super Express,9
+JP-043,454,9,0,Super Express,9
+JP-044,454,5,0,Super Express,9
+JP-045,454,8,0,Super Express,9
+JP-046,454,4,0,Super Express,9
+JP-047,454,30,0,Super Express,9
+JP-048,454,55,0,Super Express,9
+JP-049,454,15,0,Super Express,9
+JP-050,454,13,0,Super Express,9
+JP-051,454,102,0,Super Express,9
+JP-052,454,51,0,Super Express,9
+JP-053,454,5,0,Super Express,9
+JP-054,454,71,0,Super Express,9
+JP-055,454,74,0,Super Express,9
+JP-056,454,96,0,Super Express,9
+JP-057,454,1,0,Super Express,9
+JP-058,454,5,0,Super Express,9
+JP-059,454,85,0,Super Express,9
+JP-060,454,2,0,Super Express,9
+JP-061,454,17,0,Super Express,9
+JP-062,454,12,0,Super Express,9
+JP-063,454,13,0,Super Express,9
+JP-064,454,17,0,Super Express,9
+JP-065,454,11,0,Super Express,9
+JP-066,454,0,0,Super Express,9
+JP-067,454,14,0,Super Express,9
+JP-068,454,10,0,Super Express,9
+JP-069,454,1,0,Super Express,9
+JP-070,454,5,0,Super Express,9
+JP-071,454,4,0,Super Express,9
+JP-072,454,4,0,Super Express,9
+JP-073,454,1,0,Super Express,9
+JP-074,454,1,0,Super Express,9
+JP-075,454,40,0,Super Express,9
+JP-076,454,37,0,Super Express,9
+JP-077,454,38,0,Super Express,9
+JP-078,454,51,0,Super Express,9
+JP-079,454,50,0,Super Express,9
+JP-080,454,80,0,Super Express,9
+JP-081,454,33,0,Super Express,9
+JP-082,454,94,0,Super Express,9
+JP-083,454,51,0,Super Express,9
+JP-084,454,23,0,Super Express,9
+JP-085,454,7,0,Super Express,9
+JP-086,454,128,0,Super Express,9
+JP-087,454,36,2,Super Express,9
+JP-088,454,71,0,Super Express,9
+JP-089,454,76,0,Super Express,9
+JP-090,454,77,0,Super Express,9
+JP-091,454,3,0,Super Express,9
+JP-092,454,60,0,Super Express,9
+JP-093,382,18,0,Super Express,9
+JP-094,440,17,0,Super Express,9
+JP-095,454,82,0,Super Express,9
+JP-096,454,5,0,Super Express,9
+JP-097,454,36,0,Super Express,9
+JP-098,454,16,1,Super Express,9
+JP-099,454,62,0,Super Express,9
+JP-100,454,80,0,Super Express,9
+EN-001,454,2,0,Super Express,10
+EN-002,454,1,0,Super Express,10
+EN-003,454,4,0,Super Express,10
+EN-004,281,0,0,Super Express,10
+EN-005,452,3,0,Super Express,10
+EN-006,454,2,0,Super Express,10
+EN-007,454,1,0,Super Express,10
+EN-008,454,0,0,Super Express,10
+EN-009,454,0,0,Super Express,10
+EN-013,454,21,0,Super Express,10
+EN-016,454,73,2,Super Express,10
+EN-017,9,0,0,Super Express,10
+EN-019,211,2,0,Super Express,10
+EN-020,454,27,0,Super Express,10
+EN-021,454,50,0,Super Express,10
+EN-022,454,24,0,Super Express,10
+EN-023,454,7,0,Super Express,10
+EN-024,454,45,0,Super Express,10
+EN-025,454,65,0,Super Express,10
+EN-026,454,15,0,Super Express,10
+EN-027,454,17,0,Super Express,10
+EN-028,454,11,0,Super Express,10
+EN-029,454,20,0,Super Express,10
+EN-030,454,7,0,Super Express,10
+EN-031,454,9,0,Super Express,10
+EN-032,454,3,0,Super Express,10
+EN-033,454,123,0,Super Express,10
+EN-034,454,82,0,Super Express,10
+EN-035,454,8,0,Super Express,10
+EN-036,454,70,0,Super Express,10
+EN-037,454,11,0,Super Express,10
+EN-038,454,21,0,Super Express,10
+EN-039,454,33,0,Super Express,10
+EN-040,454,84,0,Super Express,10
+EN-041,454,171,0,Super Express,10
+EN-042,454,113,0,Super Express,10
+EN-043,454,49,0,Super Express,10
+EN-044,454,5,0,Super Express,10
+EN-045,454,15,0,Super Express,10
+EN-046,454,0,0,Super Express,10
+EN-047,454,69,1,Super Express,10
+EN-048,454,127,4,Super Express,10
+EN-049,454,64,1,Super Express,10
+EN-050,454,67,0,Super Express,10
+EN-051,454,151,0,Super Express,10
+EN-052,454,181,0,Super Express,10
+EN-053,454,83,0,Super Express,10
+EN-054,454,181,0,Super Express,10
+EN-055,454,179,0,Super Express,10
+EN-056,454,219,0,Super Express,10
+EN-057,454,27,0,Super Express,10
+EN-058,454,31,0,Super Express,10
+EN-059,454,182,0,Super Express,10
+EN-060,454,42,0,Super Express,10
+EN-061,454,93,0,Super Express,10
+EN-062,454,32,0,Super Express,10
+EN-063,454,95,0,Super Express,10
+EN-064,454,94,0,Super Express,10
+EN-065,454,96,0,Super Express,10
+EN-066,454,14,0,Super Express,10
+EN-067,454,86,0,Super Express,10
+EN-068,454,99,0,Super Express,10
+EN-069,454,17,0,Super Express,10
+EN-070,454,129,0,Super Express,10
+EN-071,454,168,0,Super Express,10
+EN-072,454,82,0,Super Express,10
+EN-073,454,123,0,Super Express,10
+EN-074,454,39,0,Super Express,10
+EN-075,454,198,0,Super Express,10
+EN-076,454,209,0,Super Express,10
+EN-077,454,221,0,Super Express,10
+EN-078,454,209,0,Super Express,10
+EN-079,454,205,0,Super Express,10
+EN-080,454,209,0,Super Express,10
+EN-081,454,201,0,Super Express,10
+EN-082,454,207,1,Super Express,10
+EN-083,454,208,0,Super Express,10
+EN-084,454,199,4,Super Express,10
+EN-085,454,178,0,Super Express,10
+EN-086,454,204,4,Super Express,10
+EN-087,452,58,0,Super Express,10
+EN-088,454,131,6,Super Express,10
+EN-089,454,123,2,Super Express,10
+EN-090,454,19,0,Super Express,10
+EN-091,317,10,0,Super Express,10
+EN-092,454,178,8,Super Express,10
+EN-093,454,158,5,Super Express,10
+EN-094,454,206,0,Super Express,10
+EN-095,454,84,8,Super Express,10
+EN-096,454,17,0,Super Express,10
+EN-097,454,61,0,Super Express,10
+EN-098,454,208,3,Super Express,10
+EN-099,448,76,0,Super Express,10
+EN-100,454,198,4,Super Express,10
+JP-001,454,9,0,Super Express,10
+JP-002,454,6,0,Super Express,10
+JP-003,454,6,0,Super Express,10
+JP-004,454,21,0,Super Express,10
+JP-005,454,8,0,Super Express,10
+JP-006,454,3,0,Super Express,10
+JP-007,454,3,0,Super Express,10
+JP-008,454,1,0,Super Express,10
+JP-009,454,1,0,Super Express,10
+JP-010,167,21,0,Super Express,10
+JP-011,409,22,0,Super Express,10
+JP-012,454,18,0,Super Express,10
+JP-013,443,81,0,Super Express,10
+JP-014,444,18,1,Super Express,10
+JP-015,454,17,1,Super Express,10
+JP-016,454,1,0,Super Express,10
+JP-017,400,18,0,Super Express,10
+JP-018,381,22,0,Super Express,10
+JP-019,454,23,2,Super Express,10
+JP-020,454,4,0,Super Express,10
+JP-021,454,19,0,Super Express,10
+JP-022,237,6,0,Super Express,10
+JP-023,454,0,0,Super Express,10
+JP-024,454,5,0,Super Express,10
+JP-025,454,30,0,Super Express,10
+JP-026,454,6,0,Super Express,10
+JP-027,454,11,0,Super Express,10
+JP-028,454,2,0,Super Express,10
+JP-029,454,14,0,Super Express,10
+JP-030,454,1,0,Super Express,10
+JP-031,454,1,0,Super Express,10
+JP-032,454,12,0,Super Express,10
+JP-033,454,44,0,Super Express,10
+JP-034,454,23,0,Super Express,10
+JP-035,454,16,0,Super Express,10
+JP-036,454,49,0,Super Express,10
+JP-037,454,19,0,Super Express,10
+JP-038,454,9,0,Super Express,10
+JP-039,454,12,0,Super Express,10
+JP-040,454,60,0,Super Express,10
+JP-041,454,120,0,Super Express,10
+JP-042,454,91,0,Super Express,10
+JP-043,454,32,0,Super Express,10
+JP-044,454,11,0,Super Express,10
+JP-045,454,27,0,Super Express,10
+JP-046,454,19,0,Super Express,10
+JP-047,454,158,0,Super Express,10
+JP-048,454,205,0,Super Express,10
+JP-049,454,94,0,Super Express,10
+JP-050,454,86,0,Super Express,10
+JP-051,454,192,0,Super Express,10
+JP-052,454,169,0,Super Express,10
+JP-053,454,55,0,Super Express,10
+JP-054,454,139,0,Super Express,10
+JP-055,454,169,0,Super Express,10
+JP-056,454,193,0,Super Express,10
+JP-057,454,45,0,Super Express,10
+JP-058,454,37,0,Super Express,10
+JP-059,454,172,0,Super Express,10
+JP-060,454,21,0,Super Express,10
+JP-061,454,94,0,Super Express,10
+JP-062,454,51,0,Super Express,10
+JP-063,454,82,0,Super Express,10
+JP-064,454,116,0,Super Express,10
+JP-065,454,118,0,Super Express,10
+JP-066,454,17,0,Super Express,10
+JP-067,454,118,0,Super Express,10
+JP-068,454,137,0,Super Express,10
+JP-069,454,25,0,Super Express,10
+JP-070,454,57,0,Super Express,10
+JP-071,454,68,0,Super Express,10
+JP-072,454,28,0,Super Express,10
+JP-073,454,37,0,Super Express,10
+JP-074,454,13,0,Super Express,10
+JP-075,454,162,0,Super Express,10
+JP-076,454,144,0,Super Express,10
+JP-077,454,139,0,Super Express,10
+JP-078,454,149,0,Super Express,10
+JP-079,454,139,0,Super Express,10
+JP-080,454,205,0,Super Express,10
+JP-081,454,144,0,Super Express,10
+JP-082,454,166,0,Super Express,10
+JP-083,454,121,0,Super Express,10
+JP-084,454,154,0,Super Express,10
+JP-085,450,68,0,Super Express,10
+JP-086,454,170,0,Super Express,10
+JP-087,454,119,0,Super Express,10
+JP-088,454,133,1,Super Express,10
+JP-089,454,149,0,Super Express,10
+JP-090,454,96,4,Super Express,10
+JP-091,454,38,2,Super Express,10
+JP-092,454,126,4,Super Express,10
+JP-093,147,22,0,Super Express,10
+JP-094,333,44,0,Super Express,10
+JP-095,454,180,1,Super Express,10
+JP-096,454,27,1,Super Express,10
+JP-097,454,94,2,Super Express,10
+JP-098,408,33,1,Super Express,10
+JP-099,454,187,0,Super Express,10
+JP-100,454,186,0,Super Express,10
+EN-001,59,2,0,TCG Bulk,9
+EN-002,59,4,0,TCG Bulk,9
+EN-003,59,4,0,TCG Bulk,9
+EN-005,59,2,0,TCG Bulk,9
+EN-006,59,4,0,TCG Bulk,9
+EN-007,59,0,0,TCG Bulk,9
+EN-008,59,0,0,TCG Bulk,9
+EN-009,59,0,0,TCG Bulk,9
+EN-016,59,13,0,TCG Bulk,9
+EN-020,59,2,0,TCG Bulk,9
+EN-021,59,7,0,TCG Bulk,9
+EN-022,59,1,0,TCG Bulk,9
+EN-023,59,0,0,TCG Bulk,9
+EN-024,59,5,0,TCG Bulk,9
+EN-025,59,9,1,TCG Bulk,9
+EN-026,59,1,0,TCG Bulk,9
+EN-027,59,3,1,TCG Bulk,9
+EN-028,59,4,0,TCG Bulk,9
+EN-029,59,1,0,TCG Bulk,9
+EN-030,59,0,0,TCG Bulk,9
+EN-031,59,1,0,TCG Bulk,9
+EN-032,59,0,0,TCG Bulk,9
+EN-033,59,8,0,TCG Bulk,9
+EN-034,59,5,0,TCG Bulk,9
+EN-035,59,4,0,TCG Bulk,9
+EN-036,59,8,2,TCG Bulk,9
+EN-037,59,2,0,TCG Bulk,9
+EN-038,59,3,0,TCG Bulk,9
+EN-039,59,3,0,TCG Bulk,9
+EN-040,59,13,1,TCG Bulk,9
+EN-041,59,14,0,TCG Bulk,9
+EN-042,59,14,0,TCG Bulk,9
+EN-043,59,9,1,TCG Bulk,9
+EN-044,59,1,0,TCG Bulk,9
+EN-045,59,2,0,TCG Bulk,9
+EN-046,59,6,0,TCG Bulk,9
+EN-047,59,12,0,TCG Bulk,9
+EN-048,59,27,3,TCG Bulk,9
+EN-049,59,16,0,TCG Bulk,9
+EN-050,59,20,0,TCG Bulk,9
+EN-052,59,25,0,TCG Bulk,9
+EN-053,59,18,0,TCG Bulk,9
+EN-054,59,27,0,TCG Bulk,9
+EN-055,59,26,0,TCG Bulk,9
+EN-056,59,47,0,TCG Bulk,9
+EN-057,59,4,0,TCG Bulk,9
+EN-058,59,2,0,TCG Bulk,9
+EN-059,59,25,0,TCG Bulk,9
+EN-060,59,6,0,TCG Bulk,9
+EN-061,59,18,0,TCG Bulk,9
+EN-062,59,7,0,TCG Bulk,9
+EN-063,59,15,0,TCG Bulk,9
+EN-064,59,19,0,TCG Bulk,9
+EN-065,59,16,0,TCG Bulk,9
+EN-066,59,3,0,TCG Bulk,9
+EN-067,59,19,0,TCG Bulk,9
+EN-068,59,15,2,TCG Bulk,9
+EN-069,59,2,0,TCG Bulk,9
+EN-070,59,17,0,TCG Bulk,9
+EN-071,59,27,0,TCG Bulk,9
+EN-072,59,6,0,TCG Bulk,9
+EN-073,59,15,0,TCG Bulk,9
+EN-074,59,7,0,TCG Bulk,9
+EN-075,59,24,0,TCG Bulk,9
+EN-076,59,23,0,TCG Bulk,9
+EN-077,59,26,0,TCG Bulk,9
+EN-078,59,24,0,TCG Bulk,9
+EN-079,59,24,0,TCG Bulk,9
+EN-080,59,34,0,TCG Bulk,9
+EN-081,59,21,0,TCG Bulk,9
+EN-087,56,19,0,TCG Bulk,9
+EN-088,59,28,1,TCG Bulk,9
+EN-089,59,19,2,TCG Bulk,9
+EN-090,59,5,0,TCG Bulk,9
+EN-091,59,10,0,TCG Bulk,9
+EN-092,55,12,0,TCG Bulk,9
+EN-093,59,12,1,TCG Bulk,9
+EN-094,59,24,0,TCG Bulk,9
+EN-095,59,8,3,TCG Bulk,9
+EN-096,59,8,0,TCG Bulk,9
+EN-097,59,5,0,TCG Bulk,9
+EN-098,59,34,0,TCG Bulk,9
+EN-099,59,18,3,TCG Bulk,9
+EN-100,59,29,0,TCG Bulk,9
+JP-001,59,1,1,TCG Bulk,9
+JP-002,59,0,0,TCG Bulk,9
+JP-003,59,0,0,TCG Bulk,9
+JP-004,59,1,0,TCG Bulk,9
+JP-005,59,1,0,TCG Bulk,9
+JP-006,59,0,0,TCG Bulk,9
+JP-007,59,0,0,TCG Bulk,9
+JP-008,59,0,0,TCG Bulk,9
+JP-009,59,0,0,TCG Bulk,9
+JP-011,54,7,0,TCG Bulk,9
+JP-012,41,8,0,TCG Bulk,9
+JP-013,59,10,1,TCG Bulk,9
+JP-014,59,9,0,TCG Bulk,9
+JP-015,59,6,0,TCG Bulk,9
+JP-016,59,0,0,TCG Bulk,9
+JP-017,59,12,0,TCG Bulk,9
+JP-018,59,10,0,TCG Bulk,9
+JP-019,59,4,0,TCG Bulk,9
+JP-020,59,0,0,TCG Bulk,9
+JP-021,59,1,0,TCG Bulk,9
+JP-023,59,0,0,TCG Bulk,9
+JP-024,59,0,0,TCG Bulk,9
+JP-025,59,2,0,TCG Bulk,9
+JP-026,59,0,0,TCG Bulk,9
+JP-027,59,0,0,TCG Bulk,9
+JP-028,59,0,0,TCG Bulk,9
+JP-029,59,0,0,TCG Bulk,9
+JP-030,59,0,0,TCG Bulk,9
+JP-031,59,0,0,TCG Bulk,9
+JP-032,59,1,0,TCG Bulk,9
+JP-033,59,1,0,TCG Bulk,9
+JP-034,59,0,0,TCG Bulk,9
+JP-035,59,0,0,TCG Bulk,9
+JP-036,59,2,1,TCG Bulk,9
+JP-037,59,0,0,TCG Bulk,9
+JP-038,59,0,0,TCG Bulk,9
+JP-039,59,1,0,TCG Bulk,9
+JP-040,59,1,0,TCG Bulk,9
+JP-041,59,2,0,TCG Bulk,9
+JP-042,59,0,0,TCG Bulk,9
+JP-043,59,4,0,TCG Bulk,9
+JP-044,59,2,0,TCG Bulk,9
+JP-045,59,2,0,TCG Bulk,9
+JP-046,59,1,0,TCG Bulk,9
+JP-047,59,2,0,TCG Bulk,9
+JP-048,59,2,0,TCG Bulk,9
+JP-049,59,2,0,TCG Bulk,9
+JP-050,59,2,0,TCG Bulk,9
+JP-051,59,17,0,TCG Bulk,9
+JP-052,59,8,0,TCG Bulk,9
+JP-053,59,3,0,TCG Bulk,9
+JP-054,59,21,0,TCG Bulk,9
+JP-055,59,16,0,TCG Bulk,9
+JP-056,59,18,0,TCG Bulk,9
+JP-057,59,0,0,TCG Bulk,9
+JP-058,59,1,0,TCG Bulk,9
+JP-059,59,9,0,TCG Bulk,9
+JP-060,59,0,0,TCG Bulk,9
+JP-061,59,1,0,TCG Bulk,9
+JP-062,59,4,0,TCG Bulk,9
+JP-063,59,2,0,TCG Bulk,9
+JP-064,59,3,0,TCG Bulk,9
+JP-065,59,3,0,TCG Bulk,9
+JP-066,59,0,0,TCG Bulk,9
+JP-067,59,2,0,TCG Bulk,9
+JP-068,59,3,0,TCG Bulk,9
+JP-069,59,0,0,TCG Bulk,9
+JP-070,59,1,0,TCG Bulk,9
+JP-071,59,0,0,TCG Bulk,9
+JP-072,59,0,0,TCG Bulk,9
+JP-073,59,0,0,TCG Bulk,9
+JP-074,59,0,0,TCG Bulk,9
+JP-075,59,4,0,TCG Bulk,9
+JP-076,59,9,0,TCG Bulk,9
+JP-077,59,7,0,TCG Bulk,9
+JP-078,59,12,0,TCG Bulk,9
+JP-079,59,9,0,TCG Bulk,9
+JP-080,59,10,0,TCG Bulk,9
+JP-081,59,7,1,TCG Bulk,9
+JP-082,59,15,1,TCG Bulk,9
+JP-083,59,14,0,TCG Bulk,9
+JP-084,38,2,0,TCG Bulk,9
+JP-086,59,20,0,TCG Bulk,9
+JP-088,59,9,1,TCG Bulk,9
+JP-089,59,10,0,TCG Bulk,9
+JP-090,59,18,0,TCG Bulk,9
+JP-091,59,1,0,TCG Bulk,9
+JP-092,59,7,0,TCG Bulk,9
+JP-095,59,9,0,TCG Bulk,9
+JP-096,59,0,0,TCG Bulk,9
+JP-097,59,5,1,TCG Bulk,9
+JP-099,59,8,0,TCG Bulk,9
+JP-100,59,11,0,TCG Bulk,9
+EN-008,59,0,0,TCG Bulk,10
+EN-009,59,0,0,TCG Bulk,10
+EN-016,1,0,0,TCG Bulk,10
+EN-020,59,4,0,TCG Bulk,10
+EN-021,59,6,0,TCG Bulk,10
+EN-022,59,2,0,TCG Bulk,10
+EN-023,59,1,0,TCG Bulk,10
+EN-024,59,6,0,TCG Bulk,10
+EN-025,59,6,0,TCG Bulk,10
+EN-026,59,6,0,TCG Bulk,10
+EN-027,59,2,0,TCG Bulk,10
+EN-028,59,1,0,TCG Bulk,10
+EN-029,59,2,0,TCG Bulk,10
+EN-030,59,1,0,TCG Bulk,10
+EN-031,59,1,1,TCG Bulk,10
+EN-032,59,0,0,TCG Bulk,10
+EN-033,59,16,0,TCG Bulk,10
+EN-034,59,12,0,TCG Bulk,10
+EN-035,59,0,0,TCG Bulk,10
+EN-036,59,5,0,TCG Bulk,10
+EN-037,59,1,0,TCG Bulk,10
+EN-038,59,1,0,TCG Bulk,10
+EN-039,59,2,0,TCG Bulk,10
+EN-040,59,8,0,TCG Bulk,10
+EN-041,59,22,0,TCG Bulk,10
+EN-042,59,18,0,TCG Bulk,10
+EN-043,59,9,2,TCG Bulk,10
+EN-044,59,0,0,TCG Bulk,10
+EN-045,59,3,0,TCG Bulk,10
+EN-046,59,0,0,TCG Bulk,10
+EN-050,4,0,0,TCG Bulk,10
+EN-053,59,11,0,TCG Bulk,10
+EN-054,38,12,0,TCG Bulk,10
+EN-057,59,6,0,TCG Bulk,10
+EN-058,59,3,0,TCG Bulk,10
+EN-059,59,24,0,TCG Bulk,10
+EN-060,59,2,0,TCG Bulk,10
+EN-061,59,9,0,TCG Bulk,10
+EN-062,59,4,0,TCG Bulk,10
+EN-063,59,15,0,TCG Bulk,10
+EN-064,59,14,0,TCG Bulk,10
+EN-065,59,10,0,TCG Bulk,10
+EN-066,59,2,0,TCG Bulk,10
+EN-067,59,12,0,TCG Bulk,10
+EN-068,28,5,0,TCG Bulk,10
+EN-069,59,4,1,TCG Bulk,10
+EN-070,59,14,0,TCG Bulk,10
+EN-071,59,17,0,TCG Bulk,10
+EN-072,59,15,0,TCG Bulk,10
+EN-073,59,17,0,TCG Bulk,10
+EN-074,59,4,0,TCG Bulk,10
+EN-075,59,31,0,TCG Bulk,10
+EN-076,59,26,0,TCG Bulk,10
+EN-077,59,43,0,TCG Bulk,10
+EN-078,59,37,0,TCG Bulk,10
+EN-079,59,29,0,TCG Bulk,10
+EN-081,59,32,0,TCG Bulk,10
+EN-090,59,2,0,TCG Bulk,10
+EN-094,59,27,0,TCG Bulk,10
+EN-095,16,2,0,TCG Bulk,10
+EN-097,59,4,0,TCG Bulk,10
+EN-100,53,20,0,TCG Bulk,10
+JP-001,59,1,0,TCG Bulk,10
+JP-002,59,2,0,TCG Bulk,10
+JP-003,59,3,0,TCG Bulk,10
+JP-004,26,1,0,TCG Bulk,10
+JP-005,59,3,0,TCG Bulk,10
+JP-006,21,0,0,TCG Bulk,10
+JP-007,59,0,0,TCG Bulk,10
+JP-008,59,0,0,TCG Bulk,10
+JP-009,59,0,0,TCG Bulk,10
+JP-013,39,7,0,TCG Bulk,10
+JP-016,59,0,0,TCG Bulk,10
+JP-019,29,1,0,TCG Bulk,10
+JP-020,59,1,0,TCG Bulk,10
+JP-021,59,2,0,TCG Bulk,10
+JP-023,59,0,0,TCG Bulk,10
+JP-024,59,0,0,TCG Bulk,10
+JP-025,59,4,0,TCG Bulk,10
+JP-026,59,1,0,TCG Bulk,10
+JP-027,59,1,1,TCG Bulk,10
+JP-028,59,0,0,TCG Bulk,10
+JP-029,59,1,1,TCG Bulk,10
+JP-030,59,0,0,TCG Bulk,10
+JP-031,59,0,0,TCG Bulk,10
+JP-032,59,0,0,TCG Bulk,10
+JP-033,59,6,0,TCG Bulk,10
+JP-034,59,7,1,TCG Bulk,10
+JP-035,59,5,0,TCG Bulk,10
+JP-036,59,10,0,TCG Bulk,10
+JP-037,59,5,0,TCG Bulk,10
+JP-038,59,2,2,TCG Bulk,10
+JP-039,59,1,0,TCG Bulk,10
+JP-040,59,8,0,TCG Bulk,10
+JP-041,59,18,0,TCG Bulk,10
+JP-042,59,13,1,TCG Bulk,10
+JP-043,59,7,1,TCG Bulk,10
+JP-044,59,2,0,TCG Bulk,10
+JP-045,59,5,0,TCG Bulk,10
+JP-046,59,6,3,TCG Bulk,10
+JP-047,59,22,0,TCG Bulk,10
+JP-048,59,26,0,TCG Bulk,10
+JP-049,59,10,0,TCG Bulk,10
+JP-050,59,13,0,TCG Bulk,10
+JP-051,59,36,0,TCG Bulk,10
+JP-052,59,20,0,TCG Bulk,10
+JP-053,59,12,3,TCG Bulk,10
+JP-054,59,22,0,TCG Bulk,10
+JP-055,59,17,0,TCG Bulk,10
+JP-056,59,30,0,TCG Bulk,10
+JP-057,59,9,0,TCG Bulk,10
+JP-058,59,5,1,TCG Bulk,10
+JP-059,59,29,0,TCG Bulk,10
+JP-060,59,3,1,TCG Bulk,10
+JP-061,59,16,0,TCG Bulk,10
+JP-062,59,9,1,TCG Bulk,10
+JP-063,59,11,0,TCG Bulk,10
+JP-064,59,13,0,TCG Bulk,10
+JP-065,59,17,1,TCG Bulk,10
+JP-066,59,4,1,TCG Bulk,10
+JP-067,59,18,2,TCG Bulk,10
+JP-068,59,20,0,TCG Bulk,10
+JP-069,59,4,1,TCG Bulk,10
+JP-070,59,10,1,TCG Bulk,10
+JP-071,59,14,2,TCG Bulk,10
+JP-072,59,9,2,TCG Bulk,10
+JP-073,59,5,0,TCG Bulk,10
+JP-074,59,3,2,TCG Bulk,10
+JP-075,59,24,0,TCG Bulk,10
+JP-076,59,17,0,TCG Bulk,10
+JP-077,59,19,1,TCG Bulk,10
+JP-078,59,22,0,TCG Bulk,10
+JP-079,59,19,0,TCG Bulk,10
+JP-080,59,27,0,TCG Bulk,10
+JP-081,59,23,0,TCG Bulk,10
+JP-086,59,32,0,TCG Bulk,10
+JP-088,34,8,0,TCG Bulk,10
+JP-089,59,26,0,TCG Bulk,10
+JP-090,59,10,0,TCG Bulk,10
+JP-092,56,15,0,TCG Bulk,10
+JP-095,59,26,0,TCG Bulk,10
+JP-097,22,2,0,TCG Bulk,10
+JP-099,59,25,1,TCG Bulk,10
+JP-100,59,27,0,TCG Bulk,10
+EN-001,350,12,0,Value,9
+EN-002,350,14,1,Value,9
+EN-003,350,23,0,Value,9
+EN-004,150,8,0,Value,9
+EN-005,350,12,1,Value,9
+EN-006,350,16,0,Value,9
+EN-007,350,14,0,Value,9
+EN-008,350,0,0,Value,9
+EN-009,350,0,0,Value,9
+EN-013,214,20,0,Value,9
+EN-014,14,0,0,Value,9
+EN-016,350,75,8,Value,9
+EN-019,290,41,0,Value,9
+EN-020,350,29,0,Value,9
+EN-021,350,49,0,Value,9
+EN-022,350,12,0,Value,9
+EN-023,350,9,0,Value,9
+EN-024,350,28,0,Value,9
+EN-025,350,55,0,Value,9
+EN-026,350,7,0,Value,9
+EN-027,350,12,0,Value,9
+EN-028,350,13,0,Value,9
+EN-029,350,6,1,Value,9
+EN-030,350,6,0,Value,9
+EN-031,350,5,0,Value,9
+EN-032,350,2,0,Value,9
+EN-033,350,56,0,Value,9
+EN-034,350,25,0,Value,9
+EN-035,350,20,0,Value,9
+EN-036,350,59,0,Value,9
+EN-037,350,20,0,Value,9
+EN-038,350,15,0,Value,9
+EN-039,350,35,0,Value,9
+EN-040,350,63,1,Value,9
+EN-041,350,113,0,Value,9
+EN-042,350,67,0,Value,9
+EN-043,350,50,0,Value,9
+EN-044,350,15,0,Value,9
+EN-045,350,19,0,Value,9
+EN-046,350,23,0,Value,9
+EN-047,350,106,0,Value,9
+EN-048,350,152,1,Value,9
+EN-049,350,117,0,Value,9
+EN-050,350,102,0,Value,9
+EN-051,335,123,3,Value,9
+EN-052,350,156,0,Value,9
+EN-053,350,108,0,Value,9
+EN-054,350,166,0,Value,9
+EN-055,350,132,0,Value,9
+EN-056,350,158,0,Value,9
+EN-057,350,30,0,Value,9
+EN-058,350,29,0,Value,9
+EN-059,350,119,0,Value,9
+EN-060,350,34,0,Value,9
+EN-061,350,96,0,Value,9
+EN-062,350,47,0,Value,9
+EN-063,350,86,0,Value,9
+EN-064,350,106,0,Value,9
+EN-065,350,108,0,Value,9
+EN-066,350,28,0,Value,9
+EN-067,350,99,1,Value,9
+EN-068,350,100,0,Value,9
+EN-069,350,19,0,Value,9
+EN-070,350,105,0,Value,9
+EN-071,350,136,0,Value,9
+EN-072,350,57,0,Value,9
+EN-073,350,92,0,Value,9
+EN-074,350,36,0,Value,9
+EN-075,350,127,0,Value,9
+EN-076,350,134,0,Value,9
+EN-077,350,139,0,Value,9
+EN-078,350,134,0,Value,9
+EN-079,350,141,0,Value,9
+EN-080,350,132,1,Value,9
+EN-081,350,116,0,Value,9
+EN-082,208,92,0,Value,9
+EN-083,343,161,14,Value,9
+EN-084,350,138,0,Value,9
+EN-086,222,105,1,Value,9
+EN-087,314,106,4,Value,9
+EN-088,350,143,5,Value,9
+EN-089,350,124,4,Value,9
+EN-090,350,27,0,Value,9
+EN-091,197,25,1,Value,9
+EN-092,345,104,2,Value,9
+EN-093,350,111,4,Value,9
+EN-094,350,143,0,Value,9
+EN-095,350,61,2,Value,9
+EN-096,350,51,0,Value,9
+EN-097,350,40,0,Value,9
+EN-098,350,159,2,Value,9
+EN-099,345,104,5,Value,9
+EN-100,350,167,0,Value,9
+JP-001,350,3,0,Value,9
+JP-002,350,3,1,Value,9
+JP-003,350,5,1,Value,9
+JP-004,350,5,0,Value,9
+JP-005,350,4,1,Value,9
+JP-006,350,1,0,Value,9
+JP-007,350,2,0,Value,9
+JP-008,350,0,0,Value,9
+JP-009,350,0,0,Value,9
+JP-011,267,36,0,Value,9
+JP-012,309,45,0,Value,9
+JP-013,350,57,4,Value,9
+JP-014,350,43,0,Value,9
+JP-015,350,37,0,Value,9
+JP-016,350,7,0,Value,9
+JP-017,285,47,0,Value,9
+JP-018,258,38,0,Value,9
+JP-019,350,30,1,Value,9
+JP-020,350,1,0,Value,9
+JP-021,350,5,1,Value,9
+JP-022,133,0,0,Value,9
+JP-023,350,0,0,Value,9
+JP-024,350,4,0,Value,9
+JP-025,350,10,1,Value,9
+JP-026,350,0,0,Value,9
+JP-027,350,1,0,Value,9
+JP-028,350,0,0,Value,9
+JP-029,350,2,0,Value,9
+JP-030,350,0,0,Value,9
+JP-031,350,0,0,Value,9
+JP-032,350,6,0,Value,9
+JP-033,350,5,0,Value,9
+JP-034,350,1,0,Value,9
+JP-035,350,2,0,Value,9
+JP-036,350,16,0,Value,9
+JP-037,350,3,0,Value,9
+JP-038,350,0,0,Value,9
+JP-039,350,2,0,Value,9
+JP-040,350,8,0,Value,9
+JP-041,350,25,0,Value,9
+JP-042,350,8,0,Value,9
+JP-043,350,11,0,Value,9
+JP-044,350,5,0,Value,9
+JP-045,350,7,0,Value,9
+JP-046,350,4,0,Value,9
+JP-047,350,32,0,Value,9
+JP-048,350,41,0,Value,9
+JP-049,350,13,1,Value,9
+JP-050,350,11,0,Value,9
+JP-051,350,82,0,Value,9
+JP-052,350,42,0,Value,9
+JP-053,350,5,0,Value,9
+JP-054,350,75,0,Value,9
+JP-055,350,73,0,Value,9
+JP-056,350,78,0,Value,9
+JP-057,350,1,0,Value,9
+JP-058,350,6,0,Value,9
+JP-059,350,66,0,Value,9
+JP-060,350,3,0,Value,9
+JP-061,350,14,0,Value,9
+JP-062,350,11,0,Value,9
+JP-063,350,14,0,Value,9
+JP-064,350,16,0,Value,9
+JP-065,350,8,0,Value,9
+JP-066,350,0,0,Value,9
+JP-067,350,12,0,Value,9
+JP-068,350,10,0,Value,9
+JP-069,350,0,0,Value,9
+JP-070,350,4,0,Value,9
+JP-071,350,3,0,Value,9
+JP-072,350,5,0,Value,9
+JP-073,350,1,0,Value,9
+JP-074,350,2,0,Value,9
+JP-075,350,33,0,Value,9
+JP-076,350,29,0,Value,9
+JP-077,350,24,0,Value,9
+JP-078,350,44,2,Value,9
+JP-079,350,42,0,Value,9
+JP-080,350,66,1,Value,9
+JP-081,350,31,2,Value,9
+JP-082,325,59,0,Value,9
+JP-083,350,56,0,Value,9
+JP-084,350,21,0,Value,9
+JP-086,350,94,0,Value,9
+JP-087,43,2,1,Value,9
+JP-088,350,51,0,Value,9
+JP-089,350,54,4,Value,9
+JP-090,350,57,2,Value,9
+JP-091,322,2,0,Value,9
+JP-092,323,44,2,Value,9
+JP-095,350,73,0,Value,9
+JP-096,258,0,0,Value,9
+JP-097,350,27,1,Value,9
+JP-098,209,5,0,Value,9
+JP-099,350,44,1,Value,9
+JP-100,350,68,0,Value,9
+EN-002,226,0,0,Value,10
+EN-005,71,0,0,Value,10
+EN-006,93,0,0,Value,10
+EN-007,15,0,0,Value,10
+EN-008,350,0,0,Value,10
+EN-009,350,0,0,Value,10
+EN-016,259,37,0,Value,10
+EN-020,350,25,0,Value,10
+EN-021,335,31,0,Value,10
+EN-022,350,20,0,Value,10
+EN-023,350,7,0,Value,10
+EN-024,350,35,0,Value,10
+EN-025,350,41,0,Value,10
+EN-026,350,15,0,Value,10
+EN-027,325,15,0,Value,10
+EN-028,350,13,0,Value,10
+EN-029,350,11,0,Value,10
+EN-030,350,6,1,Value,10
+EN-031,350,7,1,Value,10
+EN-032,350,3,0,Value,10
+EN-033,350,89,2,Value,10
+EN-034,350,66,3,Value,10
+EN-035,350,7,1,Value,10
+EN-036,350,48,0,Value,10
+EN-037,350,9,1,Value,10
+EN-038,350,17,0,Value,10
+EN-039,350,28,2,Value,10
+EN-040,350,65,1,Value,10
+EN-041,350,114,0,Value,10
+EN-042,350,90,1,Value,10
+EN-043,350,47,14,Value,10
+EN-044,350,2,1,Value,10
+EN-045,350,17,4,Value,10
+EN-046,308,0,0,Value,10
+EN-047,273,42,0,Value,10
+EN-048,214,53,0,Value,10
+EN-049,279,45,0,Value,10
+EN-050,277,41,0,Value,10
+EN-052,350,121,0,Value,10
+EN-053,350,67,0,Value,10
+EN-054,302,122,0,Value,10
+EN-055,301,111,0,Value,10
+EN-056,350,157,0,Value,10
+EN-057,350,23,3,Value,10
+EN-058,350,27,3,Value,10
+EN-059,310,118,0,Value,10
+EN-060,350,33,1,Value,10
+EN-061,350,61,0,Value,10
+EN-062,350,25,4,Value,10
+EN-063,350,75,0,Value,10
+EN-064,350,70,0,Value,10
+EN-065,350,78,0,Value,10
+EN-066,350,15,2,Value,10
+EN-067,350,69,0,Value,10
+EN-068,350,77,0,Value,10
+EN-069,350,11,4,Value,10
+EN-070,350,102,0,Value,10
+EN-071,350,123,0,Value,10
+EN-072,350,66,0,Value,10
+EN-073,350,83,0,Value,10
+EN-074,350,32,5,Value,10
+EN-075,350,129,0,Value,10
+EN-076,350,140,0,Value,10
+EN-077,350,152,0,Value,10
+EN-078,350,144,0,Value,10
+EN-079,350,124,0,Value,10
+EN-080,301,118,0,Value,10
+EN-081,350,138,0,Value,10
+EN-088,67,14,0,Value,10
+EN-089,150,39,0,Value,10
+EN-090,350,17,1,Value,10
+EN-092,35,10,0,Value,10
+EN-093,25,8,0,Value,10
+EN-094,350,145,0,Value,10
+EN-095,237,38,0,Value,10
+EN-096,4,0,0,Value,10
+EN-097,350,49,0,Value,10
+EN-098,208,90,0,Value,10
+EN-100,297,118,0,Value,10
+JP-001,268,7,0,Value,10
+JP-002,316,3,0,Value,10
+JP-003,322,4,0,Value,10
+JP-004,197,14,0,Value,10
+JP-005,270,5,0,Value,10
+JP-006,278,2,0,Value,10
+JP-007,275,1,0,Value,10
+JP-008,350,1,1,Value,10
+JP-009,350,0,0,Value,10
+JP-013,227,57,0,Value,10
+JP-014,98,3,0,Value,10
+JP-015,23,0,0,Value,10
+JP-016,265,1,0,Value,10
+JP-017,15,0,0,Value,10
+JP-019,271,11,0,Value,10
+JP-020,331,4,1,Value,10
+JP-021,350,18,2,Value,10
+JP-022,133,3,0,Value,10
+JP-023,350,0,0,Value,10
+JP-024,350,5,1,Value,10
+JP-025,350,19,3,Value,10
+JP-026,350,3,0,Value,10
+JP-027,350,8,2,Value,10
+JP-028,350,1,1,Value,10
+JP-029,350,10,1,Value,10
+JP-030,350,1,0,Value,10
+JP-031,350,1,0,Value,10
+JP-032,350,9,1,Value,10
+JP-033,350,35,3,Value,10
+JP-034,350,22,2,Value,10
+JP-035,350,13,0,Value,10
+JP-036,350,33,5,Value,10
+JP-037,350,16,1,Value,10
+JP-038,350,9,2,Value,10
+JP-039,350,9,5,Value,10
+JP-040,350,45,4,Value,10
+JP-041,350,93,5,Value,10
+JP-042,350,65,2,Value,10
+JP-043,350,32,2,Value,10
+JP-044,350,12,0,Value,10
+JP-045,350,29,2,Value,10
+JP-046,350,21,2,Value,10
+JP-047,350,123,4,Value,10
+JP-048,350,160,4,Value,10
+JP-049,350,79,5,Value,10
+JP-050,350,72,9,Value,10
+JP-051,350,115,0,Value,10
+JP-052,350,130,6,Value,10
+JP-053,350,42,0,Value,10
+JP-054,350,127,5,Value,10
+JP-055,350,117,6,Value,10
+JP-056,350,151,4,Value,10
+JP-057,350,39,0,Value,10
+JP-058,350,32,0,Value,10
+JP-059,350,125,5,Value,10
+JP-060,350,15,0,Value,10
+JP-061,350,75,6,Value,10
+JP-062,350,44,1,Value,10
+JP-063,350,65,4,Value,10
+JP-064,350,97,8,Value,10
+JP-065,350,92,4,Value,10
+JP-066,350,14,3,Value,10
+JP-067,350,103,2,Value,10
+JP-068,350,113,17,Value,10
+JP-069,350,23,1,Value,10
+JP-070,350,46,5,Value,10
+JP-071,350,53,7,Value,10
+JP-072,350,22,2,Value,10
+JP-073,350,31,6,Value,10
+JP-074,350,10,0,Value,10
+JP-075,350,116,3,Value,10
+JP-076,350,117,3,Value,10
+JP-077,350,107,1,Value,10
+JP-078,350,117,5,Value,10
+JP-079,350,110,13,Value,10
+JP-080,350,159,1,Value,10
+JP-081,350,130,3,Value,10
+JP-082,218,70,0,Value,10
+JP-083,262,89,0,Value,10
+JP-084,350,115,0,Value,10
+JP-086,350,101,0,Value,10
+JP-088,264,69,0,Value,10
+JP-089,322,86,0,Value,10
+JP-090,213,35,0,Value,10
+JP-091,150,11,0,Value,10
+JP-092,152,27,0,Value,10
+JP-095,347,139,15,Value,10
+JP-096,70,0,0,Value,10
+JP-097,149,21,0,Value,10
+JP-099,350,138,11,Value,10
+JP-100,350,143,14,Value,10
+EN-001,334,12,0,Value Bulk,9
+EN-002,334,14,0,Value Bulk,9
+EN-003,334,23,0,Value Bulk,9
+EN-004,150,8,0,Value Bulk,9
+EN-005,334,12,0,Value Bulk,9
+EN-006,334,15,0,Value Bulk,9
+EN-007,334,13,0,Value Bulk,9
+EN-008,334,0,0,Value Bulk,9
+EN-009,334,0,0,Value Bulk,9
+EN-013,214,20,0,Value Bulk,9
+EN-014,14,0,0,Value Bulk,9
+EN-016,334,72,5,Value Bulk,9
+EN-019,290,41,0,Value Bulk,9
+EN-020,334,26,0,Value Bulk,9
+EN-021,334,45,1,Value Bulk,9
+EN-022,334,9,1,Value Bulk,9
+EN-023,334,8,0,Value Bulk,9
+EN-024,334,25,1,Value Bulk,9
+EN-025,334,54,1,Value Bulk,9
+EN-026,334,6,0,Value Bulk,9
+EN-027,334,12,2,Value Bulk,9
+EN-028,334,13,0,Value Bulk,9
+EN-029,334,5,1,Value Bulk,9
+EN-030,334,3,0,Value Bulk,9
+EN-031,334,5,0,Value Bulk,9
+EN-032,334,2,0,Value Bulk,9
+EN-033,334,51,0,Value Bulk,9
+EN-034,334,24,0,Value Bulk,9
+EN-035,334,18,0,Value Bulk,9
+EN-036,334,56,0,Value Bulk,9
+EN-037,334,19,0,Value Bulk,9
+EN-038,334,13,0,Value Bulk,9
+EN-039,334,33,0,Value Bulk,9
+EN-040,334,60,1,Value Bulk,9
+EN-041,334,105,0,Value Bulk,9
+EN-042,334,65,0,Value Bulk,9
+EN-043,334,47,1,Value Bulk,9
+EN-044,334,13,0,Value Bulk,9
+EN-045,334,17,0,Value Bulk,9
+EN-046,334,22,0,Value Bulk,9
+EN-047,334,102,0,Value Bulk,9
+EN-048,334,143,1,Value Bulk,9
+EN-049,334,112,0,Value Bulk,9
+EN-050,334,97,0,Value Bulk,9
+EN-051,334,123,2,Value Bulk,9
+EN-052,334,152,0,Value Bulk,9
+EN-053,334,106,0,Value Bulk,9
+EN-054,334,160,0,Value Bulk,9
+EN-055,334,122,0,Value Bulk,9
+EN-056,334,158,0,Value Bulk,9
+EN-057,334,29,0,Value Bulk,9
+EN-058,334,26,0,Value Bulk,9
+EN-059,334,111,0,Value Bulk,9
+EN-060,334,32,0,Value Bulk,9
+EN-061,334,91,0,Value Bulk,9
+EN-062,334,46,0,Value Bulk,9
+EN-063,334,85,0,Value Bulk,9
+EN-064,334,100,0,Value Bulk,9
+EN-065,334,103,0,Value Bulk,9
+EN-066,334,27,0,Value Bulk,9
+EN-067,334,96,2,Value Bulk,9
+EN-068,334,95,0,Value Bulk,9
+EN-069,334,18,0,Value Bulk,9
+EN-070,334,101,0,Value Bulk,9
+EN-071,334,130,0,Value Bulk,9
+EN-072,334,52,0,Value Bulk,9
+EN-073,334,91,0,Value Bulk,9
+EN-074,334,31,0,Value Bulk,9
+EN-075,334,119,0,Value Bulk,9
+EN-076,334,130,0,Value Bulk,9
+EN-077,334,133,0,Value Bulk,9
+EN-078,334,126,0,Value Bulk,9
+EN-079,334,137,0,Value Bulk,9
+EN-080,334,129,0,Value Bulk,9
+EN-081,334,112,0,Value Bulk,9
+EN-082,208,92,0,Value Bulk,9
+EN-083,327,153,12,Value Bulk,9
+EN-084,334,131,0,Value Bulk,9
+EN-086,222,105,1,Value Bulk,9
+EN-087,314,106,6,Value Bulk,9
+EN-088,334,135,7,Value Bulk,9
+EN-089,334,119,7,Value Bulk,9
+EN-090,334,27,9,Value Bulk,9
+EN-091,197,25,0,Value Bulk,9
+EN-092,329,100,2,Value Bulk,9
+EN-093,334,107,4,Value Bulk,9
+EN-094,334,138,0,Value Bulk,9
+EN-095,334,57,5,Value Bulk,9
+EN-096,334,48,0,Value Bulk,9
+EN-097,334,35,3,Value Bulk,9
+EN-098,334,150,1,Value Bulk,9
+EN-099,330,98,5,Value Bulk,9
+EN-100,334,158,3,Value Bulk,9
+JP-001,334,3,2,Value Bulk,9
+JP-002,334,3,0,Value Bulk,9
+JP-003,334,5,0,Value Bulk,9
+JP-004,334,5,0,Value Bulk,9
+JP-005,334,4,1,Value Bulk,9
+JP-006,334,1,0,Value Bulk,9
+JP-007,334,2,0,Value Bulk,9
+JP-008,334,0,0,Value Bulk,9
+JP-009,334,0,0,Value Bulk,9
+JP-011,267,36,0,Value Bulk,9
+JP-012,309,45,0,Value Bulk,9
+JP-013,334,53,5,Value Bulk,9
+JP-014,334,40,0,Value Bulk,9
+JP-015,334,36,0,Value Bulk,9
+JP-016,334,6,1,Value Bulk,9
+JP-017,285,47,0,Value Bulk,9
+JP-018,258,38,0,Value Bulk,9
+JP-019,334,28,0,Value Bulk,9
+JP-020,334,1,0,Value Bulk,9
+JP-021,334,4,0,Value Bulk,9
+JP-022,117,0,0,Value Bulk,9
+JP-023,334,0,0,Value Bulk,9
+JP-024,334,4,1,Value Bulk,9
+JP-025,334,10,2,Value Bulk,9
+JP-026,334,0,0,Value Bulk,9
+JP-027,334,0,0,Value Bulk,9
+JP-028,334,0,0,Value Bulk,9
+JP-029,334,2,0,Value Bulk,9
+JP-030,334,0,0,Value Bulk,9
+JP-031,334,0,0,Value Bulk,9
+JP-032,334,6,0,Value Bulk,9
+JP-033,334,5,0,Value Bulk,9
+JP-034,334,1,0,Value Bulk,9
+JP-035,334,2,0,Value Bulk,9
+JP-036,334,16,2,Value Bulk,9
+JP-037,334,3,0,Value Bulk,9
+JP-038,334,0,0,Value Bulk,9
+JP-039,334,2,0,Value Bulk,9
+JP-040,334,8,0,Value Bulk,9
+JP-041,334,25,0,Value Bulk,9
+JP-042,334,8,0,Value Bulk,9
+JP-043,334,11,0,Value Bulk,9
+JP-044,334,5,0,Value Bulk,9
+JP-045,334,7,0,Value Bulk,9
+JP-046,334,3,0,Value Bulk,9
+JP-047,334,29,0,Value Bulk,9
+JP-048,334,39,1,Value Bulk,9
+JP-049,334,12,0,Value Bulk,9
+JP-050,334,11,0,Value Bulk,9
+JP-051,334,78,0,Value Bulk,9
+JP-052,334,40,0,Value Bulk,9
+JP-053,334,4,0,Value Bulk,9
+JP-054,334,68,1,Value Bulk,9
+JP-055,334,67,0,Value Bulk,9
+JP-056,334,77,0,Value Bulk,9
+JP-057,334,1,0,Value Bulk,9
+JP-058,334,5,0,Value Bulk,9
+JP-059,334,62,0,Value Bulk,9
+JP-060,334,2,0,Value Bulk,9
+JP-061,334,13,0,Value Bulk,9
+JP-062,334,11,0,Value Bulk,9
+JP-063,334,14,0,Value Bulk,9
+JP-064,334,16,1,Value Bulk,9
+JP-065,334,8,0,Value Bulk,9
+JP-066,334,0,0,Value Bulk,9
+JP-067,334,12,0,Value Bulk,9
+JP-068,334,10,0,Value Bulk,9
+JP-069,334,0,0,Value Bulk,9
+JP-070,334,4,0,Value Bulk,9
+JP-071,334,3,0,Value Bulk,9
+JP-072,334,4,0,Value Bulk,9
+JP-073,334,1,0,Value Bulk,9
+JP-074,334,1,0,Value Bulk,9
+JP-075,334,32,0,Value Bulk,9
+JP-076,334,28,0,Value Bulk,9
+JP-077,334,24,0,Value Bulk,9
+JP-078,334,40,3,Value Bulk,9
+JP-079,334,41,0,Value Bulk,9
+JP-080,334,63,0,Value Bulk,9
+JP-081,334,29,1,Value Bulk,9
+JP-082,325,59,0,Value Bulk,9
+JP-083,334,53,2,Value Bulk,9
+JP-084,334,21,0,Value Bulk,9
+JP-086,334,93,0,Value Bulk,9
+JP-087,43,2,0,Value Bulk,9
+JP-088,334,47,1,Value Bulk,9
+JP-089,334,52,2,Value Bulk,9
+JP-090,334,55,1,Value Bulk,9
+JP-091,322,2,0,Value Bulk,9
+JP-092,323,44,3,Value Bulk,9
+JP-095,334,68,0,Value Bulk,9
+JP-096,258,0,0,Value Bulk,9
+JP-097,334,25,2,Value Bulk,9
+JP-098,209,5,0,Value Bulk,9
+JP-099,334,43,0,Value Bulk,9
+JP-100,334,66,0,Value Bulk,9
+EN-002,226,0,0,Value Bulk,10
+EN-005,71,0,0,Value Bulk,10
+EN-006,93,0,0,Value Bulk,10
+EN-007,15,0,0,Value Bulk,10
+EN-008,334,0,0,Value Bulk,10
+EN-009,334,0,0,Value Bulk,10
+EN-016,259,37,0,Value Bulk,10
+EN-020,334,24,0,Value Bulk,10
+EN-021,334,31,0,Value Bulk,10
+EN-022,334,19,0,Value Bulk,10
+EN-023,334,7,1,Value Bulk,10
+EN-024,334,32,0,Value Bulk,10
+EN-025,334,39,0,Value Bulk,10
+EN-026,334,15,0,Value Bulk,10
+EN-027,325,15,0,Value Bulk,10
+EN-028,334,8,0,Value Bulk,10
+EN-029,334,11,0,Value Bulk,10
+EN-030,334,6,1,Value Bulk,10
+EN-031,334,6,2,Value Bulk,10
+EN-032,334,3,0,Value Bulk,10
+EN-033,334,86,0,Value Bulk,10
+EN-034,334,65,4,Value Bulk,10
+EN-035,334,7,2,Value Bulk,10
+EN-036,334,48,0,Value Bulk,10
+EN-037,334,7,0,Value Bulk,10
+EN-038,334,16,0,Value Bulk,10
+EN-039,334,27,1,Value Bulk,10
+EN-040,334,62,0,Value Bulk,10
+EN-041,334,107,0,Value Bulk,10
+EN-042,334,85,0,Value Bulk,10
+EN-043,334,45,7,Value Bulk,10
+EN-044,334,2,1,Value Bulk,10
+EN-045,334,15,0,Value Bulk,10
+EN-046,308,0,0,Value Bulk,10
+EN-047,273,42,0,Value Bulk,10
+EN-048,214,53,0,Value Bulk,10
+EN-049,279,45,0,Value Bulk,10
+EN-050,277,41,0,Value Bulk,10
+EN-052,334,119,0,Value Bulk,10
+EN-053,334,63,0,Value Bulk,10
+EN-054,302,122,0,Value Bulk,10
+EN-055,301,111,0,Value Bulk,10
+EN-056,334,150,0,Value Bulk,10
+EN-057,334,22,1,Value Bulk,10
+EN-058,334,27,1,Value Bulk,10
+EN-059,310,118,0,Value Bulk,10
+EN-060,334,30,1,Value Bulk,10
+EN-061,334,60,0,Value Bulk,10
+EN-062,334,25,0,Value Bulk,10
+EN-063,334,75,0,Value Bulk,10
+EN-064,334,67,0,Value Bulk,10
+EN-065,334,74,0,Value Bulk,10
+EN-066,334,12,0,Value Bulk,10
+EN-067,334,64,0,Value Bulk,10
+EN-068,334,75,0,Value Bulk,10
+EN-069,334,11,4,Value Bulk,10
+EN-070,334,96,0,Value Bulk,10
+EN-071,334,113,0,Value Bulk,10
+EN-072,334,62,0,Value Bulk,10
+EN-073,334,81,0,Value Bulk,10
+EN-074,334,30,2,Value Bulk,10
+EN-075,334,126,0,Value Bulk,10
+EN-076,334,137,0,Value Bulk,10
+EN-077,334,141,0,Value Bulk,10
+EN-078,334,140,0,Value Bulk,10
+EN-079,334,120,0,Value Bulk,10
+EN-080,301,118,0,Value Bulk,10
+EN-081,334,127,0,Value Bulk,10
+EN-088,67,14,0,Value Bulk,10
+EN-089,150,39,0,Value Bulk,10
+EN-090,334,16,0,Value Bulk,10
+EN-092,35,10,0,Value Bulk,10
+EN-093,25,8,0,Value Bulk,10
+EN-094,334,136,0,Value Bulk,10
+EN-095,237,38,0,Value Bulk,10
+EN-096,4,0,0,Value Bulk,10
+EN-097,334,46,0,Value Bulk,10
+EN-098,208,90,0,Value Bulk,10
+EN-100,297,118,0,Value Bulk,10
+JP-001,268,7,0,Value Bulk,10
+JP-002,316,3,0,Value Bulk,10
+JP-003,322,4,0,Value Bulk,10
+JP-004,197,14,0,Value Bulk,10
+JP-005,270,5,0,Value Bulk,10
+JP-006,278,2,0,Value Bulk,10
+JP-007,268,1,0,Value Bulk,10
+JP-008,334,1,0,Value Bulk,10
+JP-009,334,0,0,Value Bulk,10
+JP-013,227,57,0,Value Bulk,10
+JP-014,98,3,0,Value Bulk,10
+JP-015,23,0,0,Value Bulk,10
+JP-016,265,1,0,Value Bulk,10
+JP-017,15,0,0,Value Bulk,10
+JP-019,271,11,0,Value Bulk,10
+JP-020,315,4,0,Value Bulk,10
+JP-021,334,16,0,Value Bulk,10
+JP-022,117,3,1,Value Bulk,10
+JP-023,334,0,0,Value Bulk,10
+JP-024,334,3,1,Value Bulk,10
+JP-025,334,19,0,Value Bulk,10
+JP-026,334,3,1,Value Bulk,10
+JP-027,334,8,2,Value Bulk,10
+JP-028,334,1,1,Value Bulk,10
+JP-029,334,10,1,Value Bulk,10
+JP-030,334,1,1,Value Bulk,10
+JP-031,334,1,0,Value Bulk,10
+JP-032,334,9,0,Value Bulk,10
+JP-033,334,32,4,Value Bulk,10
+JP-034,334,22,4,Value Bulk,10
+JP-035,334,13,0,Value Bulk,10
+JP-036,334,33,5,Value Bulk,10
+JP-037,334,15,4,Value Bulk,10
+JP-038,334,9,1,Value Bulk,10
+JP-039,334,9,1,Value Bulk,10
+JP-040,334,44,0,Value Bulk,10
+JP-041,334,87,4,Value Bulk,10
+JP-042,334,63,6,Value Bulk,10
+JP-043,334,30,3,Value Bulk,10
+JP-044,334,12,5,Value Bulk,10
+JP-045,334,27,3,Value Bulk,10
+JP-046,334,20,4,Value Bulk,10
+JP-047,334,119,8,Value Bulk,10
+JP-048,334,156,1,Value Bulk,10
+JP-049,334,73,6,Value Bulk,10
+JP-050,334,68,7,Value Bulk,10
+JP-051,334,114,0,Value Bulk,10
+JP-052,334,127,2,Value Bulk,10
+JP-053,334,42,9,Value Bulk,10
+JP-054,334,117,1,Value Bulk,10
+JP-055,334,116,6,Value Bulk,10
+JP-056,334,145,1,Value Bulk,10
+JP-057,334,38,3,Value Bulk,10
+JP-058,334,31,1,Value Bulk,10
+JP-059,334,117,1,Value Bulk,10
+JP-060,334,12,1,Value Bulk,10
+JP-061,334,74,9,Value Bulk,10
+JP-062,334,43,3,Value Bulk,10
+JP-063,334,61,7,Value Bulk,10
+JP-064,334,95,14,Value Bulk,10
+JP-065,334,88,14,Value Bulk,10
+JP-066,334,13,3,Value Bulk,10
+JP-067,334,99,14,Value Bulk,10
+JP-068,334,108,8,Value Bulk,10
+JP-069,334,21,5,Value Bulk,10
+JP-070,334,45,5,Value Bulk,10
+JP-071,334,50,5,Value Bulk,10
+JP-072,334,21,4,Value Bulk,10
+JP-073,334,27,2,Value Bulk,10
+JP-074,334,9,4,Value Bulk,10
+JP-075,334,113,4,Value Bulk,10
+JP-076,334,111,4,Value Bulk,10
+JP-077,334,102,9,Value Bulk,10
+JP-078,334,114,7,Value Bulk,10
+JP-079,334,104,1,Value Bulk,10
+JP-080,334,151,0,Value Bulk,10
+JP-081,334,124,2,Value Bulk,10
+JP-082,218,70,0,Value Bulk,10
+JP-083,262,89,0,Value Bulk,10
+JP-084,334,110,0,Value Bulk,10
+JP-086,334,94,0,Value Bulk,10
+JP-088,264,69,0,Value Bulk,10
+JP-089,322,86,0,Value Bulk,10
+JP-090,213,35,0,Value Bulk,10
+JP-091,150,11,0,Value Bulk,10
+JP-092,152,27,0,Value Bulk,10
+JP-095,331,130,3,Value Bulk,10
+JP-096,70,0,0,Value Bulk,10
+JP-097,149,21,0,Value Bulk,10
+JP-099,334,133,3,Value Bulk,10
+JP-100,334,137,9,Value Bulk,10
+EN-001,92,4,0,Value Max,9
+EN-002,92,3,0,Value Max,9
+EN-003,92,6,0,Value Max,9
+EN-004,20,0,0,Value Max,9
+EN-005,92,2,0,Value Max,9
+EN-006,92,6,0,Value Max,9
+EN-007,92,8,0,Value Max,9
+EN-008,92,0,0,Value Max,9
+EN-009,92,0,0,Value Max,9
+EN-013,92,12,0,Value Max,9
+EN-015,56,5,0,Value Max,9
+EN-016,92,22,0,Value Max,9
+EN-019,92,8,0,Value Max,9
+EN-020,92,14,0,Value Max,9
+EN-021,92,14,0,Value Max,9
+EN-022,92,4,0,Value Max,9
+EN-023,92,6,0,Value Max,9
+EN-024,92,11,0,Value Max,9
+EN-025,92,16,0,Value Max,9
+EN-026,92,3,0,Value Max,9
+EN-027,92,3,0,Value Max,9
+EN-028,92,3,0,Value Max,9
+EN-029,92,2,0,Value Max,9
+EN-030,92,5,0,Value Max,9
+EN-031,92,2,0,Value Max,9
+EN-032,92,1,0,Value Max,9
+EN-033,92,24,0,Value Max,9
+EN-034,92,9,0,Value Max,9
+EN-035,92,8,0,Value Max,9
+EN-036,92,20,0,Value Max,9
+EN-037,92,7,0,Value Max,9
+EN-038,92,6,0,Value Max,9
+EN-039,92,16,0,Value Max,9
+EN-040,92,18,0,Value Max,9
+EN-041,92,35,0,Value Max,9
+EN-042,92,15,0,Value Max,9
+EN-043,92,13,0,Value Max,9
+EN-044,92,7,0,Value Max,9
+EN-045,92,9,0,Value Max,9
+EN-046,92,5,0,Value Max,9
+EN-047,92,28,0,Value Max,9
+EN-048,92,24,0,Value Max,9
+EN-049,92,25,0,Value Max,9
+EN-050,92,21,0,Value Max,9
+EN-051,92,28,0,Value Max,9
+EN-052,92,28,0,Value Max,9
+EN-053,92,20,0,Value Max,9
+EN-054,92,43,0,Value Max,9
+EN-055,92,19,0,Value Max,9
+EN-056,92,14,0,Value Max,9
+EN-057,92,10,0,Value Max,9
+EN-058,92,12,0,Value Max,9
+EN-059,92,21,0,Value Max,9
+EN-060,92,7,0,Value Max,9
+EN-061,92,17,0,Value Max,9
+EN-062,92,9,0,Value Max,9
+EN-063,92,19,0,Value Max,9
+EN-064,92,28,0,Value Max,9
+EN-065,92,29,0,Value Max,9
+EN-066,92,10,0,Value Max,9
+EN-067,92,24,0,Value Max,9
+EN-068,92,27,0,Value Max,9
+EN-069,92,8,0,Value Max,9
+EN-070,92,26,0,Value Max,9
+EN-071,92,29,0,Value Max,9
+EN-072,92,16,0,Value Max,9
+EN-073,92,22,0,Value Max,9
+EN-074,92,10,0,Value Max,9
+EN-075,92,25,0,Value Max,9
+EN-076,92,26,0,Value Max,9
+EN-077,92,26,0,Value Max,9
+EN-078,92,32,0,Value Max,9
+EN-079,92,33,0,Value Max,9
+EN-080,92,13,0,Value Max,9
+EN-081,92,19,0,Value Max,9
+EN-082,92,8,0,Value Max,9
+EN-083,92,42,1,Value Max,9
+EN-084,92,29,0,Value Max,9
+EN-086,70,23,0,Value Max,9
+EN-087,92,36,1,Value Max,9
+EN-088,92,37,5,Value Max,9
+EN-089,92,37,0,Value Max,9
+EN-090,92,10,0,Value Max,9
+EN-091,90,14,0,Value Max,9
+EN-092,92,29,5,Value Max,9
+EN-093,92,35,4,Value Max,9
+EN-094,92,32,0,Value Max,9
+EN-095,92,25,0,Value Max,9
+EN-096,92,17,3,Value Max,9
+EN-097,92,15,0,Value Max,9
+EN-098,92,39,0,Value Max,9
+EN-099,92,27,3,Value Max,9
+EN-100,92,44,0,Value Max,9
+JP-001,92,0,0,Value Max,9
+JP-002,92,0,0,Value Max,9
+JP-003,92,1,0,Value Max,9
+JP-004,92,1,0,Value Max,9
+JP-005,92,0,0,Value Max,9
+JP-006,92,0,0,Value Max,9
+JP-007,92,1,0,Value Max,9
+JP-008,92,0,0,Value Max,9
+JP-009,92,0,0,Value Max,9
+JP-011,92,18,0,Value Max,9
+JP-012,92,10,0,Value Max,9
+JP-013,92,17,0,Value Max,9
+JP-014,92,11,0,Value Max,9
+JP-015,92,9,0,Value Max,9
+JP-016,92,2,1,Value Max,9
+JP-017,92,18,0,Value Max,9
+JP-018,64,9,0,Value Max,9
+JP-019,92,10,1,Value Max,9
+JP-020,92,1,0,Value Max,9
+JP-021,92,3,0,Value Max,9
+JP-022,92,0,0,Value Max,9
+JP-023,92,0,0,Value Max,9
+JP-024,92,0,0,Value Max,9
+JP-025,92,2,0,Value Max,9
+JP-026,92,0,0,Value Max,9
+JP-027,92,1,0,Value Max,9
+JP-028,92,0,0,Value Max,9
+JP-029,92,2,0,Value Max,9
+JP-030,92,0,0,Value Max,9
+JP-031,92,0,0,Value Max,9
+JP-032,92,2,0,Value Max,9
+JP-033,92,0,0,Value Max,9
+JP-034,92,0,0,Value Max,9
+JP-035,92,1,0,Value Max,9
+JP-036,92,4,0,Value Max,9
+JP-037,92,2,0,Value Max,9
+JP-038,92,0,0,Value Max,9
+JP-039,92,1,0,Value Max,9
+JP-040,92,3,0,Value Max,9
+JP-041,92,13,0,Value Max,9
+JP-042,92,5,0,Value Max,9
+JP-043,92,2,0,Value Max,9
+JP-044,92,2,0,Value Max,9
+JP-045,92,1,0,Value Max,9
+JP-046,92,1,0,Value Max,9
+JP-047,92,14,0,Value Max,9
+JP-048,92,11,0,Value Max,9
+JP-049,92,2,0,Value Max,9
+JP-050,92,1,0,Value Max,9
+JP-051,92,14,0,Value Max,9
+JP-052,92,9,0,Value Max,9
+JP-053,92,1,0,Value Max,9
+JP-054,92,12,0,Value Max,9
+JP-055,92,22,0,Value Max,9
+JP-056,92,14,0,Value Max,9
+JP-057,92,0,0,Value Max,9
+JP-058,92,1,0,Value Max,9
+JP-059,92,23,0,Value Max,9
+JP-060,92,1,0,Value Max,9
+JP-061,92,4,0,Value Max,9
+JP-062,92,1,0,Value Max,9
+JP-063,92,6,0,Value Max,9
+JP-064,92,4,0,Value Max,9
+JP-065,92,2,0,Value Max,9
+JP-066,92,0,0,Value Max,9
+JP-067,92,3,0,Value Max,9
+JP-068,92,5,0,Value Max,9
+JP-069,92,0,0,Value Max,9
+JP-070,92,1,0,Value Max,9
+JP-071,92,1,0,Value Max,9
+JP-072,92,1,0,Value Max,9
+JP-073,92,0,0,Value Max,9
+JP-074,92,2,0,Value Max,9
+JP-075,92,9,0,Value Max,9
+JP-076,92,5,0,Value Max,9
+JP-077,92,5,0,Value Max,9
+JP-078,92,11,0,Value Max,9
+JP-079,92,8,0,Value Max,9
+JP-080,92,18,0,Value Max,9
+JP-081,92,6,0,Value Max,9
+JP-082,92,20,3,Value Max,9
+JP-083,92,9,0,Value Max,9
+JP-084,92,3,0,Value Max,9
+JP-086,92,22,0,Value Max,9
+JP-088,92,15,3,Value Max,9
+JP-089,92,12,0,Value Max,9
+JP-090,92,14,0,Value Max,9
+JP-091,92,0,0,Value Max,9
+JP-092,92,9,0,Value Max,9
+JP-095,92,25,0,Value Max,9
+JP-096,92,1,0,Value Max,9
+JP-097,92,8,0,Value Max,9
+JP-098,8,0,0,Value Max,9
+JP-099,92,8,0,Value Max,9
+JP-100,92,18,0,Value Max,9
+EN-008,92,0,0,Value Max,10
+EN-009,92,0,0,Value Max,10
+EN-016,92,23,0,Value Max,10
+EN-020,92,10,0,Value Max,10
+EN-021,92,9,0,Value Max,10
+EN-022,92,5,1,Value Max,10
+EN-023,92,2,0,Value Max,10
+EN-024,92,9,0,Value Max,10
+EN-025,92,9,0,Value Max,10
+EN-026,92,4,0,Value Max,10
+EN-027,92,8,0,Value Max,10
+EN-028,92,8,0,Value Max,10
+EN-029,92,2,0,Value Max,10
+EN-030,92,1,0,Value Max,10
+EN-031,92,3,0,Value Max,10
+EN-032,92,3,1,Value Max,10
+EN-033,92,18,0,Value Max,10
+EN-034,92,20,0,Value Max,10
+EN-035,92,4,0,Value Max,10
+EN-036,92,13,0,Value Max,10
+EN-037,92,2,0,Value Max,10
+EN-038,92,7,0,Value Max,10
+EN-039,92,12,1,Value Max,10
+EN-040,92,23,0,Value Max,10
+EN-041,92,23,0,Value Max,10
+EN-042,92,19,1,Value Max,10
+EN-043,92,9,0,Value Max,10
+EN-044,92,0,0,Value Max,10
+EN-045,92,4,0,Value Max,10
+EN-046,92,0,0,Value Max,10
+EN-047,92,14,0,Value Max,10
+EN-048,92,17,0,Value Max,10
+EN-049,92,11,0,Value Max,10
+EN-050,92,11,0,Value Max,10
+EN-052,92,13,0,Value Max,10
+EN-053,92,12,1,Value Max,10
+EN-054,92,32,0,Value Max,10
+EN-055,92,10,0,Value Max,10
+EN-056,92,16,0,Value Max,10
+EN-057,92,9,1,Value Max,10
+EN-058,92,4,0,Value Max,10
+EN-059,92,29,0,Value Max,10
+EN-060,92,9,0,Value Max,10
+EN-061,92,11,0,Value Max,10
+EN-062,92,3,0,Value Max,10
+EN-063,92,13,0,Value Max,10
+EN-064,92,20,0,Value Max,10
+EN-065,92,23,0,Value Max,10
+EN-066,92,7,1,Value Max,10
+EN-067,92,16,0,Value Max,10
+EN-068,92,21,0,Value Max,10
+EN-069,92,2,0,Value Max,10
+EN-070,92,31,4,Value Max,10
+EN-071,92,27,0,Value Max,10
+EN-072,92,18,0,Value Max,10
+EN-073,92,15,0,Value Max,10
+EN-074,92,10,0,Value Max,10
+EN-075,92,14,0,Value Max,10
+EN-076,92,19,1,Value Max,10
+EN-077,92,15,0,Value Max,10
+EN-078,92,20,0,Value Max,10
+EN-079,92,20,0,Value Max,10
+EN-080,92,9,0,Value Max,10
+EN-081,92,17,0,Value Max,10
+EN-084,92,27,0,Value Max,10
+EN-089,92,23,0,Value Max,10
+EN-090,92,8,0,Value Max,10
+EN-092,16,4,0,Value Max,10
+EN-093,22,11,0,Value Max,10
+EN-094,92,32,0,Value Max,10
+EN-095,92,28,0,Value Max,10
+EN-097,92,16,0,Value Max,10
+EN-098,92,39,0,Value Max,10
+EN-100,92,35,0,Value Max,10
+JP-001,92,3,0,Value Max,10
+JP-002,92,3,0,Value Max,10
+JP-003,92,0,0,Value Max,10
+JP-005,89,0,0,Value Max,10
+JP-006,92,0,0,Value Max,10
+JP-007,92,2,0,Value Max,10
+JP-008,92,0,0,Value Max,10
+JP-009,92,0,0,Value Max,10
+JP-016,81,0,0,Value Max,10
+JP-019,22,2,1,Value Max,10
+JP-020,92,4,1,Value Max,10
+JP-021,92,11,0,Value Max,10
+JP-022,92,2,0,Value Max,10
+JP-023,92,0,0,Value Max,10
+JP-024,92,2,0,Value Max,10
+JP-025,92,9,0,Value Max,10
+JP-026,92,1,0,Value Max,10
+JP-027,92,3,0,Value Max,10
+JP-028,92,0,0,Value Max,10
+JP-029,92,4,0,Value Max,10
+JP-030,92,0,0,Value Max,10
+JP-031,92,0,0,Value Max,10
+JP-032,92,2,1,Value Max,10
+JP-033,92,15,0,Value Max,10
+JP-034,92,4,0,Value Max,10
+JP-035,92,4,0,Value Max,10
+JP-036,92,5,0,Value Max,10
+JP-037,92,4,0,Value Max,10
+JP-038,92,6,0,Value Max,10
+JP-039,92,4,0,Value Max,10
+JP-040,92,10,0,Value Max,10
+JP-041,92,23,0,Value Max,10
+JP-042,92,17,0,Value Max,10
+JP-043,92,3,0,Value Max,10
+JP-044,92,3,0,Value Max,10
+JP-045,92,9,0,Value Max,10
+JP-046,92,3,0,Value Max,10
+JP-047,92,24,0,Value Max,10
+JP-048,92,32,0,Value Max,10
+JP-049,92,25,0,Value Max,10
+JP-050,92,18,0,Value Max,10
+JP-051,92,12,0,Value Max,10
+JP-052,92,24,0,Value Max,10
+JP-053,92,7,0,Value Max,10
+JP-054,92,35,0,Value Max,10
+JP-055,92,15,0,Value Max,10
+JP-056,92,21,0,Value Max,10
+JP-057,92,13,0,Value Max,10
+JP-058,92,7,0,Value Max,10
+JP-059,92,22,0,Value Max,10
+JP-060,92,5,0,Value Max,10
+JP-061,92,22,0,Value Max,10
+JP-062,92,12,0,Value Max,10
+JP-063,92,18,0,Value Max,10
+JP-064,92,25,0,Value Max,10
+JP-065,92,21,0,Value Max,10
+JP-066,92,3,0,Value Max,10
+JP-067,92,29,0,Value Max,10
+JP-068,92,25,0,Value Max,10
+JP-069,92,6,0,Value Max,10
+JP-070,92,10,0,Value Max,10
+JP-071,92,7,0,Value Max,10
+JP-072,92,3,0,Value Max,10
+JP-073,92,9,0,Value Max,10
+JP-074,92,2,0,Value Max,10
+JP-075,92,17,0,Value Max,10
+JP-076,92,27,0,Value Max,10
+JP-077,92,23,0,Value Max,10
+JP-078,92,22,0,Value Max,10
+JP-079,92,28,0,Value Max,10
+JP-080,92,38,2,Value Max,10
+JP-081,92,24,0,Value Max,10
+JP-082,80,13,0,Value Max,10
+JP-083,92,28,0,Value Max,10
+JP-084,92,27,0,Value Max,10
+JP-086,92,17,0,Value Max,10
+JP-088,69,12,0,Value Max,10
+JP-089,92,20,0,Value Max,10
+JP-090,92,21,0,Value Max,10
+JP-091,6,1,0,Value Max,10
+JP-092,28,2,0,Value Max,10
+JP-095,92,34,1,Value Max,10
+JP-096,3,0,0,Value Max,10
+JP-097,2,0,0,Value Max,10
+JP-099,92,32,2,Value Max,10
+JP-100,92,32,4,Value Max,10
+EN-001,350,12,0,Value Plus,9
+EN-002,350,14,2,Value Plus,9
+EN-003,350,23,0,Value Plus,9
+EN-004,150,8,0,Value Plus,9
+EN-005,350,12,3,Value Plus,9
+EN-006,350,16,0,Value Plus,9
+EN-007,350,14,1,Value Plus,9
+EN-008,350,0,0,Value Plus,9
+EN-009,350,0,0,Value Plus,9
+EN-013,214,20,0,Value Plus,9
+EN-014,14,0,0,Value Plus,9
+EN-016,350,75,0,Value Plus,9
+EN-019,290,41,0,Value Plus,9
+EN-020,350,29,0,Value Plus,9
+EN-021,350,49,0,Value Plus,9
+EN-022,350,12,0,Value Plus,9
+EN-023,350,9,0,Value Plus,9
+EN-024,350,28,0,Value Plus,9
+EN-025,350,55,0,Value Plus,9
+EN-026,350,7,0,Value Plus,9
+EN-027,350,12,0,Value Plus,9
+EN-028,350,13,0,Value Plus,9
+EN-029,350,6,0,Value Plus,9
+EN-030,350,6,0,Value Plus,9
+EN-031,350,5,0,Value Plus,9
+EN-032,350,2,0,Value Plus,9
+EN-033,350,56,0,Value Plus,9
+EN-034,350,25,0,Value Plus,9
+EN-035,350,20,0,Value Plus,9
+EN-036,350,59,0,Value Plus,9
+EN-037,350,20,0,Value Plus,9
+EN-038,350,15,0,Value Plus,9
+EN-039,350,35,0,Value Plus,9
+EN-040,350,63,0,Value Plus,9
+EN-041,350,113,0,Value Plus,9
+EN-042,350,67,0,Value Plus,9
+EN-043,350,50,0,Value Plus,9
+EN-044,350,15,0,Value Plus,9
+EN-045,350,19,0,Value Plus,9
+EN-046,350,23,0,Value Plus,9
+EN-047,350,106,0,Value Plus,9
+EN-048,350,152,0,Value Plus,9
+EN-049,350,117,0,Value Plus,9
+EN-050,350,102,0,Value Plus,9
+EN-051,335,123,3,Value Plus,9
+EN-052,350,156,0,Value Plus,9
+EN-053,350,108,0,Value Plus,9
+EN-054,350,166,0,Value Plus,9
+EN-055,350,132,0,Value Plus,9
+EN-056,350,158,0,Value Plus,9
+EN-057,350,30,0,Value Plus,9
+EN-058,350,29,0,Value Plus,9
+EN-059,350,119,0,Value Plus,9
+EN-060,350,34,0,Value Plus,9
+EN-061,350,96,0,Value Plus,9
+EN-062,350,47,0,Value Plus,9
+EN-063,350,86,0,Value Plus,9
+EN-064,350,106,0,Value Plus,9
+EN-065,350,108,0,Value Plus,9
+EN-066,350,28,0,Value Plus,9
+EN-067,350,99,0,Value Plus,9
+EN-068,350,100,0,Value Plus,9
+EN-069,350,19,0,Value Plus,9
+EN-070,350,105,0,Value Plus,9
+EN-071,350,136,0,Value Plus,9
+EN-072,350,57,0,Value Plus,9
+EN-073,350,92,0,Value Plus,9
+EN-074,350,36,0,Value Plus,9
+EN-075,350,127,0,Value Plus,9
+EN-076,350,134,0,Value Plus,9
+EN-077,350,139,0,Value Plus,9
+EN-078,350,134,0,Value Plus,9
+EN-079,350,141,0,Value Plus,9
+EN-080,350,132,0,Value Plus,9
+EN-081,350,116,0,Value Plus,9
+EN-082,208,92,0,Value Plus,9
+EN-083,343,161,1,Value Plus,9
+EN-084,350,138,0,Value Plus,9
+EN-086,222,105,0,Value Plus,9
+EN-087,314,106,4,Value Plus,9
+EN-088,350,143,6,Value Plus,9
+EN-089,350,124,1,Value Plus,9
+EN-090,350,27,0,Value Plus,9
+EN-091,197,25,2,Value Plus,9
+EN-092,345,104,9,Value Plus,9
+EN-093,350,111,11,Value Plus,9
+EN-094,350,143,0,Value Plus,9
+EN-095,350,61,3,Value Plus,9
+EN-096,350,51,4,Value Plus,9
+EN-097,350,40,0,Value Plus,9
+EN-098,350,159,0,Value Plus,9
+EN-099,345,104,3,Value Plus,9
+EN-100,350,167,0,Value Plus,9
+JP-001,350,3,0,Value Plus,9
+JP-002,350,3,0,Value Plus,9
+JP-003,350,5,0,Value Plus,9
+JP-004,350,5,0,Value Plus,9
+JP-005,350,4,0,Value Plus,9
+JP-006,350,1,0,Value Plus,9
+JP-007,350,2,1,Value Plus,9
+JP-008,350,0,0,Value Plus,9
+JP-009,350,0,0,Value Plus,9
+JP-011,267,36,0,Value Plus,9
+JP-012,309,45,0,Value Plus,9
+JP-013,350,57,2,Value Plus,9
+JP-014,350,43,0,Value Plus,9
+JP-015,350,37,8,Value Plus,9
+JP-016,350,7,1,Value Plus,9
+JP-017,285,47,0,Value Plus,9
+JP-018,258,38,1,Value Plus,9
+JP-019,350,30,0,Value Plus,9
+JP-020,350,1,0,Value Plus,9
+JP-021,350,5,1,Value Plus,9
+JP-022,133,0,0,Value Plus,9
+JP-023,350,0,0,Value Plus,9
+JP-024,350,4,0,Value Plus,9
+JP-025,350,10,0,Value Plus,9
+JP-026,350,0,0,Value Plus,9
+JP-027,350,1,0,Value Plus,9
+JP-028,350,0,0,Value Plus,9
+JP-029,350,2,0,Value Plus,9
+JP-030,350,0,0,Value Plus,9
+JP-031,350,0,0,Value Plus,9
+JP-032,350,6,0,Value Plus,9
+JP-033,350,5,0,Value Plus,9
+JP-034,350,1,0,Value Plus,9
+JP-035,350,2,0,Value Plus,9
+JP-036,350,16,0,Value Plus,9
+JP-037,350,3,0,Value Plus,9
+JP-038,350,0,0,Value Plus,9
+JP-039,350,2,0,Value Plus,9
+JP-040,350,8,0,Value Plus,9
+JP-041,350,25,0,Value Plus,9
+JP-042,350,8,0,Value Plus,9
+JP-043,350,11,0,Value Plus,9
+JP-044,350,5,0,Value Plus,9
+JP-045,350,7,0,Value Plus,9
+JP-046,350,4,0,Value Plus,9
+JP-047,350,32,0,Value Plus,9
+JP-048,350,41,0,Value Plus,9
+JP-049,350,13,0,Value Plus,9
+JP-050,350,11,0,Value Plus,9
+JP-051,350,82,0,Value Plus,9
+JP-052,350,42,0,Value Plus,9
+JP-053,350,5,0,Value Plus,9
+JP-054,350,75,0,Value Plus,9
+JP-055,350,73,0,Value Plus,9
+JP-056,350,78,0,Value Plus,9
+JP-057,350,1,0,Value Plus,9
+JP-058,350,6,0,Value Plus,9
+JP-059,350,66,0,Value Plus,9
+JP-060,350,3,0,Value Plus,9
+JP-061,350,14,0,Value Plus,9
+JP-062,350,11,0,Value Plus,9
+JP-063,350,14,0,Value Plus,9
+JP-064,350,16,0,Value Plus,9
+JP-065,350,8,0,Value Plus,9
+JP-066,350,0,0,Value Plus,9
+JP-067,350,12,0,Value Plus,9
+JP-068,350,10,0,Value Plus,9
+JP-069,350,0,0,Value Plus,9
+JP-070,350,4,0,Value Plus,9
+JP-071,350,3,0,Value Plus,9
+JP-072,350,5,0,Value Plus,9
+JP-073,350,1,0,Value Plus,9
+JP-074,350,2,0,Value Plus,9
+JP-075,350,33,0,Value Plus,9
+JP-076,350,29,0,Value Plus,9
+JP-077,350,24,0,Value Plus,9
+JP-078,350,44,2,Value Plus,9
+JP-079,350,42,0,Value Plus,9
+JP-080,350,66,0,Value Plus,9
+JP-081,350,31,0,Value Plus,9
+JP-082,325,59,1,Value Plus,9
+JP-083,350,56,0,Value Plus,9
+JP-084,350,21,0,Value Plus,9
+JP-086,350,94,0,Value Plus,9
+JP-087,43,2,0,Value Plus,9
+JP-088,350,51,2,Value Plus,9
+JP-089,350,54,0,Value Plus,9
+JP-090,350,57,0,Value Plus,9
+JP-091,322,2,0,Value Plus,9
+JP-092,323,44,2,Value Plus,9
+JP-095,350,73,0,Value Plus,9
+JP-096,258,0,0,Value Plus,9
+JP-097,350,27,0,Value Plus,9
+JP-098,209,5,0,Value Plus,9
+JP-099,350,44,0,Value Plus,9
+JP-100,350,68,0,Value Plus,9
+EN-002,226,0,0,Value Plus,10
+EN-005,71,0,0,Value Plus,10
+EN-006,93,0,0,Value Plus,10
+EN-007,15,0,0,Value Plus,10
+EN-008,350,0,0,Value Plus,10
+EN-009,350,0,0,Value Plus,10
+EN-016,259,37,0,Value Plus,10
+EN-020,350,25,2,Value Plus,10
+EN-021,335,31,0,Value Plus,10
+EN-022,350,20,2,Value Plus,10
+EN-023,350,7,0,Value Plus,10
+EN-024,350,35,3,Value Plus,10
+EN-025,350,41,0,Value Plus,10
+EN-026,350,15,4,Value Plus,10
+EN-027,325,15,2,Value Plus,10
+EN-028,350,13,2,Value Plus,10
+EN-029,350,11,3,Value Plus,10
+EN-030,350,6,1,Value Plus,10
+EN-031,350,7,0,Value Plus,10
+EN-032,350,3,1,Value Plus,10
+EN-033,350,89,3,Value Plus,10
+EN-034,350,66,0,Value Plus,10
+EN-035,350,7,0,Value Plus,10
+EN-036,350,48,2,Value Plus,10
+EN-037,350,9,2,Value Plus,10
+EN-038,350,17,4,Value Plus,10
+EN-039,350,28,7,Value Plus,10
+EN-040,350,65,5,Value Plus,10
+EN-041,350,114,2,Value Plus,10
+EN-042,350,90,1,Value Plus,10
+EN-043,350,47,6,Value Plus,10
+EN-044,350,2,0,Value Plus,10
+EN-045,350,17,3,Value Plus,10
+EN-046,308,0,0,Value Plus,10
+EN-047,273,42,0,Value Plus,10
+EN-048,214,53,0,Value Plus,10
+EN-049,279,45,0,Value Plus,10
+EN-050,277,41,0,Value Plus,10
+EN-052,350,121,0,Value Plus,10
+EN-053,350,67,0,Value Plus,10
+EN-054,302,122,0,Value Plus,10
+EN-055,301,111,0,Value Plus,10
+EN-056,350,157,0,Value Plus,10
+EN-057,350,23,1,Value Plus,10
+EN-058,350,27,1,Value Plus,10
+EN-059,310,118,0,Value Plus,10
+EN-060,350,33,1,Value Plus,10
+EN-061,350,61,0,Value Plus,10
+EN-062,350,25,2,Value Plus,10
+EN-063,350,75,4,Value Plus,10
+EN-064,350,70,0,Value Plus,10
+EN-065,350,78,0,Value Plus,10
+EN-066,350,15,3,Value Plus,10
+EN-067,350,69,1,Value Plus,10
+EN-068,350,77,0,Value Plus,10
+EN-069,350,11,1,Value Plus,10
+EN-070,350,102,0,Value Plus,10
+EN-071,350,123,0,Value Plus,10
+EN-072,350,66,2,Value Plus,10
+EN-073,350,83,0,Value Plus,10
+EN-074,350,32,1,Value Plus,10
+EN-075,350,129,0,Value Plus,10
+EN-076,350,140,0,Value Plus,10
+EN-077,350,152,0,Value Plus,10
+EN-078,350,144,0,Value Plus,10
+EN-079,350,124,0,Value Plus,10
+EN-080,301,118,0,Value Plus,10
+EN-081,350,138,0,Value Plus,10
+EN-088,67,14,0,Value Plus,10
+EN-089,150,39,0,Value Plus,10
+EN-090,350,17,1,Value Plus,10
+EN-092,35,10,0,Value Plus,10
+EN-093,25,8,0,Value Plus,10
+EN-094,350,145,0,Value Plus,10
+EN-095,237,38,0,Value Plus,10
+EN-096,4,0,0,Value Plus,10
+EN-097,350,49,1,Value Plus,10
+EN-098,208,90,0,Value Plus,10
+EN-100,297,118,0,Value Plus,10
+JP-001,268,7,1,Value Plus,10
+JP-002,316,3,0,Value Plus,10
+JP-003,322,4,0,Value Plus,10
+JP-004,197,14,0,Value Plus,10
+JP-005,270,5,0,Value Plus,10
+JP-006,278,2,0,Value Plus,10
+JP-007,275,1,0,Value Plus,10
+JP-008,350,1,0,Value Plus,10
+JP-009,350,0,0,Value Plus,10
+JP-013,227,57,0,Value Plus,10
+JP-014,98,3,0,Value Plus,10
+JP-015,23,0,0,Value Plus,10
+JP-016,265,1,0,Value Plus,10
+JP-017,15,0,0,Value Plus,10
+JP-019,271,11,0,Value Plus,10
+JP-020,331,4,0,Value Plus,10
+JP-021,350,18,1,Value Plus,10
+JP-022,133,3,0,Value Plus,10
+JP-023,350,0,0,Value Plus,10
+JP-024,350,5,0,Value Plus,10
+JP-025,350,19,1,Value Plus,10
+JP-026,350,3,0,Value Plus,10
+JP-027,350,8,0,Value Plus,10
+JP-028,350,1,0,Value Plus,10
+JP-029,350,10,2,Value Plus,10
+JP-030,350,1,0,Value Plus,10
+JP-031,350,1,0,Value Plus,10
+JP-032,350,9,3,Value Plus,10
+JP-033,350,35,0,Value Plus,10
+JP-034,350,22,1,Value Plus,10
+JP-035,350,13,0,Value Plus,10
+JP-036,350,33,0,Value Plus,10
+JP-037,350,16,0,Value Plus,10
+JP-038,350,9,1,Value Plus,10
+JP-039,350,9,0,Value Plus,10
+JP-040,350,45,3,Value Plus,10
+JP-041,350,93,1,Value Plus,10
+JP-042,350,65,0,Value Plus,10
+JP-043,350,32,0,Value Plus,10
+JP-044,350,12,0,Value Plus,10
+JP-045,350,29,0,Value Plus,10
+JP-046,350,21,0,Value Plus,10
+JP-047,350,123,0,Value Plus,10
+JP-048,350,160,1,Value Plus,10
+JP-049,350,79,4,Value Plus,10
+JP-050,350,72,0,Value Plus,10
+JP-051,350,115,4,Value Plus,10
+JP-052,350,130,0,Value Plus,10
+JP-053,350,42,0,Value Plus,10
+JP-054,350,127,3,Value Plus,10
+JP-055,350,117,0,Value Plus,10
+JP-056,350,151,0,Value Plus,10
+JP-057,350,39,0,Value Plus,10
+JP-058,350,32,0,Value Plus,10
+JP-059,350,125,1,Value Plus,10
+JP-060,350,15,0,Value Plus,10
+JP-061,350,75,0,Value Plus,10
+JP-062,350,44,0,Value Plus,10
+JP-063,350,65,0,Value Plus,10
+JP-064,350,97,0,Value Plus,10
+JP-065,350,92,0,Value Plus,10
+JP-066,350,14,0,Value Plus,10
+JP-067,350,103,0,Value Plus,10
+JP-068,350,113,2,Value Plus,10
+JP-069,350,23,0,Value Plus,10
+JP-070,350,46,0,Value Plus,10
+JP-071,350,53,3,Value Plus,10
+JP-072,350,22,0,Value Plus,10
+JP-073,350,31,1,Value Plus,10
+JP-074,350,10,0,Value Plus,10
+JP-075,350,116,0,Value Plus,10
+JP-076,350,117,2,Value Plus,10
+JP-077,350,107,0,Value Plus,10
+JP-078,350,117,0,Value Plus,10
+JP-079,350,110,0,Value Plus,10
+JP-080,350,159,7,Value Plus,10
+JP-081,350,130,3,Value Plus,10
+JP-082,218,70,0,Value Plus,10
+JP-083,262,89,1,Value Plus,10
+JP-084,350,115,1,Value Plus,10
+JP-086,350,101,0,Value Plus,10
+JP-088,264,69,0,Value Plus,10
+JP-089,322,86,6,Value Plus,10
+JP-090,213,35,0,Value Plus,10
+JP-091,150,11,0,Value Plus,10
+JP-092,152,27,0,Value Plus,10
+JP-095,347,139,9,Value Plus,10
+JP-096,70,0,0,Value Plus,10
+JP-097,149,21,0,Value Plus,10
+JP-099,350,138,17,Value Plus,10
+JP-100,350,143,12,Value Plus,10

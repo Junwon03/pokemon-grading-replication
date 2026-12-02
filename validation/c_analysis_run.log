@@ -1,0 +1,8 @@
+UTC execution start 2026-12-01T09:58:58.422799+00:00
+Frozen lock verified 2026-12-01T09:58:57.085795+00:00
+PASS: exact reused cohort and saved fields. 170 cards / 1,982 card-months; 1,631 / 102 short; q* 1,551.
+PASS: card keys, pair-month keys and prior group support. 85 mapped pairs; 68 / 819 retained.
+Executed 2000 block bootstrap draws per reported set, seed 20261201, and 13 month omissions.
+PASS: paired decomposition, support and 13 omission identities; frozen inputs preserved.
+No regression, p-value, subsequent price outcome, or new POP analysis.
+UTC execution finish 2026-12-01T09:59:04.167907+00:00

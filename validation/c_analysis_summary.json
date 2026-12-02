@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "card_months": 1982,
+    "cards": 170,
+    "valid_thresholds": 1551,
+    "cards_with_valid_threshold": 153,
+    "psa9_covers": 309,
+    "probability_dependent": 1551,
+    "even_psa10_short": 70,
+    "nonincreasing_grade_price": 52,
+    "threshold_min": 0.0001843006675728241,
+    "threshold_p10": 0.04600905194377002,
+    "threshold_p25": 0.10583899733272883,
+    "threshold_median": 0.2292886818441415,
+    "threshold_p75": 0.4525122860134052,
+    "threshold_p90": 0.6169445696259575,
+    "threshold_max": 0.9979146943225177,
+    "threshold_mean": 0.29178183214836423
+  },
+  "under_fee_counts": {
+    "9": 1631,
+    "10": 102
+  },
+  "pair": {
+    "manifest_pairs": 85,
+    "common_pairs": 68,
+    "pair_months": 819,
+    "months": 13,
+    "joint_q_rows": 583,
+    "joint_q_pairs": 62,
+    "en_larger": 121,
+    "equal": 624,
+    "en_smaller": 74,
+    "months_per_pair": [
+      1.0,
+      13.0,
+      13.0
+    ]
+  },
+  "seed": 20261201,
+  "draws_per_set": 2000,
+  "python": "3.12.14",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5"
+}

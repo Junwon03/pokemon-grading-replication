@@ -1,0 +1,53 @@
+Sample_ID,date,CCR_9,under_fee_9,CCR_10,under_fee_10,month,Language,PSA_Spec_ID,fee_source_record_id,Card_Title,official_fee_usd,Category,covers_9,at_benchmark_9,covers_10,at_benchmark_10,case,break_even_min_psa10_probability,reversal_status,year
+EN-009,2025-01-31,1.2048524262131066,0.0,-0.2958979489744872,1.0,2025-01,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+EN-032,2025-01-31,0.6128064032016008,1.0,0.1875937968984492,1.0,2025-01,EN,2884332,F0295,Celebi V 001,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+JP-031,2025-01-31,0.3129064532266132,1.0,0.2608804402201101,1.0,2025-01,JP,2378673,F0295,Lunala GX 028,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+EN-009,2025-02-28,1.5785750017866078,0.0,0.0778246265990138,1.0,2025-02,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-078,2025-02-28,1.571963064865766,0.0,1.4798197709966092,0.0,2025-02,JP,7917432,F0295,Glaceon VSTAR 217,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+EN-009,2025-03-31,1.7570035017508756,0.0,0.2562531265632817,1.0,2025-03,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-024,2025-03-31,1.5315157578789398,0.0,1.2818909454727363,0.0,2025-03,JP,2451990,F0295,Mewtwo GX 040,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+JP-033,2025-03-31,0.1995997998999499,1.0,0.0750375187593797,1.0,2025-03,JP,3253982,F0295,Charizard V 001,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+JP-035,2025-03-31,0.9719859929964983,1.0,0.7537101884275472,1.0,2025-03,JP,5192088,F0295,Leafeon V 002,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+JP-057,2025-03-31,1.3580828875976452,0.0,1.037922807557625,0.0,2025-03,JP,7922264,F0295,Hisuian Voltorb 173,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+EN-009,2025-04-30,1.5473570118392532,0.0,0.0466066366516591,1.0,2025-04,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-057,2025-04-30,1.3370935467733869,0.0,1.2391695847923965,0.0,2025-04,JP,7922264,F0295,Hisuian Voltorb 173,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+JP-060,2025-04-30,1.0781104838133353,0.0,0.7909669120274424,1.0,2025-04,JP,7922268,F0295,Oricorio 176,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+EN-009,2025-05-31,1.6005502751375689,0.0,0.099799899949975,1.0,2025-05,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-057,2025-05-31,1.3331295277268265,0.0,1.2285772515887574,0.0,2025-05,JP,7922264,F0295,Hisuian Voltorb 173,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+EN-009,2025-06-30,1.788894447223612,0.0,0.288144072036018,1.0,2025-06,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-021,2025-06-30,1.007170251792563,0.0,0.5324328831082208,1.0,2025-06,JP,2370946,F0295,Umbreon GX 037,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-025,2025-06-30,2.0983825245956313,0.0,2.065366016341504,0.0,2025-06,JP,2445893,F0295,Charizard GX 011,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+JP-034,2025-06-30,0.8091545772886444,1.0,0.6620810405202602,1.0,2025-06,JP,3892294,F0295,Pikachu V 030,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+JP-053,2025-06-30,1.0227799084727551,0.0,0.9489930150260316,1.0,2025-06,JP,9209651,F0295,Pidgey 118,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-060,2025-06-30,0.992579623144906,1.0,0.8782724695681176,1.0,2025-06,JP,7922268,F0295,Oricorio 176,19.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+EN-009,2025-07-31,1.5687843921960982,0.0,0.0680340170085042,1.0,2025-07,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-078,2025-07-31,1.4153222444555615,0.0,1.3943041596555856,0.0,2025-07,JP,7917432,F0295,Glaceon VSTAR 217,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+EN-009,2025-08-31,1.7375687843921963,0.0,0.2368184092046023,1.0,2025-08,EN,1848771,F0295,Reshiram EX 22,19.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+JP-078,2025-08-31,2.1198654882997054,0.0,1.988537919753528,0.0,2025-08,JP,7917432,F0295,Glaceon VSTAR 217,19.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+EN-009,2025-12-31,1.8040018190086404,0.0,-0.0154615734424738,1.0,2025-12,EN,1848771,F0419,Reshiram EX 22,21.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2025
+EN-024,2025-12-31,11.59014120637586,0.0,3.388731474679633,0.0,2025-12,EN,2471205,F0419,Mewtwo GX 39,21.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+JP-022,2025-12-31,0.8640291041382449,1.0,0.8233287858117326,1.0,2025-12,JP,2387982,F0419,Sylveon-GX 040,21.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+JP-029,2025-12-31,1.0216007276034562,0.0,1.0052296498408368,0.0,2025-12,JP,2593997,F0419,Dragonite GX 028,21.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2025
+JP-069,2025-12-31,0.6507503410641202,1.0,0.5775352432924057,1.0,2025-12,JP,6192667,F0419,Dusknoir 198,21.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2025
+EN-009,2026-01-31,1.876080036380173,0.0,0.0566166439290587,1.0,2026-01,EN,1848771,F0419,Reshiram EX 22,21.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+EN-030,2026-01-31,1.2279318882320247,0.0,1.0464857763629931,0.0,2026-01,EN,2382962,F0419,Solgaleo GX 89,21.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-022,2026-01-31,0.8640291041382449,1.0,0.7280582082764895,1.0,2026-01,JP,2387982,F0419,Sylveon-GX 040,21.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2026
+JP-048,2026-01-31,2.297456636133308,0.0,2.1248965904491146,0.0,2026-01,JP,8219161,F0419,Drowzee 086,21.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-053,2026-01-31,5.0486860418647606,0.0,1.869665274849449,0.0,2026-01,JP,9209651,F0419,Pidgey 118,21.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-058,2026-01-31,1.6940882219190545,0.0,0.8323328785811733,1.0,2026-01,JP,7922266,F0419,Kricketune 174,21.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+EN-009,2026-02-28,1.5918367346938778,0.0,-0.009203681472589,1.0,2026-02,EN,1848771,F0452,Reshiram EX 22,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-053,2026-02-28,4.476693707786145,0.0,1.3034529829247716,0.0,2026-02,JP,9209651,F0452,Pidgey 118,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-058,2026-02-28,1.4625365297634207,0.0,0.8309505620429991,1.0,2026-02,JP,7922266,F0452,Kricketune 174,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-064,2026-02-28,1.9780912364945984,0.0,1.678171268507403,0.0,2026-02,JP,6270493,F0452,Flareon 188,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-071,2026-02-28,-0.5246098439375756,1.0,-0.5633453381352542,1.0,2026-02,JP,8219068,F0452,Gardevoir ex 101,24.99,General,False,False,False,False,nonincreasing_grade_price,,no_mixture_covers,2026
+EN-009,2026-03-31,1.7239695878351342,0.0,0.1229291716686674,1.0,2026-03,EN,1848771,F0452,Reshiram EX 22,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-043,2026-03-31,1.2390900804766352,0.0,0.8093181717131297,1.0,2026-03,JP,8939251,F0452,Blastoise ex 009,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-046,2026-03-31,1.0736261171135122,0.0,0.5242063492063492,1.0,2026-03,JP,8219154,F0452,Tarountula 079,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-053,2026-03-31,4.42637567847652,0.0,1.3058474671920048,0.0,2026-03,JP,9209651,F0452,Pidgey 118,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-058,2026-03-31,1.471743569222561,0.0,1.0116928822811175,0.0,2026-03,JP,7922266,F0452,Kricketune 174,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+EN-009,2026-04-30,1.7401760704281717,0.0,0.1391356542617047,1.0,2026-04,EN,1848771,F0452,Reshiram EX 22,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-020,2026-04-30,4.461918100573563,0.0,3.991596638655462,0.0,2026-04,JP,2378165,F0452,Espeon GX 024,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-043,2026-04-30,1.233323365976427,0.0,0.8035514572129219,1.0,2026-04,JP,8939251,F0452,Blastoise ex 009,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026
+JP-053,2026-04-30,4.452129994855086,0.0,1.5060182168105336,0.0,2026-04,JP,9209651,F0452,Pidgey 118,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-058,2026-04-30,1.4652296816162365,0.0,1.292493920645181,0.0,2026-04,JP,7922266,F0452,Kricketune 174,24.99,General,True,False,True,False,nonincreasing_grade_price,,all_mixtures_cover,2026
+JP-072,2026-04-30,2.2337935174069625,0.0,0.9540816326530612,1.0,2026-04,JP,8219069,F0452,Great Tusk ex 102,24.99,General,True,False,False,False,nonincreasing_grade_price,,only_lower_psa10_probabilities_cover,2026

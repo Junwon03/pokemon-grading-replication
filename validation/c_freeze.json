@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-12-01T09:58:57.085795+00:00",
+  "protocol_sha256": "a2b91266e80c3998ba99fad25402d5972645490e56cbb77738e18c3f19affc89",
+  "analysis_code_sha256": "3ffaee837bad4979e4d7cb4093c77df5f39eed66e3079fec93572b3cacacc8e2",
+  "input_sha256_by_role": {
+    "parent_plan": "1468dac4c8ce7c8f50776814fbf091b5f7fb3fa9ab50e86303a3c27b3c863e73",
+    "prior_support": "f10a84de7f58b125744eea86b11dce69304b3821ec593004ced769cdf648071b",
+    "prior_pair_support": "351af7e8fd14edaf42d73bf76a317e539dc0a1a0fc340fb2a5ea510631ae28bb",
+    "prior_code": "fbc262a14dab81b82749cc1858037793b1c55848c64b3b4bd9b8f9cddddf0dd8",
+    "prior_common_rows": "0d842bf7e1e64169b9ab39b55e488102a3a8fdf7bce56b64317720ae82c013c4",
+    "prior_validation": "c83e374f32635852248be92ae806e2a2cf1483558c2c0a3a3940710fe8d80248",
+    "coverage": "7e1988082f3edd84c694e14884be5a612756a296bbdfe058a33c78c1d5956f32",
+    "fee_panel": "3c748e3ffdf922609c9632825b696ba084acc58f67d6800c467b664c8e8d7392",
+    "overlap": "beedf42e93c4fc5426607d3dede3109f2730a77c7f4fac9a76d342f69697722c",
+    "manifest": "0fee1f0770e3a99898f91a7225ce8491ef5c50bf59a5ce5078327838b5b46b9a",
+    "years": "d137f58f73518990b252da1e264b0e65f753d36885f776a5bb79c01499743328",
+    "manuscript": "c49bff5f6c9370926d938c47cb37e5dc9a71d1ca1c295ea04510d507749851a5",
+    "si": "3311035f97248bbf05ffc52106235d293f9b0e50dd7e51afc6450ba7b09f5874",
+    "cost_protocol": "9f204456ca3c2e3cbcd9fd9c2257d41d921b5892be5dc1d52c580a49b34f6599",
+    "cost_coefficients": "7d3922e431984246af8ff01c421fb001a37c5c3626685d5e2fe76fdb366a76ba",
+    "approach_status": "eae5eda7b0dfcfe33d7432a42c8a72a18c75f7361a84ffb854c6646fb3e541d7",
+    "price_archive": "a04f043ac4ad2fc46ae8baa1ab5c695f23665580e413416e4efc4d4edaacdba3"
+  }
+}

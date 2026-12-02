@@ -1,0 +1,5 @@
+outcome,model,term,models,raw_p_lt05,holm_lt05,expected_direction,positive,negative,supporting_holm,opposite_holm,min_n,max_n,min_cards,max_cards,min_months,max_months
+return,AdjustedState,under_fee,36,16,0,1,19,17,0,0,1952,3867,170,199,13,20
+return,CCR,CCR,36,26,1,-1,36,0,0,1,1952,3867,170,199,13,20
+total_growth,AdjustedState,under_fee,36,4,0,-1,18,18,0,0,1837,3860,170,199,12,20
+total_growth,CCR,CCR,36,8,0,1,1,35,0,0,1837,3860,170,199,12,20

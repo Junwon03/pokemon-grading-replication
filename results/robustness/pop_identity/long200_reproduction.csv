@@ -1,0 +1,6 @@
+group,field,max_abs_error,rows
+long200,coefficient,0.0,20
+long200,cluster_se,0.0,20
+long200,ci95_low,0.0,20
+long200,ci95_high,0.0,20
+long200,p_value,0.0,20

@@ -1,0 +1,183 @@
+Sample_ID,Category,Language,Pair_ID,Card_Title,Set,Card_Number,PSA_Spec_ID,psa_spec_id,match_status
+EN-001,General,EN,PAIR-011,Chansey ex 96,Ruby and Sapphire,96/109,1785857,1785857,matched_exact_spec_metadata
+JP-001,General,JP,PAIR-011,Chansey ex 1st Edition Holofoil 036,ADV Expansion Pack,036/055,2121724,2121724,matched_exact_spec_metadata
+EN-002,General,EN,PAIR-012,Electabuzz ex 97,Ruby and Sapphire,97/109,1785876,1785876,matched_exact_spec_metadata
+JP-002,General,JP,PAIR-012,Electabuzz ex 1st Edition Holofoil 023,ADV Expansion Pack,023/055,2121721,2121721,matched_exact_spec_metadata
+EN-003,General,EN,PAIR-013,Hitmonchan ex 98,Ruby and Sapphire,98/109,623659,623659,matched_exact_spec_metadata
+JP-003,General,JP,PAIR-013,Hitmonchan ex 1st Edition Holofoil 030,ADV Expansion Pack,030/055,2121723,2121723,matched_exact_spec_metadata
+EN-004,General,EN,PAIR-016,Mewtwo ex 101,Ruby and Sapphire,101/109,623660,623660,matched_exact_spec_metadata
+JP-004,General,JP,PAIR-016,Mewtwo ex 1st Edition Holofoil 026,ADV Expansion Pack,026/055,2008962,2008962,matched_exact_spec_metadata
+EN-005,General,EN,PAIR-018,Sneasel ex 103,Ruby and Sapphire,103/109,880082,880082,matched_exact_spec_metadata
+JP-005,General,JP,PAIR-018,Sneasel ex 1st Edition Holofoil 046,ADV Expansion Pack,046/055,2122962,2122962,matched_exact_spec_metadata
+EN-006,General,EN,PAIR-019,Aerodactyl ex 94,Sandstorm,94/100,1781321,1781321,matched_exact_spec_metadata
+JP-006,General,JP,PAIR-019,Aerodactyl ex 1st Edition Holofoil 055,Magma vs Aqua: Two Ambitions,055/080,2133479,2133479,matched_exact_spec_metadata
+EN-007,General,EN,PAIR-020,Aggron ex 95,Sandstorm,95/100,1826577,1826577,matched_exact_spec_metadata
+JP-007,General,JP,PAIR-020,Aggron ex 1st Edition Holofoil 046,Miracle of the Desert,046/053,2133467,2133467,matched_exact_spec_metadata
+EN-008,General,EN,PAIR-028,Shaymin EX 5,Next Destinies,5/99,1911826,1911826,matched_exact_spec_metadata
+JP-008,General,JP,PAIR-028,Shaymin EX 1st Edition Holofoil 005,Psycho Drive,005/052,1886342,1886342,matched_exact_spec_metadata
+EN-009,General,EN,PAIR-029,Reshiram EX 22,Next Destinies,22/99,1848771,1848771,matched_exact_spec_metadata
+JP-009,General,JP,PAIR-029,Reshiram-EX 004,Reshiram-EX Battle Strength Deck,004/018,2607408,2607408,matched_exact_spec_metadata
+EN-010,General,EN,PAIR-031,Charizard Holo 4,Base Set 1st Edition,4/102,544028,544028,matched_exact_spec_metadata
+JP-010,General,JP,PAIR-031,Charizard 006,Expansion Pack,번호 없음,544118,544118,matched_exact_spec_metadata
+EN-011,General,EN,PAIR-032,Blastoise Holo 2,Base Set 1st Edition,2/102,544024,544024,matched_exact_spec_metadata
+JP-011,General,JP,PAIR-032,Blastoise 009,Expansion Pack,번호 없음,544119,544119,matched_exact_spec_metadata
+EN-012,General,EN,PAIR-033,Venusaur Holo 15,Base Set 1st Edition,15/102,544050,544050,matched_exact_spec_metadata
+JP-012,General,JP,PAIR-033,Venusaur 003,Expansion Pack,번호 없음,544116,544116,matched_exact_spec_metadata
+EN-013,General,EN,PAIR-034,Pikachu Yellow Cheeks 58,Base Set 1st Edition,58/102,745575,745575,matched_exact_spec_metadata
+JP-013,General,JP,PAIR-034,Pikachu 025,Expansion Pack,번호 없음,1878023,1878023,matched_exact_spec_metadata
+EN-014,General,EN,PAIR-035,Snorlax Holo 11,Jungle 1st Edition,11/64,544179,544179,matched_exact_spec_metadata
+JP-014,General,JP,PAIR-035,Snorlax 143,Pokémon Jungle,번호 없음,544390,544390,matched_exact_spec_metadata
+EN-015,General,EN,PAIR-036,Vaporeon Holo 12,Jungle 1st Edition,12/64,544182,544182,matched_exact_spec_metadata
+JP-015,General,JP,PAIR-036,Vaporeon 134,Pokémon Jungle,번호 없음,544387,544387,matched_exact_spec_metadata
+EN-016,General,EN,PAIR-037,Eevee 51,Jungle 1st Edition,51/64,901641,901641,matched_exact_spec_metadata
+JP-016,General,JP,PAIR-037,Eevee 133,Pokémon Jungle,번호 없음,2052675,2052675,matched_exact_spec_metadata
+EN-017,General,EN,PAIR-038,Dragonite Holo 4,Fossil 1st Edition,4/62,543978,543978,matched_exact_spec_metadata
+JP-017,General,JP,PAIR-038,Dragonite 149,Mystery of the Fossils,번호 없음,544233,544233,matched_exact_spec_metadata
+EN-018,General,EN,PAIR-039,Gengar Holo 5,Fossil 1st Edition,5/62,543980,543980,matched_exact_spec_metadata
+JP-018,General,JP,PAIR-039,Gengar 094,Mystery of the Fossils,번호 없음,544227,544227,matched_exact_spec_metadata
+EN-019,General,EN,PAIR-040,Lapras Holo 10,Fossil 1st Edition,10/62,543990,543990,matched_exact_spec_metadata
+JP-019,General,JP,PAIR-040,Lapras 131,Mystery of the Fossils,번호 없음,1861551,1861551,matched_exact_spec_metadata
+EN-020,General,EN,PAIR-041,Espeon GX 61,Sun & Moon,61/149,2383425,2383425,matched_exact_spec_metadata
+JP-020,General,JP,PAIR-041,Espeon GX 024,Collection Sun,024/060,2378165,2378165,matched_exact_spec_metadata
+EN-021,General,EN,PAIR-042,Umbreon GX 80,Sun & Moon,80/149,2383433,2383433,matched_exact_spec_metadata
+JP-021,General,JP,PAIR-042,Umbreon GX 037,Collection Moon,037/060,2370946,2370946,matched_exact_spec_metadata
+EN-022,General,EN,PAIR-043,Sylveon GX 92,Guardians Rising,92/145,2420704,2420704,matched_exact_spec_metadata
+JP-022,General,JP,PAIR-043,Sylveon-GX 040,Strength Expansion Pack Sun & Moon,040/051,2387982,2387982,matched_exact_spec_metadata
+EN-023,General,EN,PAIR-044,Gardevoir GX 93,Burning Shadows,93/147,2451869,2451869,matched_exact_spec_metadata
+JP-023,General,JP,PAIR-044,Gardevoir GX 038,Light Consuming Darkness,038/051,2450597,2450597,matched_exact_spec_metadata
+EN-024,General,EN,PAIR-045,Mewtwo GX 39,Shining Legends,39/73,2471205,2471205,matched_exact_spec_metadata
+JP-024,General,JP,PAIR-045,Mewtwo GX 040,Shining Legends Japanese,040/072,2451990,2451990,matched_exact_spec_metadata
+EN-025,General,EN,PAIR-046,Charizard GX 20,Burning Shadows,20/147,2449921,2449921,matched_exact_spec_metadata
+JP-025,General,JP,PAIR-046,Charizard GX 011,Seen the Rainbow Battle,011/051,2445893,2445893,matched_exact_spec_metadata
+EN-026,General,EN,PAIR-047,Ho-Oh GX 21,Burning Shadows,21/147,2449971,2449971,matched_exact_spec_metadata
+JP-026,General,JP,PAIR-047,Ho-Oh GX 012,Seen the Rainbow Battle,012/051,2445890,2445890,matched_exact_spec_metadata
+EN-027,General,EN,PAIR-048,Gyarados GX 18,Crimson Invasion,18/111,2504857,2504857,matched_exact_spec_metadata
+JP-027,General,JP,PAIR-048,Gyarados GX 008,Transdimensional Beast,008/050,2498833,2498833,matched_exact_spec_metadata
+EN-028,General,EN,PAIR-049,Raichu GX 29,Shining Legends,29/73,2474237,2474237,matched_exact_spec_metadata
+JP-028,General,JP,PAIR-049,Raichu GX 030,Shining Legends Japanese,030/072,2453118,2453118,matched_exact_spec_metadata
+EN-029,General,EN,PAIR-050,Dragonite GX 37,Dragon Majesty,37/70,2647292,2647292,matched_exact_spec_metadata
+JP-029,General,JP,PAIR-050,Dragonite GX 028,Dragon Storm,028/053,2593997,2593997,matched_exact_spec_metadata
+EN-030,General,EN,PAIR-051,Solgaleo GX 89,Sun & Moon,89/149,2382962,2382962,matched_exact_spec_metadata
+JP-030,General,JP,PAIR-051,Solgaleo GX 040,Collection Sun,040/060,2376491,2376491,matched_exact_spec_metadata
+EN-031,General,EN,PAIR-052,Lunala GX 66,Sun & Moon,66/149,2383429,2383429,matched_exact_spec_metadata
+JP-031,General,JP,PAIR-052,Lunala GX 028,Collection Moon,028/060,2378673,2378673,matched_exact_spec_metadata
+EN-032,General,EN,PAIR-054,Celebi V 001,Sword & Shield,001/202,2884332,2884332,matched_exact_spec_metadata
+JP-032,General,JP,PAIR-054,Celebi V 001,V Starter Set (Grass),001/023,2914189,2914189,matched_exact_spec_metadata
+EN-033,General,EN,PAIR-055,Charizard V 019,Darkness Ablaze,019/189,3526774,3526774,matched_exact_spec_metadata
+JP-033,General,JP,PAIR-055,Charizard V 001,VMAX Starter Set (Charizard),001/021,3253982,3253982,matched_exact_spec_metadata
+EN-034,General,EN,PAIR-056,Pikachu V 043,Vivid Voltage,043/185,3902275,3902275,matched_exact_spec_metadata
+JP-034,General,JP,PAIR-056,Pikachu V 030,Astonishing Volt Tackle,030/100,3892294,3892294,matched_exact_spec_metadata
+EN-035,General,EN,PAIR-057,Leafeon V 007,Evolving Skies,007/203,5682820,5682820,matched_exact_spec_metadata
+JP-035,General,JP,PAIR-057,Leafeon V 002,Eevee Heroes,002/069,5192088,5192088,matched_exact_spec_metadata
+EN-036,General,EN,PAIR-058,Umbreon V 094,Evolving Skies,094/203,5682973,5682973,matched_exact_spec_metadata
+JP-036,General,JP,PAIR-058,Umbreon V 047,Eevee Heroes,047/069,5192135,5192135,matched_exact_spec_metadata
+EN-037,General,EN,PAIR-059,Sylveon V 074,Evolving Skies,074/203,5682938,5682938,matched_exact_spec_metadata
+JP-037,General,JP,PAIR-059,Sylveon V 040,Eevee Heroes,040/069,5192128,5192128,matched_exact_spec_metadata
+EN-038,General,EN,PAIR-060,Rayquaza V 110,Evolving Skies,110/203,5683002,5683002,matched_exact_spec_metadata
+JP-038,General,JP,PAIR-060,Rayquaza V 046,Blue Sky Stream,046/067,5513500,5513500,matched_exact_spec_metadata
+EN-039,General,EN,PAIR-062,Mew V 113,Fusion Strike,113/264,6049252,6049252,matched_exact_spec_metadata
+JP-039,General,JP,PAIR-062,Mew V 039,Fusion Arts,039/100,5826481,5826481,matched_exact_spec_metadata
+EN-040,General,EN,PAIR-063,Gengar V 156,Fusion Strike,156/264,6049296,6049296,matched_exact_spec_metadata
+JP-040,General,JP,PAIR-063,Gengar V 001,Gengar VMAX High-Class Deck,001/019,5166882,5166882,matched_exact_spec_metadata
+EN-041,General,EN,PAIR-066,Lugia V 138,Silver Tempest,138/195,7726178,7726178,matched_exact_spec_metadata
+JP-041,General,JP,PAIR-066,Lugia V 079,Paradigm Trigger,079/098,7642864,7642864,matched_exact_spec_metadata
+EN-042,General,EN,PAIR-073,Charizard ex 125,Obsidian Flames,125/197,9292511,9292511,matched_exact_spec_metadata
+JP-042,General,JP,PAIR-073,Charizard ex 066,Ruler of the Black Flame,066/108,9209666,9209666,matched_exact_spec_metadata
+EN-043,General,EN,PAIR-074,Blastoise ex 009,Pokemon Card 151,009/165,9602830,9602830,matched_exact_spec_metadata
+JP-043,General,JP,PAIR-074,Blastoise ex 009,Pokemon Card 151 Japanese,009/165,8939251,8939251,matched_exact_spec_metadata
+EN-044,General,EN,PAIR-075,Alakazam ex 065,Pokemon Card 151,065/165,9602886,9602886,matched_exact_spec_metadata
+JP-044,General,JP,PAIR-075,Alakazam ex 065,Pokemon Card 151 Japanese,065/165,8939326,8939326,matched_exact_spec_metadata
+EN-045,General,EN,PAIR-077,Mew ex 151,Pokemon Card 151,151/165,9602976,9602976,matched_exact_spec_metadata
+JP-045,General,JP,PAIR-077,Mew ex 151,Pokemon Card 151 Japanese,151/165,8939418,8939418,matched_exact_spec_metadata
+EN-046,General,EN,PAIR-080,Tarountula 199,Scarlet & Violet Base,199/198,8433979,8433979,matched_exact_spec_metadata
+JP-046,General,JP,PAIR-080,Tarountula 079,Violet ex,079/078,8219154,8219154,matched_exact_spec_metadata
+EN-047,General,EN,PAIR-081,Slowpoke 204,Scarlet & Violet Base,204/198,8433984,8433984,matched_exact_spec_metadata
+JP-047,General,JP,PAIR-081,Slowpoke 082,Violet ex,082/078,8219157,8219157,matched_exact_spec_metadata
+EN-048,General,EN,PAIR-082,Drowzee 210,Scarlet & Violet Base,210/198,8433990,8433990,matched_exact_spec_metadata
+JP-048,General,JP,PAIR-082,Drowzee 086,Violet ex,086/078,8219161,8219161,matched_exact_spec_metadata
+EN-049,General,EN,PAIR-083,Ralts 211,Scarlet & Violet Base,211/198,8433991,8433991,matched_exact_spec_metadata
+JP-049,General,JP,PAIR-083,Ralts 083,Scarlet ex,083/078,8219465,8219465,matched_exact_spec_metadata
+EN-050,General,EN,PAIR-084,Kirlia 212,Scarlet & Violet Base,212/198,8433992,8433992,matched_exact_spec_metadata
+JP-050,General,JP,PAIR-084,Kirlia 084,Scarlet ex,084/078,8219470,8219470,matched_exact_spec_metadata
+EN-051,General,EN,PAIR-085,Magikarp 203,Paldea Evolved,203/193,8858060,8858060,matched_exact_spec_metadata
+JP-051,General,JP,PAIR-085,Magikarp 080,Triplet Beat,080/073,8422222,8422222,matched_exact_spec_metadata
+EN-052,General,EN,PAIR-088,Ninetales 199,Obsidian Flames,199/197,9292282,9292282,matched_exact_spec_metadata
+JP-052,General,JP,PAIR-088,Ninetales 110,Ruler of the Black Flame,110/108,9209634,9209634,matched_exact_spec_metadata
+EN-053,General,EN,PAIR-089,Pidgey 207,Obsidian Flames,207/197,9292290,9292290,matched_exact_spec_metadata
+JP-053,General,JP,PAIR-089,Pidgey 118,Ruler of the Black Flame,118/108,9209651,9209651,matched_exact_spec_metadata
+EN-054,General,EN,PAIR-090,Pikachu 173,Pokemon Card 151,173/165,9602999,9602999,matched_exact_spec_metadata
+JP-054,General,JP,PAIR-090,Pikachu 173,Pokemon Card 151 Japanese,173/165,8966939,8966939,matched_exact_spec_metadata
+EN-055,General,EN,PAIR-091,Gastly 177,Temporal Forces,177/162,10600872,10600872,matched_exact_spec_metadata
+JP-055,General,JP,PAIR-091,Gastly 080,Wild Force,080/071,10348507,10348507,matched_exact_spec_metadata
+EN-056,General,EN,PAIR-092,Eevee 188,Twilight Masquerade,188/167,11061158,11061158,matched_exact_spec_metadata
+JP-056,General,JP,PAIR-092,Eevee 078,Crimson Haze,078/066,10648023,10648023,matched_exact_spec_metadata
+EN-057,General,EN,PAIR-093,Hisuian Voltorb GG01,Crown Zenith,GG01/GG70,8152708,8152708,matched_exact_spec_metadata
+JP-057,General,JP,PAIR-093,Hisuian Voltorb 173,VSTAR Universe,173/172,7922264,7922264,matched_exact_spec_metadata
+EN-058,General,EN,PAIR-094,Kricketune GG02,Crown Zenith,GG02/GG70,8152710,8152710,matched_exact_spec_metadata
+JP-058,General,JP,PAIR-094,Kricketune 174,VSTAR Universe,174/172,7922266,7922266,matched_exact_spec_metadata
+EN-060,General,EN,PAIR-096,Oricorio GG04,Crown Zenith,GG04/GG70,8152713,8152713,matched_exact_spec_metadata
+JP-060,General,JP,PAIR-096,Oricorio 176,VSTAR Universe,176/172,7922268,7922268,matched_exact_spec_metadata
+EN-061,General,EN,PAIR-097,Lapras GG05,Crown Zenith,GG05/GG70,8152714,8152714,matched_exact_spec_metadata
+JP-061,General,JP,PAIR-097,Lapras 177,VSTAR Universe,177/172,7922270,7922270,matched_exact_spec_metadata
+EN-062,General,EN,PAIR-098,Manaphy GG06,Crown Zenith,GG06/GG70,8152715,8152715,matched_exact_spec_metadata
+JP-062,General,JP,PAIR-098,Manaphy 178,VSTAR Universe,178/172,7922271,7922271,matched_exact_spec_metadata
+EN-063,General,EN,PAIR-099,Keldeo GG07,Crown Zenith,GG07/GG70,8152717,8152717,matched_exact_spec_metadata
+JP-063,General,JP,PAIR-099,Keldeo 179,VSTAR Universe,179/172,7922273,7922273,matched_exact_spec_metadata
+EN-064,General,EN,PAIR-100,Flareon TG01,Brilliant Stars,TG01/TG30,6451933,6451933,matched_exact_spec_metadata
+JP-064,General,JP,PAIR-100,Flareon 188,VMAX Climax,188/184,6270493,6270493,matched_exact_spec_metadata
+EN-065,General,EN,PAIR-101,Vaporeon TG02,Brilliant Stars,TG02/TG30,6451934,6451934,matched_exact_spec_metadata
+JP-065,General,JP,PAIR-101,Vaporeon 189,VMAX Climax,189/184,6270492,6270492,matched_exact_spec_metadata
+EN-066,General,EN,PAIR-102,Octillery TG03,Brilliant Stars,TG03/TG30,6451935,6451935,matched_exact_spec_metadata
+JP-066,General,JP,PAIR-102,Octillery 191,VMAX Climax,191/184,6270490,6270490,matched_exact_spec_metadata
+EN-067,General,EN,PAIR-103,Jolteon TG04,Brilliant Stars,TG04/TG30,6451937,6451937,matched_exact_spec_metadata
+JP-067,General,JP,PAIR-103,Jolteon 193,VMAX Climax,193/184,6270488,6270488,matched_exact_spec_metadata
+EN-068,General,EN,PAIR-104,Zekrom TG05,Brilliant Stars,TG05/TG30,6451938,6451938,matched_exact_spec_metadata
+JP-068,General,JP,PAIR-104,Zekrom 195,VMAX Climax,195/184,6192665,6192665,matched_exact_spec_metadata
+EN-069,General,EN,PAIR-105,Dusknoir TG06,Brilliant Stars,TG06/TG30,6451939,6451939,matched_exact_spec_metadata
+JP-069,General,JP,PAIR-105,Dusknoir 198,VMAX Climax,198/184,6192667,6192667,matched_exact_spec_metadata
+EN-070,General,EN,PAIR-107,Miraidon ex 244,Scarlet & Violet Base,244/198,8434024,8434024,matched_exact_spec_metadata
+JP-070,General,JP,PAIR-107,Miraidon ex 102,Violet ex,102/078,8219004,8219004,matched_exact_spec_metadata
+EN-071,General,EN,PAIR-108,Gardevoir ex 245,Scarlet & Violet Base,245/198,8434025,8434025,matched_exact_spec_metadata
+JP-071,General,JP,PAIR-108,Gardevoir ex 101,Scarlet ex,101/078,8219068,8219068,matched_exact_spec_metadata
+EN-072,General,EN,PAIR-109,Great Tusk ex 246,Scarlet & Violet Base,246/198,8434026,8434026,matched_exact_spec_metadata
+JP-072,General,JP,PAIR-109,Great Tusk ex 102,Scarlet ex,102/078,8219069,8219069,matched_exact_spec_metadata
+EN-073,General,EN,PAIR-110,Koraidon ex 247,Scarlet & Violet Base,247/198,8434027,8434027,matched_exact_spec_metadata
+JP-073,General,JP,PAIR-110,Koraidon ex 103,Scarlet ex,103/078,8219014,8219014,matched_exact_spec_metadata
+EN-074,General,EN,PAIR-111,Iron Treads ex 248,Scarlet & Violet Base,248/198,8434028,8434028,matched_exact_spec_metadata
+JP-074,General,JP,PAIR-111,Iron Treads ex 103,Violet ex,103/078,8219176,8219176,matched_exact_spec_metadata
+EN-075,General,EN,PAIR-112,Leafeon VSTAR GG35,Crown Zenith,GG35/GG70,8152762,8152762,matched_exact_spec_metadata
+JP-075,General,JP,PAIR-112,Leafeon VSTAR 210,VSTAR Universe,210/172,7917338,7917338,matched_exact_spec_metadata
+EN-076,General,EN,PAIR-113,Entei V GG36,Crown Zenith,GG36/GG70,8152765,8152765,matched_exact_spec_metadata
+JP-076,General,JP,PAIR-113,Entei V 213,VSTAR Universe,213/172,7922318,7922318,matched_exact_spec_metadata
+EN-077,General,EN,PAIR-114,Suicune V GG38,Crown Zenith,GG38/GG70,8152769,8152769,matched_exact_spec_metadata
+JP-077,General,JP,PAIR-114,Suicune V 215,VSTAR Universe,215/172,7916679,7916679,matched_exact_spec_metadata
+EN-078,General,EN,PAIR-115,Glaceon VSTAR GG40,Crown Zenith,GG40/GG70,8152772,8152772,matched_exact_spec_metadata
+JP-078,General,JP,PAIR-115,Glaceon VSTAR 217,VSTAR Universe,217/172,7917432,7917432,matched_exact_spec_metadata
+EN-079,General,EN,PAIR-116,Raikou V GG41,Crown Zenith,GG41/GG70,8152773,8152773,matched_exact_spec_metadata
+JP-079,General,JP,PAIR-116,Raikou V 218,VSTAR Universe,218/172,7922322,7922322,matched_exact_spec_metadata
+EN-080,General,EN,PAIR-117,Mewtwo VSTAR GG44,Crown Zenith,GG44/GG70,8152776,8152776,matched_exact_spec_metadata
+JP-080,General,JP,PAIR-117,Mewtwo VSTAR 221,VSTAR Universe,221/172,7922326,7922326,matched_exact_spec_metadata
+EN-081,General,EN,PAIR-118,Darkrai VSTAR GG50,Crown Zenith,GG50/GG70,8152782,8152782,matched_exact_spec_metadata
+JP-081,General,JP,PAIR-118,Darkrai VSTAR 228,VSTAR Universe,228/172,7922335,7922335,matched_exact_spec_metadata
+EN-086,Promo,EN,,Pikachu with Grey Felt Hat 085,Scarlet & Violet Promos,85,9656727,9656727,matched_exact_spec_metadata
+EN-087,Promo,EN,,Special Delivery Pikachu SWSH074,Sword & Shield Promo,SWSH074,4055719,4055719,matched_exact_spec_metadata
+EN-088,Promo,EN,,Special Delivery Charizard SWSH075,Sword & Shield Promo,SWSH075,7249979,7249979,matched_exact_spec_metadata
+EN-090,Promo,EN,,Detective Pikachu SM190,Sun & Moon Black Star Promo,SM190,2763656,2763656,matched_exact_spec_metadata
+EN-091,Promo,EN,,Armored Mewtwo SM228,Sun & Moon Black Star Promo,SM228,2886981,2886981,matched_exact_spec_metadata
+EN-092,Promo,EN,,Mewtwo & Mew GX SM191,Sun & Moon Black Star Promo,SM191,2841189,2841189,matched_exact_spec_metadata
+EN-093,Promo,EN,,Pikachu & Zekrom GX SM168,Sun & Moon Black Star Promo,SM168,2739813,2739813,matched_exact_spec_metadata
+EN-094,Promo,EN,,Moltres & Zapdos & Articuno GX SM210,Sun & Moon Black Star Promo,SM210,2840431,2840431,matched_exact_spec_metadata
+EN-095,Promo,EN,,Charizard & Braixen GX SM230,Sun & Moon Black Star Promo,SM230,2891254,2891254,matched_exact_spec_metadata
+EN-096,Promo,EN,,Eevee GX SM233,Sun & Moon Black Star Promo,SM233,2893229,2893229,matched_exact_spec_metadata
+JP-086,Promo,JP,,Pikachu 208,S-P Promos,208/S-P,5664444,5664444,matched_exact_spec_metadata
+JP-087,Promo,JP,,Pikachu 227,S-P Promos,227/S-P,5823150,5823150,matched_exact_spec_metadata
+JP-088,Promo,JP,,Cramorant 226,S-P Promos,226/S-P,5823149,5823149,matched_exact_spec_metadata
+JP-089,Promo,JP,,Kanazawa's Pikachu 144,S-P Promos,144/S-P,4189521,4189521,matched_exact_spec_metadata
+JP-090,Promo,JP,,Shibuya's Pikachu 002,S-P Promos,002/S-P,2894941,2894941,matched_exact_spec_metadata
+JP-091,Promo,JP,,Swallowed Up Pikachu 105,S-P Promos,105/S-P,4196612,4196612,matched_exact_spec_metadata
+JP-092,Promo,JP,,Red's Pikachu 270,SM-P Promos,270/SM-P,2637208,2637208,matched_exact_spec_metadata
+JP-093,Promo,JP,,Pikachu 288,SM-P Promos,288/SM-P,2691590,2691590,matched_exact_spec_metadata
+JP-094,Promo,JP,,Mario Pikachu 293,XY Promos,293/XY-P,2356117,2356117,matched_exact_spec_metadata
+JP-095,Promo,JP,,Eevee 062,SV-P Promos,062/SV-P,8880214,8880214,matched_exact_spec_metadata
+JP-096,Promo,JP,,Yokohama's Pikachu 280,SM-P Promos,280/SM-P,2683007,2683007,matched_exact_spec_metadata
+JP-097,Promo,JP,,Tea Party Pikachu 325,SM-P Promos,325/SM-P,2741002,2741002,matched_exact_spec_metadata

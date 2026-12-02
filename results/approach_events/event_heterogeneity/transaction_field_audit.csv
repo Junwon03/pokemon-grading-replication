@@ -1,0 +1,8 @@
+array,grade,rows,saleCount_field,saleCount_nonmissing,volume_field,volume_nonmissing,date_sold_field,date_sold_nonmissing,duplicate_date_keys,non_midnight_timestamp,negative_volume,non_integer_volume,numeric_volume_dates,numeric_volume_plus_transaction_date,equal_to_saved_transaction_count,equal_on_dates_with_transactions,transaction_id_missing,duplicate_transaction_ids
+ebay_avg,0,327889,0,0,327889,196756,327889,327889,0.0,0.0,0.0,0.0,196756.0,180593.0,196270.0,180545.0,0.0,0.0
+ebay_avg,9.0,390854,0,0,390854,175386,390854,390854,0.0,0.0,0.0,0.0,175386.0,67587.0,174894.0,67583.0,0.0,0.0
+ebay_avg,10.0,414311,0,0,414311,205733,414311,414311,0.0,0.0,0.0,0.0,205733.0,90582.0,205077.0,90572.0,0.0,0.0
+tcgplayer,unknown,157534,0,0,0,0,157534,157534,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+transactions,0,704554,0,0,0,0,704554,704554,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+transactions,9.0,137323,0,0,0,0,137323,137323,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+transactions,10.0,223746,0,0,0,0,223746,223746,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

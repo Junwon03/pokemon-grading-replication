@@ -1,0 +1,5 @@
+# Manifest and frozen inputs require byte identity across operating systems.
+# Existing CSVs contain mixed line endings and some have a UTF-8 BOM.
+* -text
+
+*.png binary

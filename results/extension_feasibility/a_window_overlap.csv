@@ -1,0 +1,9 @@
+﻿grade,k,actual_events,phantom_events,same_card_grade_day_pairs,same_card_grade_window_pairs,actual_events_with_overlap,phantom_events_with_overlap
+9,0.0,86,404,0,29,28,26
+9,0.5,86,204,0,53,49,49
+9,1.5,86,63,0,30,27,28
+9,2.0,86,45,0,15,14,14
+10,0.0,190,6,0,3,3,3
+10,0.5,190,67,0,29,28,24
+10,1.5,190,152,0,56,48,49
+10,2.0,190,114,0,22,20,20

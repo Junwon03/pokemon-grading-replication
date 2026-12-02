@@ -1,0 +1,86 @@
+Pair_ID,Sample_ID_EN,Sample_ID_JP,PSA_Spec_ID_EN,PSA_Spec_ID_JP,Card_Title_EN,Card_Title_JP,Set_EN,Set_JP,Card_Number_EN,Card_Number_JP,eligible_card_months_EN,eligible_card_months_JP,common_pair_months,status
+PAIR-011,EN-001,JP-001,1785857,2121724,Chansey ex 96,Chansey ex 1st Edition Holofoil 036,Ruby and Sapphire,ADV Expansion Pack,96/109,036/055,0,11,0,one_or_both_sides_without_eligible_rows
+PAIR-012,EN-002,JP-002,1785876,2121721,Electabuzz ex 97,Electabuzz ex 1st Edition Holofoil 023,Ruby and Sapphire,ADV Expansion Pack,97/109,023/055,8,12,8,included
+PAIR-013,EN-003,JP-003,623659,2121723,Hitmonchan ex 98,Hitmonchan ex 1st Edition Holofoil 030,Ruby and Sapphire,ADV Expansion Pack,98/109,030/055,0,13,0,one_or_both_sides_without_eligible_rows
+PAIR-016,EN-004,JP-004,623660,2008962,Mewtwo ex 101,Mewtwo ex 1st Edition Holofoil 026,Ruby and Sapphire,ADV Expansion Pack,101/109,026/055,0,7,0,one_or_both_sides_without_eligible_rows
+PAIR-018,EN-005,JP-005,880082,2122962,Sneasel ex 103,Sneasel ex 1st Edition Holofoil 046,Ruby and Sapphire,ADV Expansion Pack,103/109,046/055,3,11,3,included
+PAIR-019,EN-006,JP-006,1781321,2133479,Aerodactyl ex 94,Aerodactyl ex 1st Edition Holofoil 055,Sandstorm,Magma vs Aqua: Two Ambitions,94/100,055/080,4,11,4,included
+PAIR-020,EN-007,JP-007,1826577,2133467,Aggron ex 95,Aggron ex 1st Edition Holofoil 046,Sandstorm,Miracle of the Desert,95/100,046/053,1,11,1,included
+PAIR-028,EN-008,JP-008,1911826,1886342,Shaymin EX 5,Shaymin EX 1st Edition Holofoil 005,Next Destinies,Psycho Drive,5/99,005/052,13,13,13,included
+PAIR-029,EN-009,JP-009,1848771,2607408,Reshiram EX 22,Reshiram-EX 004,Next Destinies,Reshiram-EX Battle Strength Deck,22/99,004/018,13,13,13,included
+PAIR-031,EN-010,JP-010,544028,544118,Charizard Holo 4,Charizard 006,Base Set 1st Edition,Expansion Pack,4/102,번호 없음,0,0,0,one_or_both_sides_without_eligible_rows
+PAIR-032,EN-011,JP-011,544024,544119,Blastoise Holo 2,Blastoise 009,Base Set 1st Edition,Expansion Pack,2/102,번호 없음,0,0,0,one_or_both_sides_without_eligible_rows
+PAIR-033,EN-012,JP-012,544050,544116,Venusaur Holo 15,Venusaur 003,Base Set 1st Edition,Expansion Pack,15/102,번호 없음,0,0,0,one_or_both_sides_without_eligible_rows
+PAIR-034,EN-013,JP-013,745575,1878023,Pikachu Yellow Cheeks 58,Pikachu 025,Base Set 1st Edition,Expansion Pack,58/102,번호 없음,0,8,0,one_or_both_sides_without_eligible_rows
+PAIR-035,EN-014,JP-014,544179,544390,Snorlax Holo 11,Snorlax 143,Jungle 1st Edition,Pokémon Jungle,11/64,번호 없음,0,5,0,one_or_both_sides_without_eligible_rows
+PAIR-036,EN-015,JP-015,544182,544387,Vaporeon Holo 12,Vaporeon 134,Jungle 1st Edition,Pokémon Jungle,12/64,번호 없음,0,1,0,one_or_both_sides_without_eligible_rows
+PAIR-037,EN-016,JP-016,901641,2052675,Eevee 51,Eevee 133,Jungle 1st Edition,Pokémon Jungle,51/64,번호 없음,10,11,9,included
+PAIR-038,EN-017,JP-017,543978,544233,Dragonite Holo 4,Dragonite 149,Fossil 1st Edition,Mystery of the Fossils,4/62,번호 없음,0,1,0,one_or_both_sides_without_eligible_rows
+PAIR-039,EN-018,JP-018,543980,544227,Gengar Holo 5,Gengar 094,Fossil 1st Edition,Mystery of the Fossils,5/62,번호 없음,0,0,0,one_or_both_sides_without_eligible_rows
+PAIR-040,EN-019,JP-019,543990,1861551,Lapras Holo 10,Lapras 131,Fossil 1st Edition,Mystery of the Fossils,10/62,번호 없음,0,9,0,one_or_both_sides_without_eligible_rows
+PAIR-041,EN-020,JP-020,2383425,2378165,Espeon GX 61,Espeon GX 024,Sun & Moon,Collection Sun,61/149,024/060,13,12,12,included
+PAIR-042,EN-021,JP-021,2383433,2370946,Umbreon GX 80,Umbreon GX 037,Sun & Moon,Collection Moon,80/149,037/060,13,13,13,included
+PAIR-043,EN-022,JP-022,2420704,2387982,Sylveon GX 92,Sylveon-GX 040,Guardians Rising,Strength Expansion Pack Sun & Moon,92/145,040/051,13,5,5,included
+PAIR-044,EN-023,JP-023,2451869,2450597,Gardevoir GX 93,Gardevoir GX 038,Burning Shadows,Light Consuming Darkness,93/147,038/051,13,13,13,included
+PAIR-045,EN-024,JP-024,2471205,2451990,Mewtwo GX 39,Mewtwo GX 040,Shining Legends,Shining Legends Japanese,39/73,040/072,13,13,13,included
+PAIR-046,EN-025,JP-025,2449921,2445893,Charizard GX 20,Charizard GX 011,Burning Shadows,Seen the Rainbow Battle,20/147,011/051,13,13,13,included
+PAIR-047,EN-026,JP-026,2449971,2445890,Ho-Oh GX 21,Ho-Oh GX 012,Burning Shadows,Seen the Rainbow Battle,21/147,012/051,13,13,13,included
+PAIR-048,EN-027,JP-027,2504857,2498833,Gyarados GX 18,Gyarados GX 008,Crimson Invasion,Transdimensional Beast,18/111,008/050,12,13,12,included
+PAIR-049,EN-028,JP-028,2474237,2453118,Raichu GX 29,Raichu GX 030,Shining Legends,Shining Legends Japanese,29/73,030/072,13,13,13,included
+PAIR-050,EN-029,JP-029,2647292,2593997,Dragonite GX 37,Dragonite GX 028,Dragon Majesty,Dragon Storm,37/70,028/053,13,13,13,included
+PAIR-051,EN-030,JP-030,2382962,2376491,Solgaleo GX 89,Solgaleo GX 040,Sun & Moon,Collection Sun,89/149,040/060,13,13,13,included
+PAIR-052,EN-031,JP-031,2383429,2378673,Lunala GX 66,Lunala GX 028,Sun & Moon,Collection Moon,66/149,028/060,13,13,13,included
+PAIR-054,EN-032,JP-032,2884332,2914189,Celebi V 001,Celebi V 001,Sword & Shield,V Starter Set (Grass),001/202,001/023,13,13,13,included
+PAIR-055,EN-033,JP-033,3526774,3253982,Charizard V 019,Charizard V 001,Darkness Ablaze,VMAX Starter Set (Charizard),019/189,001/021,13,13,13,included
+PAIR-056,EN-034,JP-034,3902275,3892294,Pikachu V 043,Pikachu V 030,Vivid Voltage,Astonishing Volt Tackle,043/185,030/100,13,13,13,included
+PAIR-057,EN-035,JP-035,5682820,5192088,Leafeon V 007,Leafeon V 002,Evolving Skies,Eevee Heroes,007/203,002/069,13,13,13,included
+PAIR-058,EN-036,JP-036,5682973,5192135,Umbreon V 094,Umbreon V 047,Evolving Skies,Eevee Heroes,094/203,047/069,13,13,13,included
+PAIR-059,EN-037,JP-037,5682938,5192128,Sylveon V 074,Sylveon V 040,Evolving Skies,Eevee Heroes,074/203,040/069,13,13,13,included
+PAIR-060,EN-038,JP-038,5683002,5513500,Rayquaza V 110,Rayquaza V 046,Evolving Skies,Blue Sky Stream,110/203,046/067,13,13,13,included
+PAIR-062,EN-039,JP-039,6049252,5826481,Mew V 113,Mew V 039,Fusion Strike,Fusion Arts,113/264,039/100,13,13,13,included
+PAIR-063,EN-040,JP-040,6049296,5166882,Gengar V 156,Gengar V 001,Fusion Strike,Gengar VMAX High-Class Deck,156/264,001/019,13,13,13,included
+PAIR-066,EN-041,JP-041,7726178,7642864,Lugia V 138,Lugia V 079,Silver Tempest,Paradigm Trigger,138/195,079/098,13,13,13,included
+PAIR-073,EN-042,JP-042,9292511,9209666,Charizard ex 125,Charizard ex 066,Obsidian Flames,Ruler of the Black Flame,125/197,066/108,13,13,13,included
+PAIR-074,EN-043,JP-043,9602830,8939251,Blastoise ex 009,Blastoise ex 009,Pokemon Card 151,Pokemon Card 151 Japanese,009/165,009/165,13,13,13,included
+PAIR-075,EN-044,JP-044,9602886,8939326,Alakazam ex 065,Alakazam ex 065,Pokemon Card 151,Pokemon Card 151 Japanese,065/165,065/165,13,13,13,included
+PAIR-077,EN-045,JP-045,9602976,8939418,Mew ex 151,Mew ex 151,Pokemon Card 151,Pokemon Card 151 Japanese,151/165,151/165,13,13,13,included
+PAIR-080,EN-046,JP-046,8433979,8219154,Tarountula 199,Tarountula 079,Scarlet & Violet Base,Violet ex,199/198,079/078,12,13,12,included
+PAIR-081,EN-047,JP-047,8433984,8219157,Slowpoke 204,Slowpoke 082,Scarlet & Violet Base,Violet ex,204/198,082/078,11,13,11,included
+PAIR-082,EN-048,JP-048,8433990,8219161,Drowzee 210,Drowzee 086,Scarlet & Violet Base,Violet ex,210/198,086/078,9,13,9,included
+PAIR-083,EN-049,JP-049,8433991,8219465,Ralts 211,Ralts 083,Scarlet & Violet Base,Scarlet ex,211/198,083/078,11,13,11,included
+PAIR-084,EN-050,JP-050,8433992,8219470,Kirlia 212,Kirlia 084,Scarlet & Violet Base,Scarlet ex,212/198,084/078,11,13,11,included
+PAIR-085,EN-051,JP-051,8858060,8422222,Magikarp 203,Magikarp 080,Paldea Evolved,Triplet Beat,203/193,080/073,0,13,0,one_or_both_sides_without_eligible_rows
+PAIR-088,EN-052,JP-052,9292282,9209634,Ninetales 199,Ninetales 110,Obsidian Flames,Ruler of the Black Flame,199/197,110/108,13,13,13,included
+PAIR-089,EN-053,JP-053,9292290,9209651,Pidgey 207,Pidgey 118,Obsidian Flames,Ruler of the Black Flame,207/197,118/108,13,13,13,included
+PAIR-090,EN-054,JP-054,9602999,8966939,Pikachu 173,Pikachu 173,Pokemon Card 151,Pokemon Card 151 Japanese,173/165,173/165,12,13,12,included
+PAIR-091,EN-055,JP-055,10600872,10348507,Gastly 177,Gastly 080,Temporal Forces,Wild Force,177/162,080/071,12,13,12,included
+PAIR-092,EN-056,JP-056,11061158,10648023,Eevee 188,Eevee 078,Twilight Masquerade,Crimson Haze,188/167,078/066,13,13,13,included
+PAIR-093,EN-057,JP-057,8152708,7922264,Hisuian Voltorb GG01,Hisuian Voltorb 173,Crown Zenith,VSTAR Universe,GG01/GG70,173/172,13,13,13,included
+PAIR-094,EN-058,JP-058,8152710,7922266,Kricketune GG02,Kricketune 174,Crown Zenith,VSTAR Universe,GG02/GG70,174/172,13,13,13,included
+PAIR-095,EN-059,JP-059,8152723,7922278,Mew GG10,Mew 183,Crown Zenith,VSTAR Universe,GG10/GG70,183/172,12,13,12,included
+PAIR-096,EN-060,JP-060,8152713,7922268,Oricorio GG04,Oricorio 176,Crown Zenith,VSTAR Universe,GG04/GG70,176/172,13,13,13,included
+PAIR-097,EN-061,JP-061,8152714,7922270,Lapras GG05,Lapras 177,Crown Zenith,VSTAR Universe,GG05/GG70,177/172,13,13,13,included
+PAIR-098,EN-062,JP-062,8152715,7922271,Manaphy GG06,Manaphy 178,Crown Zenith,VSTAR Universe,GG06/GG70,178/172,13,13,13,included
+PAIR-099,EN-063,JP-063,8152717,7922273,Keldeo GG07,Keldeo 179,Crown Zenith,VSTAR Universe,GG07/GG70,179/172,13,13,13,included
+PAIR-100,EN-064,JP-064,6451933,6270493,Flareon TG01,Flareon 188,Brilliant Stars,VMAX Climax,TG01/TG30,188/184,13,13,13,included
+PAIR-101,EN-065,JP-065,6451934,6270492,Vaporeon TG02,Vaporeon 189,Brilliant Stars,VMAX Climax,TG02/TG30,189/184,13,13,13,included
+PAIR-102,EN-066,JP-066,6451935,6270490,Octillery TG03,Octillery 191,Brilliant Stars,VMAX Climax,TG03/TG30,191/184,13,13,13,included
+PAIR-103,EN-067,JP-067,6451937,6270488,Jolteon TG04,Jolteon 193,Brilliant Stars,VMAX Climax,TG04/TG30,193/184,13,13,13,included
+PAIR-104,EN-068,JP-068,6451938,6192665,Zekrom TG05,Zekrom 195,Brilliant Stars,VMAX Climax,TG05/TG30,195/184,13,13,13,included
+PAIR-105,EN-069,JP-069,6451939,6192667,Dusknoir TG06,Dusknoir 198,Brilliant Stars,VMAX Climax,TG06/TG30,198/184,13,13,13,included
+PAIR-107,EN-070,JP-070,8434024,8219004,Miraidon ex 244,Miraidon ex 102,Scarlet & Violet Base,Violet ex,244/198,102/078,13,13,13,included
+PAIR-108,EN-071,JP-071,8434025,8219068,Gardevoir ex 245,Gardevoir ex 101,Scarlet & Violet Base,Scarlet ex,245/198,101/078,13,13,13,included
+PAIR-109,EN-072,JP-072,8434026,8219069,Great Tusk ex 246,Great Tusk ex 102,Scarlet & Violet Base,Scarlet ex,246/198,102/078,13,13,13,included
+PAIR-110,EN-073,JP-073,8434027,8219014,Koraidon ex 247,Koraidon ex 103,Scarlet & Violet Base,Scarlet ex,247/198,103/078,13,13,13,included
+PAIR-111,EN-074,JP-074,8434028,8219176,Iron Treads ex 248,Iron Treads ex 103,Scarlet & Violet Base,Violet ex,248/198,103/078,13,13,13,included
+PAIR-112,EN-075,JP-075,8152762,7917338,Leafeon VSTAR GG35,Leafeon VSTAR 210,Crown Zenith,VSTAR Universe,GG35/GG70,210/172,13,13,13,included
+PAIR-113,EN-076,JP-076,8152765,7922318,Entei V GG36,Entei V 213,Crown Zenith,VSTAR Universe,GG36/GG70,213/172,13,13,13,included
+PAIR-114,EN-077,JP-077,8152769,7916679,Suicune V GG38,Suicune V 215,Crown Zenith,VSTAR Universe,GG38/GG70,215/172,13,13,13,included
+PAIR-115,EN-078,JP-078,8152772,7917432,Glaceon VSTAR GG40,Glaceon VSTAR 217,Crown Zenith,VSTAR Universe,GG40/GG70,217/172,13,13,13,included
+PAIR-116,EN-079,JP-079,8152773,7922322,Raikou V GG41,Raikou V 218,Crown Zenith,VSTAR Universe,GG41/GG70,218/172,13,13,13,included
+PAIR-117,EN-080,JP-080,8152776,7922326,Mewtwo VSTAR GG44,Mewtwo VSTAR 221,Crown Zenith,VSTAR Universe,GG44/GG70,221/172,12,13,12,included
+PAIR-118,EN-081,JP-081,8152782,7922335,Darkrai VSTAR GG50,Darkrai VSTAR 228,Crown Zenith,VSTAR Universe,GG50/GG70,228/172,13,13,13,included
+PAIR-119,EN-082,JP-082,10315260,10041062,Mew 232,Mew ex 347,Paldean Fates,Shiny Treasure ex,232/091,347/190,0,8,0,one_or_both_sides_without_eligible_rows
+PAIR-120,EN-083,JP-083,9603030,8966982,Charizard ex 199,Charizard ex 201,Pokemon Card 151,Pokemon Card 151 Japanese,199/165,201/165,0,11,0,one_or_both_sides_without_eligible_rows
+PAIR-121,EN-084,JP-084,11061680,10648067,Greninja ex 214,Greninja ex 090,Twilight Masquerade,Crimson Haze,214/167,090/066,0,13,0,one_or_both_sides_without_eligible_rows
+PAIR-122,EN-085,JP-085,5710675,5192225,Umbreon VMAX 215,Umbreon VMAX 095,Evolving Skies,Eevee Heroes,215/203,095/069,0,0,0,one_or_both_sides_without_eligible_rows

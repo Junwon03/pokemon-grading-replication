@@ -1,0 +1,13 @@
+﻿grade,result,classification,status,failed_gates,estimate,p_value,ci95_low,ci95_high
+9,main_drawdown_28d,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+9,drawdown_14d,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+9,placebo_0.5F,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+9,placebo_1.5F,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+9,local_trough,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+9,update_restricted_sensitivity,D,not_estimated_comparability_gate_failed,"pairs,event_cards,control_cards,months,month_share,match_rate,balance",,,,
+10,main_drawdown_28d,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,
+10,drawdown_14d,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,
+10,placebo_0.5F,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,
+10,placebo_1.5F,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,
+10,local_trough,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,
+10,update_restricted_sensitivity,D,not_estimated_comparability_gate_failed,"match_rate,balance",,,,

@@ -1,0 +1,4 @@
+PASS: byte-identical independent replay for 11 core outputs.
+PASS: 17 frozen input hashes, independent grade and q* data checks, weights and all paired month omissions.
+PASS: Word package, tables, report links and three nonempty PDF pages.
+The retained pandas FutureWarning concerns comparison of equivalent null representations. Independent checks verify the validity mask and values.

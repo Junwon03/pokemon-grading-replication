@@ -1,0 +1,703 @@
+run_key,group,sample,variant,model,source,Sample_ID,n,Card_Title,PSA_Spec_ID
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L9|PD_numeric18,external,182,daily,L9,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L9|CH_numeric18,external,182,daily,L9,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L9|CH_reported_total,external,182,daily,L9,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D9|PD_numeric18,external,182,daily,D9,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D9|CH_numeric18,external,182,daily,D9,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D9|CH_reported_total,external,182,daily,D9,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V9|PD_numeric18,external,182,daily,V9,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V9|CH_numeric18,external,182,daily,V9,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V9|CH_reported_total,external,182,daily,V9,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV9|PD_numeric18,external,182,daily,GV9,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV9|CH_numeric18,external,182,daily,GV9,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV9|CH_reported_total,external,182,daily,GV9,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_1d|PD_numeric18,external,182,daily,R9_1d,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_1d|CH_numeric18,external,182,daily,R9_1d,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_1d|CH_reported_total,external,182,daily,R9_1d,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_7d|PD_numeric18,external,182,daily,R9_7d,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_7d|CH_numeric18,external,182,daily,R9_7d,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_7d|CH_reported_total,external,182,daily,R9_7d,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-033,143,Charizard V 001,3253982
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_30d|PD_numeric18,external,182,daily,R9_30d,PD_numeric18,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-033,143,Charizard V 001,3253982
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_30d|CH_numeric18,external,182,daily,R9_30d,CH_numeric18,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-033,143,Charizard V 001,3253982
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R9_30d|CH_reported_total,external,182,daily,R9_30d,CH_reported_total,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L10|PD_numeric18,external,182,daily,L10,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L10|CH_numeric18,external,182,daily,L10,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|L10|CH_reported_total,external,182,daily,L10,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D10|PD_numeric18,external,182,daily,D10,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D10|CH_numeric18,external,182,daily,D10,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|D10|CH_reported_total,external,182,daily,D10,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V10|PD_numeric18,external,182,daily,V10,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V10|CH_numeric18,external,182,daily,V10,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|V10|CH_reported_total,external,182,daily,V10,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV10|PD_numeric18,external,182,daily,GV10,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV10|CH_numeric18,external,182,daily,GV10,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|GV10|CH_reported_total,external,182,daily,GV10,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_1d|PD_numeric18,external,182,daily,R10_1d,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_1d|CH_numeric18,external,182,daily,R10_1d,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-006,144,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_1d|CH_reported_total,external,182,daily,R10_1d,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_7d|PD_numeric18,external,182,daily,R10_7d,PD_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_7d|CH_numeric18,external,182,daily,R10_7d,CH_numeric18,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-004,152,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-033,151,Charizard V 001,3253982
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-003,150,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-005,148,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-006,143,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-001,140,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-007,131,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_7d|CH_reported_total,external,182,daily,R10_7d,CH_reported_total,JP-008,126,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-033,143,Charizard V 001,3253982
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_30d|PD_numeric18,external,182,daily,R10_30d,PD_numeric18,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-033,143,Charizard V 001,3253982
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_30d|CH_numeric18,external,182,daily,R10_30d,CH_numeric18,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-033,143,Charizard V 001,3253982
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-004,134,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-001,133,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-005,132,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-003,131,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-002,127,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-006,122,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-007,114,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|daily|R10_30d|CH_reported_total,external,182,daily,R10_30d,CH_reported_total,JP-008,104,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L9|PD_numeric18,external,182,card_trends,L9,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L9|CH_numeric18,external,182,card_trends,L9,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L9|CH_reported_total,external,182,card_trends,L9,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V9|PD_numeric18,external,182,card_trends,V9,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V9|CH_numeric18,external,182,card_trends,V9,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V9|CH_reported_total,external,182,card_trends,V9,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L10|PD_numeric18,external,182,card_trends,L10,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L10|CH_numeric18,external,182,card_trends,L10,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|L10|CH_reported_total,external,182,card_trends,L10,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V10|PD_numeric18,external,182,card_trends,V10,PD_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V10|CH_numeric18,external,182,card_trends,V10,CH_numeric18,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-004,161,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-033,161,Charizard V 001,3253982
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-003,159,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-005,157,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-006,154,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-001,149,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-007,141,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-002,135,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|card_trends|V10|CH_reported_total,external,182,card_trends,V10,CH_reported_total,JP-008,134,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L9|PD_numeric18,external,182,weekly_sunday,L9,PD_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L9|CH_numeric18,external,182,weekly_sunday,L9,CH_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L9|CH_reported_total,external,182,weekly_sunday,L9,CH_reported_total,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V9|PD_numeric18,external,182,weekly_sunday,V9,PD_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V9|CH_numeric18,external,182,weekly_sunday,V9,CH_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V9|CH_reported_total,external,182,weekly_sunday,V9,CH_reported_total,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L10|PD_numeric18,external,182,weekly_sunday,L10,PD_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L10|CH_numeric18,external,182,weekly_sunday,L10,CH_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|L10|CH_reported_total,external,182,weekly_sunday,L10,CH_reported_total,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V10|PD_numeric18,external,182,weekly_sunday,V10,PD_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V10|CH_numeric18,external,182,weekly_sunday,V10,CH_numeric18,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-003,23,Hitmonchan ex 1st Edition Holofoil 030,2121723
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-004,23,Mewtwo ex 1st Edition Holofoil 026,2008962
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-005,23,Sneasel ex 1st Edition Holofoil 046,2122962
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-006,22,Aerodactyl ex 1st Edition Holofoil 055,2133479
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-033,22,Charizard V 001,3253982
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-001,21,Chansey ex 1st Edition Holofoil 036,2121724
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-007,20,Aggron ex 1st Edition Holofoil 046,2133467
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-002,19,Electabuzz ex 1st Edition Holofoil 023,2121721
+external|182|weekly_sunday|V10|CH_reported_total,external,182,weekly_sunday,V10,CH_reported_total,JP-008,19,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|L9|PokeDATA,long,200,event_baseline,L9,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|L10|PokeDATA,long,200,event_baseline,L10,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|L10_9|PokeDATA,long,200,event_baseline,L10_9,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-004,54,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-033,15,Charizard V 001,3253982
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-005,8,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-003,6,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-006,6,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|D9|PokeDATA,long,200,event_baseline,D9,PokeDATA,JP-001,2,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-004,54,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-033,15,Charizard V 001,3253982
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-005,8,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-003,6,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-006,6,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|D10|PokeDATA,long,200,event_baseline,D10,PokeDATA,JP-001,2,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-004,54,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-033,15,Charizard V 001,3253982
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-005,8,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-003,6,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-006,6,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|D10_9|PokeDATA,long,200,event_baseline,D10_9,PokeDATA,JP-001,2,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|Vraw|PokeDATA,long,200,event_baseline,Vraw,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|V9|PokeDATA,long,200,event_baseline,V9,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|event_baseline|V10|PokeDATA,long,200,event_baseline,V10,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|card_trends|L9|PokeDATA,long,200,card_trends,L9,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|card_trends|L10|PokeDATA,long,200,card_trends,L10,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|card_trends|V10|PokeDATA,long,200,card_trends,V10,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-004,177,Mewtwo ex 1st Edition Holofoil 026,2008962
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-033,93,Charizard V 001,3253982
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-005,77,Sneasel ex 1st Edition Holofoil 046,2122962
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-003,71,Hitmonchan ex 1st Edition Holofoil 030,2121723
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-002,62,Electabuzz ex 1st Edition Holofoil 023,2121721
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-001,59,Chansey ex 1st Edition Holofoil 036,2121724
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-006,51,Aerodactyl ex 1st Edition Holofoil 055,2133479
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-007,37,Aggron ex 1st Edition Holofoil 046,2133467
+long|200|requested_V9_card_trends|V9|PokeDATA,long,200,requested_V9_card_trends,V9,PokeDATA,JP-008,7,Shaymin EX 1st Edition Holofoil 005,1886342

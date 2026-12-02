@@ -1,0 +1,16 @@
+model,term,coefficient_abs_error,se_abs_error,original_p_holm
+L9,log_total_pop,0.0,0.0,7.600092541792696e-12
+L10,log_total_pop,0.0,0.0,1.4182036700921586e-12
+L10_9,log_total_pop,0.0,0.0,1.0
+D9,g1_total_pop,0.0,0.0,1.0
+D10,g1_total_pop,0.0,0.0,1.0
+D10_9,g1_total_pop,0.0,0.0,1.0
+Vraw,log_total_pop,0.0,0.0,1.0
+Vraw,prem9,0.0,0.0,1.0
+Vraw,prem10,0.0,0.0,1.0
+V9,log_total_pop,0.0,0.0,1.0
+V9,prem9,0.0,0.0,1.0
+V9,prem10,0.0,0.0,1.0
+V10,log_total_pop,0.0,0.0,0.0001800073039027663
+V10,prem9,0.0,0.0,1.0
+V10,prem10,0.0,0.0,0.360292063263175

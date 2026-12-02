@@ -1,0 +1,33 @@
+name: Verify public replication materials
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Check hashes, links, syntax and saved results
+        run: python -B validation/check_release.py
+      - name: Install synthetic-test dependencies
+        run: python -m pip install -r environments/c_requirements.txt
+      - name: Run synthetic example
+        run: python -B examples/smoke_test.py
+      - name: Export Table S26 and Figure 1 inputs
+        run: python -B code/tables_figures/export_public_tables.py --out local_output/public_tables
+      - name: Verify repository state after the runs
+        run: python -B validation/check_release.py

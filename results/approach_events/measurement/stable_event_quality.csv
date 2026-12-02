@@ -1,0 +1,6 @@
+﻿grade,post_data_quality_class,events,cards,has_any_saved_ebay,no_numeric_volume,zero_updates
+9,C1_multiple_saved_trade_days_and_updates,25,15,25,0,0
+9,C3_sparse_display_updates,6,5,3,3,3
+10,C1_multiple_saved_trade_days_and_updates,81,42,81,0,0
+10,C2_limited_saved_trades_and_updates,1,1,1,0,0
+10,C3_sparse_display_updates,17,15,9,8,9

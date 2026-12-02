@@ -1,0 +1,13 @@
+group,grade,role,window,observations,complete,observed_dates,valid_adjacent_comparisons,value_changes,change_fraction,median_value_changes_complete,zero_updates_complete
+all_event_candidates,9,event,historical_28d_through_event,86,86,2408,2408,1062,0.4410299003322259,10.5,0
+all_event_candidates,9,event,subsequent_28d,86,86,2408,2408,1108,0.4601328903654485,12.0,3
+all_event_candidates,10,event,historical_28d_through_event,190,190,5320,5320,2138,0.4018796992481203,9.0,0
+all_event_candidates,10,event,subsequent_28d,190,190,5320,5320,2171,0.40808270676691727,10.0,9
+matched_only,9,control,historical_28d_through_event,6,6,168,168,90,0.5357142857142857,11.0,0
+matched_only,9,control,subsequent_28d,6,6,168,168,104,0.6190476190476191,15.5,0
+matched_only,9,event,historical_28d_through_event,6,6,168,168,111,0.6607142857142857,15.0,0
+matched_only,9,event,subsequent_28d,6,6,168,168,110,0.6547619047619048,17.5,0
+matched_only,10,control,historical_28d_through_event,66,66,1848,1848,1086,0.5876623376623377,16.5,0
+matched_only,10,control,subsequent_28d,66,66,1848,1848,1105,0.5979437229437229,17.0,1
+matched_only,10,event,historical_28d_through_event,66,66,1848,1848,1046,0.566017316017316,16.0,0
+matched_only,10,event,subsequent_28d,66,66,1848,1848,1025,0.5546536796536796,15.0,0

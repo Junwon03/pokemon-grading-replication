@@ -1,0 +1,9 @@
+sample,CH_definition,n,exact_match_rate,mean_absolute_gap,median_absolute_gap,reason
+Baseline_182,ch_total_numeric18,29185,0.5872537262292273,59.062429330135345,0.0,Matched numeric18 grade sum
+Baseline_182,psa_total,29185,0.2349151961624122,64.60209011478499,5.0,Native CH total additionally includes Auth and Qualified; not identical coverage
+Primary_182,ch_total_numeric18,29185,0.5872537262292273,59.062429330135345,0.0,Matched numeric18 grade sum
+Primary_182,psa_total,29185,0.2349151961624122,64.60209011478499,5.0,Native CH total additionally includes Auth and Qualified; not identical coverage
+Conservative_173,ch_total_numeric18,27834,0.6157577064022418,15.466551699360494,0.0,Matched numeric18 grade sum
+Conservative_173,psa_total,27834,0.24631745347416828,21.264460731479485,5.0,Native CH total additionally includes Auth and Qualified; not identical coverage
+Strict_166,ch_total_numeric18,26700,0.6193258426966292,11.61749063670412,0.0,Matched numeric18 grade sum
+Strict_166,psa_total,26700,0.25355805243445695,17.251498127340824,5.0,Native CH total additionally includes Auth and Qualified; not identical coverage

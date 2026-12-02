@@ -1,0 +1,7 @@
+series,definition,cards,first_date,last_date,nonmissing_records,card_median_days
+raw_price,Raw 가격,200,2017-04-03,2026-11-13,327889,1489.0
+psa_9_price,PSA 9 가격,200,2016-09-10,2026-11-13,390854,1473.5
+psa_10_price,PSA 10 가격,200,2016-09-17,2026-11-13,414311,1689.0
+psa_9_pop,PSA 9 POP (실제 변경),200,2022-03-09,2026-10-09,50280,247.0
+psa_10_pop,PSA 10 POP (실제 변경),200,2022-03-09,2026-10-09,50608,263.5
+total_pop,Total POP (복원·계산),200,2022-03-09,2026-10-09,87066,416.0

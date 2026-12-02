@@ -1,0 +1,24 @@
+# Local platform files and execution artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.venv/
+/venv/
+/local_output/
+/configured-code/
+
+# Restricted input/output locations and credentials
+/private_data/
+/restricted_inputs/
+/raw/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.har
+cookies*.json
+*credentials*.json
+*.zip
