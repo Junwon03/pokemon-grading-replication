@@ -27,6 +27,17 @@ The smoke test imports only the historical break-even module's function definiti
 | C | [heterogeneity](../code/heterogeneity/) | Original q* builder, coverage panel, fee panel, report prerequisites and the 17 frozen input roles. Seed 20261201, 2,000 block resamples and 13 month omissions. [English C guide](C_FOLLOWUP_GUIDE.md) |
 | Paper tables and figures | [tables_figures](../code/tables_figures/) | Original figure routine and document integration scripts are separate from the public aggregate export. Word assembly also used earlier Word files, fonts and a local renderer. |
 
+## English README figures
+
+The two [README figures](../figures/) can be drawn directly from the saved drawdown bin counts and the saved paired estimates and intervals. The English redraw uses no provider inputs and performs no statistical estimation. The original Korean graphics are retained in the study's archived release.
+
+~~~sh
+python -m pip install matplotlib==3.10.8
+python -B code/tables_figures/render_readme_figures.py --out local_output/english_figures
+~~~
+
+See the [figure script](../code/tables_figures/render_readme_figures.py) for the two input table paths.
+
 ## Path templates for authorized inputs
 
 Legacy source files retain their processing algorithms. Historical personal roots are represented using explicit path tokens. See [code changes](code_changes.csv) for copies whose byte hashes differ. Materialize a **new** code tree by supplying a JSON mapping from symbolic roots to authorized absolute locations. The helper rejects remaining tokens and leaves inputs intact.
