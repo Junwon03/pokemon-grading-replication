@@ -3,6 +3,7 @@ message: "Please cite the version of this replication package that you use. Cite
 title: "Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25227570"
 repository-code: "https://github.com/Junwon03/pokemon-grading-replication"
 authors:
   - family-names: Lee
