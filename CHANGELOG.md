@@ -1,12 +1,14 @@
 # Changelog
 
-## Unreleased
+## v1.0.0 publication metadata — 2026-12-15
+
+- Added the SSRN citation and Zenodo deposit metadata and documented the separate licensing scopes.
 
 - Aligned the README, citation metadata and repository settings with the updated manuscript title and research question.
 - Added an English fee-coverage Figure 1, renumbered the drawdown plot as Figure 2 and designated the matched comparison as supplementary.
 - Updated the data availability and AI use disclosures.
 
-## v1.0.0 — 2026-12-01
+## v1.0.0 package preparation — 2026-12-01
 
 - Added Junwon Lee’s author information, an English repository landing page, and scoped MIT and CC BY 4.0 licenses.
 - Documented the English interpretation of the sealed C follow-up and recorded GitHub release settings.

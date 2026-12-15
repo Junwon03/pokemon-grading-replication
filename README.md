@@ -1,6 +1,6 @@
 # Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market
 
-**Replication Package**
+**Replication Package** · [SSRN preprint](https://ssrn.com/abstract=7780079)
 
 [![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-244a73)](CHANGELOG.md)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-376f9f)](documentation/REPRODUCE.md)
@@ -102,11 +102,13 @@ These checks run on public files and do not use provider data. The [execution gu
 
 ## Citation
 
-Lee, J. *Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market: Replication Materials* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
+The SSRN preprint was first submitted on December 3, 2026 and approved on December 15, 2026. This research received no external funding. [Read the preprint](https://ssrn.com/abstract=7780079)
+
+Lee, J. *Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
 
 ## License and acknowledgments
 
-Research-owned code is available under MIT. Research materials for which Junwon Lee holds the rights are available under CC BY 4.0. Provider material and other third-party rights remain subject to their own terms. [License scope](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Research-owned code is available under MIT. Research materials for which Junwon Lee holds the rights are available under CC BY 4.0. Provider material and other third-party rights remain subject to their own terms. The SSRN manuscript is separately published with all rights reserved. [SSRN preprint](https://ssrn.com/abstract=7780079) [License scope](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 Junwon Lee thanks PokeDATA for permitting data collection for research and Daniel Fliessbach of CollectHolo for providing the population history for the external comparison.
 

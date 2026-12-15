@@ -1,0 +1,29 @@
+{
+  "title": "Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market",
+  "upload_type": "software",
+  "description": "<p>Replication materials for <em>Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market</em> by Junwon Lee. The accompanying <a href=\"https://ssrn.com/abstract=7780079\">SSRN preprint (abstract 7780079)</a> first appeared on December 15, 2026.</p><p>The archive contains public identifiers for 200 Pokémon card variants, the historical official PSA fee compilation, research code and protocols, shareable derived research data, primary and robustness results, and comparison-support diagnostics. Full computational reproduction requires authorized access to the archived provider snapshots used in the study.</p><p>The MIT license displayed for this software deposit applies to the author’s original analytical code. CC BY 4.0 applies to the author-created shareable research materials for which Junwon Lee holds the applicable rights. Third-party material remains subject to its original rights and terms. The SSRN manuscript is separately published with all rights reserved. See LICENSE and THIRD_PARTY_NOTICES.md in the archive for the scope of each license.</p><p>This research received no external funding.</p>",
+  "creators": [
+    {
+      "name": "Lee, Junwon",
+      "affiliation": "Dankook University, Republic of Korea",
+      "orcid": "0009-0008-7951-646X"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "Pokémon cards",
+    "Third-party grading",
+    "Grading fees",
+    "Resale prices",
+    "Downside risk",
+    "Reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ssrn.com/abstract=7780079",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Data availability
 
-The replication package is prepared for public release. It includes public card identifiers, Junwon Lee’s coded US PSA grading-fee history and its source references, research code, frozen protocols, and saved results. Research-derived records include fee coverage, premiums and margins, the conditional break-even threshold, event outcomes, and support and comparison diagnostics. [Data dictionary](DATA_DICTIONARY.md) · [Source provenance](documentation/source_provenance.csv)
+The replication package accompanies the [SSRN preprint](https://ssrn.com/abstract=7780079). It includes public card identifiers, Junwon Lee’s coded US PSA grading-fee history and its source references, research code, frozen protocols, and saved results. Research-derived records include fee coverage, premiums and margins, the conditional break-even threshold, event outcomes, and support and comparison diagnostics. [Data dictionary](DATA_DICTIONARY.md) · [Source provenance](documentation/source_provenance.csv)
 
 PokeDATA and CollectHolo provided research-use permission. PokeDATA source responses, price and population levels, the CollectHolo original dataset, and joins or direct transforms preserving provider values are outside the release. Research-use permission does not imply a blanket right to redistribute source material. [Third-party notices](THIRD_PARTY_NOTICES.md)
 
