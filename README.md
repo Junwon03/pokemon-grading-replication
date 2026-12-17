@@ -114,9 +114,11 @@ These checks run on public files and do not use provider data. The [execution gu
 
 ## Citation
 
+Version 2.0.0 accompanies the frozen SSRN v3 master manuscript, which has not yet been posted to SSRN. The SSRN link below leads to the existing preprint.
+
 The SSRN preprint was first submitted on December 3, 2026 and approved on December 15, 2026. This research received no external funding. [Read the preprint](https://ssrn.com/abstract=7780079)
 
-Lee, J. *Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
+Lee, J. *Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market* (Version 2.0.0) [Replication package]. [Zenodo version DOI](https://doi.org/10.5281/zenodo.25336777) · [CITATION.cff](CITATION.cff)
 
 ## License and acknowledgments
 
