@@ -13,8 +13,8 @@ from urllib.parse import unquote, urlsplit
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = 'validation/public_manifest.csv'
-CHECKSUMS = 'validation/SHA256SUMS'
+MANIFEST = 'RELEASE_MANIFEST.csv'
+CHECKSUMS = 'SHA256SUMS.txt'
 S26 = 'results/heterogeneity/c_final/manuscript_table.csv'
 LOCAL_ROOT_DIRECTORIES = {'.git', '.pytest_cache', '.venv', 'venv', 'local_output', 'configured-code'}
 MAX_FILE_BYTES = 20_000_000

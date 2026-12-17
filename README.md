@@ -1,17 +1,16 @@
 # Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market
 
-**Replication Package** · [SSRN preprint](https://ssrn.com/abstract=7780079)
+**Replication Package v2.0.0** · Official release · Aligned with the frozen SSRN v3 master · [SSRN preprint](https://ssrn.com/abstract=7780079)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25227570.svg)](https://doi.org/10.5281/zenodo.25227570)
-
-[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-244a73)](CHANGELOG.md)
+[![Release v1.0.0](https://img.shields.io/badge/release-v2.0.0-244a73)](CHANGELOG.md)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-376f9f)](documentation/REPRODUCE.md)
 [![Data Availability](https://img.shields.io/badge/data-availability-347a67)](DATA_AVAILABILITY.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-526270)](LICENSES/MIT.txt)
 [![Materials: CC BY 4.0](https://img.shields.io/badge/materials-CC_BY_4.0-526270)](LICENSES/CC-BY-4.0.txt)
 
-**Junwon Lee (이준원)** · Independent Researcher  
-Undergraduate Student, Dankook University, Republic of Korea · [ORCID](https://orcid.org/0009-0008-7951-646X)
+**Junwon Lee**  
+Independent Researcher, Dankook University, Republic of Korea  
+[ORCID](https://orcid.org/0009-0008-7951-646X) · [Author email](mailto:herrang0311@dankook.ac.kr)
 
 ## Overview
 
@@ -49,6 +48,14 @@ Price observations are vendor-displayed indicators. Population updates record gr
 | Matched English–Japanese comparison | 68 pairs and 819 pair-months | Same month and published fee |
 
 The break-even probability is a threshold implied by the observed grade prices and fee. Actual grading outcomes are outside that calculation. One of the 144 Strict primary tests survived Holm adjustment. In that result, greater fee coverage was associated with higher subsequent returns, opposite the hypothesized recovery near the benchmark. The primary tests offer no consistent evidence of downside support. The matched language-version results are exploratory, with both reported block-bootstrap intervals for the difference in fee non-coverage gaps spanning zero. [Primary tests](results/primary/primary_regression_results.csv) · [Break-even results](results/breakeven/) · [Table S26](results/heterogeneity/c_final/manuscript_table.csv)
+
+## Follow-up results in the SSRN v3 master
+
+The E1–E4 calculations and selling-cost amendment were frozen before their respective executions as exploratory follow-ups. The 1,930 bound-eligible card-months span 169 variants. The conditional lower bound covers the fee benchmark in 87.15% of those observations before selling costs and 74.30% under a hypothetical 15% deduction from graded-sale proceeds. On the same 1,399 E4 card-months, cumulative and recent 90-day grade shares give 89.64% and 81.34% lower-bound coverage without a deduction, and 76.48% and 62.97% after a 15% deduction. With variants flagged for uncertain population linkage omitted, the no-deduction lower-bound rate is 87.04%.
+
+The calculations use observed historical grade shares and a stated range for lower grade values. They describe conditional coverage and do not estimate individual grading probabilities, realized returns or a causal price floor. The fee-only comparison holds other inputs fixed and pools no independent policy experiments.
+
+[Tables, figures and manuscript number map](manuscript_exhibits/) · [E results](results/follow_up_E/) · [Selling-cost results](results/cost_sensitivity/) · [E reproduction](documentation/E_REPRODUCE.md)
 
 ## Research figures
 
@@ -93,11 +100,14 @@ From the repository root, use Python 3.12. The first command checks saved findin
 
 ~~~sh
 python3 -B validation/check_release.py
+python3 -B validation/check_e_public.py
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r environments/c_requirements.txt
+python -m pip install -r requirements.txt
 python -B examples/smoke_test.py
+python -B examples/smoke_test_e.py
 python -B code/tables_figures/export_public_tables.py --out local_output/public_tables
+python -B code/tables_figures/export_e_exhibits.py --out local_output/e_exhibits
 ~~~
 
 These checks run on public files and do not use provider data. The [execution guide](documentation/REPRODUCE.md) documents the input conditions and sequence for analyses that require the archived sources.
@@ -106,7 +116,7 @@ These checks run on public files and do not use provider data. The [execution gu
 
 The SSRN preprint was first submitted on December 3, 2026 and approved on December 15, 2026. This research received no external funding. [Read the preprint](https://ssrn.com/abstract=7780079)
 
-Lee, J. *Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market* (Version 1.0.0) [Replication package]. [Version DOI](https://doi.org/10.5281/zenodo.25227570) · [CITATION.cff](CITATION.cff)
+Lee, J. *Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market* (Version 1.0.0) [Replication package]. [CITATION.cff](CITATION.cff)
 
 ## License and acknowledgments
 

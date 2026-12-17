@@ -1,0 +1,7 @@
+Element,Rule
+Unit of analysis,"Card-month, by regular service, grade, horizon, and outcome. The primary models are Strict month-end AdjustedState and CCR."
+Focal variable,AdjustedState is the frozen implementation of the non-coverage indicator 1(CCR ≤ 1). CCR scales the reported grade-specific price premium by the fee.
+Fixed effects and controls,"Card and calendar-month fixed effects. Current grade-specific and Raw log prices and log Total POP, preceding 1- and 3-month grade-specific and Raw log returns and Total POP growth."
+Estimation requirements,"At least 300 rows, 30 variants, and 8 months, with residual degrees of freedom and sufficient identifying variation. The non-coverage specification requires at least 30 rows in each state."
+Inference,"Finite-sample corrected standard errors clustered by card and month. A t distribution with min(cards, months) − 1 degrees of freedom. Individual 95% intervals are unadjusted for multiple testing."
+Primary testing family,"One Holm family of 144 tests (6 services × 2 grades × 2 outcomes × 3 horizons × 2 specifications), with 72 tests each for subsequent log returns and Total POP growth."

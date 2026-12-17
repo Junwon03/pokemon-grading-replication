@@ -1,0 +1,5 @@
+Population measure,Weighting,Card-months,Cards,Upper bound below zero (%),Indeterminate (%),Lower bound at least zero (%),Median interval width (USD)
+Cumulative POP,Card-month,1930,169,9.27,3.58,87.15,2.06
+Cumulative POP,Card,1930,169,8.50,3.22,88.28,2.49
+"Cumulative POP, matched to 90-day support",Card-month,1399,151,7.51,2.86,89.64,1.98
+"90-day POP increments, matched",Card-month,1399,151,11.44,7.22,81.34,2.76

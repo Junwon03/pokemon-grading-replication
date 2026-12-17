@@ -7,3 +7,7 @@ PokeDATA and CollectHolo provided research-use permission. PokeDATA source respo
 The release files support checks of reported counts and classifications, inspection of saved regression outputs, and reproduction of the English README figures from aggregate results. Full independent reproduction requires separately authorized access to the original archived source vintages and the matching, pricing and fee-support rules documented in this package. The release does not promise that the original provider vintages can be acquired. [Reproduction guide](documentation/REPRODUCE.md)
 
 **Research contact and citation** — Junwon Lee, Independent Researcher, Undergraduate Student, Dankook University, Republic of Korea. [ORCID](https://orcid.org/0009-0008-7951-646X) · [Citation metadata](CITATION.cff)
+
+## E and selling-cost follow-ups
+
+See the [E data dictionary](documentation/E_DATA_DICTIONARY.md) and [E reproduction guide](documentation/E_REPRODUCE.md). The public card-month files include research-produced thresholds, grade fractions and bounds but omit source price and population levels and provider event timestamps.

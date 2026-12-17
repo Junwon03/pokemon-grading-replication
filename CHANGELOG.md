@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.0.0 — 2026-12-18
+
+- Added frozen exploratory E1–E4, the selling-cost amendment and results, and the SSRN v3 public exhibit and numeric crosswalk.
+- Released research-derived card-month and event results with provider prices, POP levels, and source timestamps omitted.
+- Added public checks and exhibit commands. Preserved v1.0.0 analytical payload and historical integrity controls.
+
 ## v1.0.0 publication metadata — 2026-12-15
 
 - Added the SSRN citation and Zenodo deposit metadata and documented the separate licensing scopes.

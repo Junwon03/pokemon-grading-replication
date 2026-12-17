@@ -1,0 +1,7 @@
+Category,Card-months,Share,Probability calculation
+PSA 9 below benchmark,"1,631",82.29%,Grade-specific non-coverage rate
+PSA 10 below benchmark,102,5.15%,Grade-specific non-coverage rate
+"PSA 9 covers benchmark, PSA 10 price higher",309,15.59%,0
+"PSA 9 below benchmark, PSA 10 covers","1,551",78.25%,"Median 22.93%, IQR 10.58–45.25%"
+"Both below benchmark, PSA 10 price higher",70,3.53%,No feasible probability
+PSA 10 price at or below PSA 9,52,2.62%,Formula inapplicable

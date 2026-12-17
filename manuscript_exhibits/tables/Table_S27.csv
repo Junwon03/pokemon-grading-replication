@@ -1,0 +1,5 @@
+Population measure,Card-months,Cards,Lower covers,Upper falls short,Uncertain,Median width (USD)
+"Cumulative, full sample","1,930",169,87.15%,9.27%,3.58%,2.06
+"Cumulative, equal card weight","1,930",169,88.28%,8.50%,3.22%,2.49
+"Cumulative, matched to recent","1,399",151,89.64%,7.51%,2.86%,1.98
+"Recent increments, matched","1,399",151,81.34%,11.44%,7.22%,2.76

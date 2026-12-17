@@ -1,0 +1,6 @@
+Step,Rule
+Ordering and initialization,Sort by card and timestamp. Carry the most recent grade state forward from its first observation. Leave earlier states missing.
+Series levels,PSA 9 and PSA 10 use their own grade states. Total sums the 18 numeric grades once all have an initial value.
+UTC price timestamp,Join the latest state at or before the price timestamp. End support at the card’s last source POP event.
+Corrections and breaks,"Preserve decreases in the source cumulative counts, without assigning a cause or replacing them with zero."
+Timestamps,Daily prices are timestamped at midnight UTC. Most changes in POP occur later in the day. A later same-day POP update is excluded from the midnight join.

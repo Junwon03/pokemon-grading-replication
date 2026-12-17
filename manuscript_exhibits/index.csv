@@ -1,0 +1,40 @@
+kind,id,public_path,caption_or_status
+Figure,1,manuscript_exhibits/figures/Figure_1.png,"Figure 1. Cost coverage by grade in the Strict Value Bulk common sample of 170 variants and 1,982 card-months. Non-coverage occurs when the reported grade-specific price is below the sum of the reported ungraded-card price and the posted fee."
+Table,1,manuscript_exhibits/tables/Table_1.csv,Table 1. Fee coverage and two-grade break-even conditions in the Strict Value Bulk common sample
+Table,2,manuscript_exhibits/tables/Table_2.csv,Table 2. Significant Strict primary result and comparison with Value PSA 10
+Figure,2,manuscript_exhibits/figures/Figure_2.png,"Figure 2. Grade-specific distribution of the maximum subsequent price decline over 28 days. The figure covers all 276 Strict Value Bulk approach events, 86 for PSA 9 and 190 for PSA 10. The denominator for each share is the total number of events for that grade."
+Table,S1,manuscript_exhibits/tables/Table_S1.csv,Table S1. Composition of the final card manifest
+Table,S2,manuscript_exhibits/tables/Table_S2.csv,Table S2. Data availability and sample replacements
+Table,S3,manuscript_exhibits/tables/Table_S3.csv,Table S3. Price coverage and row counts by grade
+Table,S4,manuscript_exhibits/tables/Table_S4.csv,Table S4. Changes in reported prices on consecutive days
+Table,S5,manuscript_exhibits/tables/Table_S5.csv,Table S5. Rules for reconstructing population states and handling missing data
+Table,S6,manuscript_exhibits/tables/Table_S6.csv,Table S6. Exact agreement in external POP states and changes
+Table,S7,manuscript_exhibits/tables/Table_S7.csv,Table S7. Selected standard-fee policies with verified dates
+Table,S8,manuscript_exhibits/tables/Table_S8.csv,Table S8. Observed examples from the posted service schedule
+Table,S9,manuscript_exhibits/tables/Table_S9.csv,Table S9. Month-end fee coverage for the six main services
+Table,S10,manuscript_exhibits/tables/Table_S10.csv,Table S10. Strict Value Bulk fee coverage and minimum probability
+Table,S11,manuscript_exhibits/tables/Table_S11.csv,Table S11. Frozen primary monthly specifications
+Table,S12,manuscript_exhibits/tables/Table_S12.csv,Table S12. Corresponding price models with and without card-specific trends
+Table,S13,manuscript_exhibits/tables/Table_S13.csv,Table S13. The 24 primary tests for Value Bulk
+Table,S14,manuscript_exhibits/tables/Table_S14.csv,Table S14. The 24 primary tests for Value
+Table,S15,manuscript_exhibits/tables/Table_S15.csv,Table S15. The 24 primary tests for Value Plus
+Table,S16,manuscript_exhibits/tables/Table_S16.csv,Table S16. The 24 primary tests for Regular
+Table,S17,manuscript_exhibits/tables/Table_S17.csv,Table S17. The 24 primary tests for Express
+Table,S18,manuscript_exhibits/tables/Table_S18.csv,Table S18. The 24 primary tests for Super Express
+Table,S19,manuscript_exhibits/tables/Table_S19.csv,Table S19. Daily coverage of the official fee and approach events
+Table,S20,manuscript_exhibits/tables/Table_S20.csv,Table S20. Price-path matching variables and calipers
+Table,S21,manuscript_exhibits/tables/Table_S21.csv,Table S21. Matching support in Strict Value Bulk
+Table,S22,manuscript_exhibits/tables/Table_S22.csv,Table S22. Standardized mean differences for matched pairs
+Table,S23,manuscript_exhibits/tables/Table_S23.csv,Table S23. Distribution and median of subsequent price declines
+Figure,S1,manuscript_exhibits/figures/Figure_S1.png,Figure S1. Cumulative distribution of maximum subsequent price declines over 28 days
+Figure,S2,NA,Held: provider price levels in case plot
+Figure,S3,NA,Held: provider price levels in case plot
+Table,S24,manuscript_exhibits/tables/Table_S24.csv,Table S24. Declines greater than 15% and day-28 gains of at least 5%
+Table,S25,manuscript_exhibits/tables/Table_S25.csv,Table S25. Observation quality in events with additional declines of 5% or less
+Table,S26,manuscript_exhibits/tables/Table_S26.csv,Table S26. Fee non-coverage by card type and in matched English–Japanese pairs
+Table,S27,manuscript_exhibits/tables/Table_S27.csv,Table S27. Conditional coverage without a selling deduction
+Table,S28,manuscript_exhibits/tables/Table_S28.csv,"Table S28. Coverage by selling deduction, sample, and weighting"
+Table,S29,manuscript_exhibits/tables/Table_S29.csv,Table S29. Changes in state from the no-deduction scenario
+Table,S30,manuscript_exhibits/tables/Table_S30.csv,Table S30. Mechanical coverage changes at verified posted-fee increases
+Table,S31,manuscript_exhibits/tables/Table_S31.csv,Table S31. Recent-share support and coverage without a selling deduction
+Figure,S4,manuscript_exhibits/figures/Figure_S4.png,Figure S4. Selling-cost sensitivity for conditional lower-bound coverage and upper-bound shortfall. The E4 curves compare cumulative and recent population shares on identical card-months. Plotted values use card-month weights.

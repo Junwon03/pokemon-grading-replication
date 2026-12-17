@@ -22,12 +22,20 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check hashes, links, syntax and saved results
-        run: python -B validation/check_release.py
+        run: |
+          python -B validation/check_release.py
+          python -B validation/check_e_public.py
       - name: Install synthetic-test dependencies
         run: python -m pip install -r environments/c_requirements.txt
       - name: Run synthetic example
-        run: python -B examples/smoke_test.py
+        run: |
+          python -B examples/smoke_test.py
+          python -B examples/smoke_test_e.py
       - name: Export Table S26 and drawdown-bin inputs
-        run: python -B code/tables_figures/export_public_tables.py --out local_output/public_tables
+        run: |
+          python -B code/tables_figures/export_public_tables.py --out local_output/public_tables
+          python -B code/tables_figures/export_e_exhibits.py --out local_output/e_exhibits
       - name: Verify repository state after the runs
-        run: python -B validation/check_release.py
+        run: |
+          python -B validation/check_release.py
+          python -B validation/check_e_public.py

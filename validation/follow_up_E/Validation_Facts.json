@@ -1,0 +1,52 @@
+{
+  "protocol_sha256": "74ae4150bd76627a032950e1b7caf0cc30597384cc4301caa9e0f585a4cffcde",
+  "baseline": {
+    "rows": 1982,
+    "cards": 170,
+    "q_defined": 1551,
+    "q_median": 0.2292886818441415,
+    "under9_n": 1631,
+    "under10_n": 102,
+    "under9_rate": 0.8229061553985872,
+    "under10_rate": 0.05146316851664985,
+    "price_reversals": 52,
+    "flat_grade_prices": 0
+  },
+  "population": {
+    "cards": 200,
+    "raw_grade_rows": 199715,
+    "state_dates": 87071,
+    "all_grade_negative_updates": 581,
+    "negative_total_state_changes": 184,
+    "all_raw_POP_records_match_combined": true,
+    "all_total_file_matches": true,
+    "monthly_total_and_grades_match_frozen_no_future": true
+  },
+  "collectholo": {
+    "external_numeric_grade_count": 18,
+    "native_total_decomposes_exactly": true,
+    "official_ch_snapshot_rows": 44106,
+    "chs_first": "2026-04-06 16:52:18",
+    "chs_last": "2026-10-17 05:07:47",
+    "matched_ch_cards": 182,
+    "conservative_ch_cards": 173
+  },
+  "decision": {
+    "E1_match_rate": 1.0,
+    "E2_match_rate": 1.0,
+    "E4_primary_balanced_n": 1399,
+    "E4_primary_balanced_cards": 151,
+    "E4_primary_balanced_months": 13,
+    "E4_primary_balanced_share": 0.7248704663212435,
+    "E2_width_ge_1_share": 0.627979274611399,
+    "E3_supported_all": 3,
+    "E3_supported_value_bulk": 1,
+    "max_abs_state_share_recent_minus_cum": 0.08291636883488207,
+    "max_abs_state_share_identity9": 0.0014274908851916596,
+    "max_abs_state_share_leave_month": 0.005352148195575168,
+    "main_feasibility": true,
+    "E4_support": true,
+    "state_stability": true,
+    "decision": "LIMITED GO"
+  }
+}

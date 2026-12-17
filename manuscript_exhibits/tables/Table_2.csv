@@ -1,0 +1,9 @@
+Fee rule and model,"Service, grade, variable",Mo.,Coef.,95% CI,Holm p,Obs. / cards / months
+Strict primary,Super Express PSA 9 · CCR,3 mo.,6.64,"[3.96, 9.32]",0.0133,"3,142 / 199 / 16"
+Strict with card trends,Super Express PSA 9 · CCR,3 mo.,0.76,"[−1.62, 3.15]",1.000,"3,142 / 199 / 16"
+Strict primary,Value PSA 10 · Non-coverage,1 mo.,7.37,"[0.77, 13.96]",1.000,"2,100 / 170 / 14"
+Strict primary,Value PSA 10 · Non-coverage,3 mo.,11.38,"[4.16, 18.61]",0.6464,"2,099 / 170 / 14"
+Strict primary,Value PSA 10 · Non-coverage,6 mo.,10.85,"[2.86, 18.85]",1.000,"1,952 / 170 / 13"
+Sensitivity,Value PSA 10 · Non-coverage,1 mo.,12.60,"[8.85, 16.36]",5.90 × 10⁻⁵,"4,033 / 178 / 45"
+Sensitivity,Value PSA 10 · Non-coverage,3 mo.,18.14,"[13.49, 22.79]",1.46 × 10⁻⁶,"4,031 / 178 / 45"
+Sensitivity,Value PSA 10 · Non-coverage,6 mo.,16.63,"[10.57, 22.69]",0.00392,"3,884 / 178 / 44"

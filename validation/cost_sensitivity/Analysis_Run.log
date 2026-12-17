@@ -1,0 +1,11 @@
+Python 3.12.16, verified amendment SHA-256 bef0840995c77086f154d166dba87c38bebda3fab39fc4a7f1bddb32b7ee9293
+Before execution: 252 files verified including the old manifest and 219 earlier inputs
+English figure rendered in Times New Roman, matplotlib 3.11.2
+After execution: same 252 input and original-output file hashes
+PASS: baseline states, original bounds, all 12 cells of scenario support, constant denominators, monotone bounds and states, weighting, and transition reconciliation
+Python 3.12.16, verified amendment SHA-256 bef0840995c77086f154d166dba87c38bebda3fab39fc4a7f1bddb32b7ee9293
+Before execution: 252 files verified including the old manifest and 219 earlier inputs
+English figure rendered in Times New Roman, matplotlib 3.11.2
+After execution: same 252 input and original-output file hashes
+PASS: baseline states, original bounds, all 12 cells of scenario support, constant denominators, monotone bounds and states, weighting, and transition reconciliation
+PASS: written summary and transition CSVs independently reconciled to 18,912 saved observations. Final gray-only figure inspected.

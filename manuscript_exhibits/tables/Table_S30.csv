@@ -1,0 +1,4 @@
+Service,Fee before (USD),Fee after (USD),N cards,Median Δq (pp),Cover → Indet.,Indet. → Short,Cover → Short,Newly below q
+Value,27.99,32.99,142,8.25,1.41%,3.52%,8.45%,11.97%
+Value Bulk,21.99,24.99,142,4.95,2.11%,2.11%,2.11%,4.23%
+Value Plus,44.99,49.99,142,8.25,2.82%,5.63%,2.82%,8.45%

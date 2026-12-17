@@ -1,0 +1,12 @@
+Diagnostic,Fixed threshold,PSA 9,PSA 10
+Band entries before imposing 28-day spacing,–,116,266
+Retained approach events,–,86,190
+Candidate comparison card-days,–,"1,232","7,269"
+Matched pairs,≥30,6,66
+Distinct approach cards,≥20,4,36
+Distinct comparison cards,≥15,5,38
+Distinct months with matches,≥8,4,11
+Match rate,≥50%,6.98%,34.74%
+Largest single-month share,≤30%,50.00%,16.67%
+Largest absolute SMD,≤0.25,1.098,0.473
+Decision,All criteria met,D,D

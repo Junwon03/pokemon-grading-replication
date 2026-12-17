@@ -2,13 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the version of this replication package that you use. Cite the SSRN preprint separately when discussing the paper."
 title: "Replication Materials for Gotta Grade ’Em All? Grading Costs and Resale Prices in the Pokémon Card Market"
 type: software
-version: "1.0.0"
-doi: "10.5281/zenodo.25227570"
+version: "2.0.0"
 repository-code: "https://github.com/Junwon03/pokemon-grading-replication"
 authors:
   - family-names: Lee
     given-names: Junwon
-    affiliation: "Dankook University, Republic of Korea"
+    affiliation: "Independent Researcher, Dankook University, Republic of Korea"
     orcid: "https://orcid.org/0009-0008-7951-646X"
     email: "herrang0311@dankook.ac.kr"
 keywords:

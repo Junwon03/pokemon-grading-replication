@@ -1,0 +1,5 @@
+Frozen protocol and 219 archival input hashes verified.
+Strict & Sensitivity: input cutoffs, formulas, coverage, and state counts independently verified.
+E3: event/variant uniqueness, pre-event anchors, fee-only changes, and transitions verified.
+E4: observed timing, no decrease replacement, exclusion counts and same-source support verified.
+English tables and ECDF verified against the final aggregate results.

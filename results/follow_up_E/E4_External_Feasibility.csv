@@ -1,0 +1,17 @@
+analysis,mode,universe,days,eligible_price_rows,individual_PD_valid,individual_CH_valid,common_e2_rows,common_cards,common_months,first_common,last_common,state_agreement,mean_abs_p10_pp,CH_before_fully_initialized,CH_endpoint_stale,CH_valid,CH_missing_internal_daily_snapshot
+External_Strict_182_0d,Strict,182,0,1861,1809,0,0,0,0,,,,,1738,123,,
+External_Strict_182_90d,Strict,182,90,1861,1309,0,0,0,0,,,,,1738,123,,
+External_Strict_182_30d,Strict,182,30,1861,1023,0,0,0,0,,,,,1738,123,,
+External_Strict_182_180d,Strict,182,180,1861,1331,0,0,0,0,,,,,1738,123,,
+External_Strict_173_0d,Strict,173,0,1759,1708,0,0,0,0,,,,,1639,120,,
+External_Strict_173_90d,Strict,173,90,1759,1304,0,0,0,0,,,,,1639,120,,
+External_Strict_173_30d,Strict,173,30,1759,1023,0,0,0,0,,,,,1639,120,,
+External_Strict_173_180d,Strict,173,180,1759,1319,0,0,0,0,,,,,1639,120,,
+External_Sensitivity_182_0d,Sensitivity,182,0,5347,3861,118,118,118,1,2026-05-31,2026-05-31,1,0.284315899343,5104,123,120,
+External_Sensitivity_182_90d,Sensitivity,182,90,5347,2424,0,0,0,0,,,,,5224,123,,
+External_Sensitivity_182_30d,Sensitivity,182,30,5347,1810,0,0,0,0,,,,,5104,123,,120
+External_Sensitivity_182_180d,Sensitivity,182,180,5347,2318,0,0,0,0,,,,,5224,123,,
+External_Sensitivity_173_0d,Sensitivity,173,0,5034,3678,115,115,115,1,2026-05-31,2026-05-31,1,0.000344200388664,4797,120,117,
+External_Sensitivity_173_90d,Sensitivity,173,90,5034,2416,0,0,0,0,,,,,4914,120,,
+External_Sensitivity_173_30d,Sensitivity,173,30,5034,1810,0,0,0,0,,,,,4797,120,,117
+External_Sensitivity_173_180d,Sensitivity,173,180,5034,2302,0,0,0,0,,,,,4914,120,,

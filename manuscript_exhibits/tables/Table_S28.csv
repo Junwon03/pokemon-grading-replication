@@ -1,0 +1,25 @@
+Sample,Weight,Cost (%),Card-months,Lower covers,Upper falls short,Uncertain,Cover Δ (pp)
+E2 cumulative,Card-month,0%,"1,930",87.15%,9.27%,3.58%,0.00
+E2 cumulative,Card-month,5%,"1,930",84.35%,11.92%,3.73%,−2.80
+E2 cumulative,Card-month,10%,"1,930",79.48%,16.06%,4.46%,−7.67
+E2 cumulative,Card-month,15%,"1,930",74.30%,21.24%,4.46%,−12.85
+E2 cumulative,Card,0%,"1,930",88.28%,8.50%,3.22%,0.00
+E2 cumulative,Card,5%,"1,930",85.67%,10.89%,3.44%,−2.62
+E2 cumulative,Card,10%,"1,930",80.85%,14.73%,4.42%,−7.43
+E2 cumulative,Card,15%,"1,930",75.53%,19.54%,4.94%,−12.76
+E4 cumulative,Card-month,0%,"1,399",89.64%,7.51%,2.86%,0.00
+E4 cumulative,Card-month,5%,"1,399",87.13%,9.65%,3.22%,−2.50
+E4 cumulative,Card-month,10%,"1,399",82.06%,13.44%,4.50%,−7.58
+E4 cumulative,Card-month,15%,"1,399",76.48%,19.09%,4.43%,−13.15
+E4 cumulative,Card,0%,"1,399",89.75%,7.54%,2.72%,0.00
+E4 cumulative,Card,5%,"1,399",87.51%,9.63%,2.86%,−2.24
+E4 cumulative,Card,10%,"1,399",82.82%,13.06%,4.12%,−6.92
+E4 cumulative,Card,15%,"1,399",77.22%,17.93%,4.85%,−12.53
+E4 recent,Card-month,0%,"1,399",81.34%,11.44%,7.22%,0.00
+E4 recent,Card-month,5%,"1,399",76.77%,13.80%,9.44%,−4.57
+E4 recent,Card-month,10%,"1,399",70.41%,18.80%,10.79%,−10.94
+E4 recent,Card-month,15%,"1,399",62.97%,24.37%,12.65%,−18.37
+E4 recent,Card,0%,"1,399",81.04%,11.28%,7.68%,0.00
+E4 recent,Card,5%,"1,399",76.91%,13.25%,9.85%,−4.13
+E4 recent,Card,10%,"1,399",70.39%,17.64%,11.97%,−10.65
+E4 recent,Card,15%,"1,399",63.59%,22.55%,13.86%,−17.45

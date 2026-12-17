@@ -1,0 +1,11 @@
+Group,Units / obs.,PSA 9non-coverage,PSA 10non-coverage,Obs.-weighted gap[95% interval],Equal-weighted gap[95% interval]
+Panel A. Subgroups in the common sample
+Overall,"170 / 1,982",82.29,5.15,"77.14 [72.43, 81.13]","72.77 [67.53, 77.64]"
+Regular cards,"148 / 1,795",83.51,5.63,"77.88 [72.98, 82.58]","74.13 [68.54, 79.45]"
+Promotional,22 / 187,70.59,0.53,"70.05 [56.29, 81.40]","63.58 [48.73, 77.11]"
+English,79 / 911,84.85,1.98,"82.88 [74.92, 89.18]","78.09 [69.56, 85.76]"
+Japanese,"91 / 1,071",80.11,7.84,"72.27 [66.36, 77.36]","68.14 [61.26, 74.23]"
+Panel B. Matched English–Japanese pairs in the same month at the same fee
+English,68 / 819,86.20,2.20,"84.00 [75.97, 90.52]","79.96 [71.18, 87.91]"
+Japanese,68 / 819,89.13,10.13,"79.00 [74.36, 83.50]","77.02 [71.42, 82.38]"
+EN−JP,68 / 819,−2.93,−7.94,"+5.01 [−3.81, 12.08]","+2.94 [−5.77, 10.27]"

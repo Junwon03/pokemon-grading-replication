@@ -1,0 +1,13 @@
+Horizon,Measure,Rows compared,Exact matches,Match (%),Mean absolute difference
+Level,Total as published,"29,185","6,856",23.49,64.60
+Level,Total of 18 numeric grades,"29,185","17,139",58.73,59.06
+Level,PSA 9,"29,185","19,862",68.06,9.59
+Level,PSA 10,"29,185","20,102",68.88,46.18
+1 day,Total as published,"27,500","15,014",54.60,5.90
+1 day,Total of 18 numeric grades,"27,500","15,065",54.78,5.90
+1 day,PSA 9,"27,500","19,597",71.26,1.61
+1 day,PSA 10,"27,500","19,562",71.13,3.10
+7 days,Total as published,"26,449","10,527",39.80,20.63
+7 days,Total of 18 numeric grades,"26,449","10,731",40.57,20.61
+7 days,PSA 9,"26,449","14,515",54.88,5.54
+7 days,PSA 10,"26,449","15,156",57.30,10.95
